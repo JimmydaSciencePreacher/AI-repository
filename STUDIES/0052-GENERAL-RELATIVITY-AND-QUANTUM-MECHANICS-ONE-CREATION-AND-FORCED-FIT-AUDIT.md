@@ -1178,3 +1178,173 @@ Only after this should a candidate theory be selected for detailed comparison.
 - Added a framework comparison table, forced-fit audit, GUA-W read-only application, and Triple Constraint disposition.
 - Identified the next question: what criteria show that classical geometry is no longer an adequate approximation?
 - No GUA-W architectural component, definition, or sequence was added or changed.
+
+
+---
+
+## 37. Technical pass 4 — how do we know the classical geometry approximation is failing?
+
+The preceding sections identify a boundary: semiclassical gravity treats the metric classically and sources it with the mean quantum stress-energy. But what tells us when that description is no longer adequate?
+
+There is no single universal numerical threshold that applies to every spacetime, state, observable, and approximation. The validity question is itself a physical calculation.
+
+### 37.1 Criterion one — are induced metric fluctuations small?
+
+The first question is whether quantum matter produces metric fluctuations large enough to invalidate the use of one smooth classical geometry for the physical question being asked.
+
+Hu, Roura, and Verdaguer (2004) formulate a criterion based on the stability of semiclassical solutions under quantum metric fluctuations. They distinguish:
+
+- **Intrinsic fluctuations:** fluctuations associated with the initial quantum state of the gravitational perturbations.
+- **Induced fluctuations:** fluctuations sourced by quantum matter, represented through the noise kernel in the Einstein–Langevin equation.
+
+The distinction matters. The linearized semiclassical equation for the mean does not, by itself, contain all the information about induced fluctuations. In their large-\(N\) analysis, the stochastic correlation functions from the Einstein–Langevin equation agree, to leading order, with the relevant quantum correlation functions of gravity interacting with \(N\) matter fields.
+
+Their work also identifies runaway solutions and exponential instabilities in certain equations and discusses methods for handling them. They explicitly demonstrate stability for flat spacetime in the example studied. This is a result for that setup, not a universal proof that every semiclassical solution is stable.
+
+Source: B. L. Hu, Albert Roura, and Enric Verdaguer, “Induced quantum metric fluctuations and the validity of semiclassical gravity,” *Physical Review D* 70, 044002 (2004). https://doi.org/10.1103/PhysRevD.70.044002
+
+### 37.2 Criterion two — is the semiclassical solution stable?
+
+A solution may exist mathematically but be unstable to perturbations. If small allowed perturbations grow uncontrollably within the regime of interest, the approximation may not provide a reliable description over the timescale being considered.
+
+Stability analysis therefore asks:
+- Are the background solutions stable under the relevant perturbations?
+- Do the perturbations remain small over the physical time interval?
+- Are runaway modes physical within the approximation, or artifacts requiring a controlled prescription?
+- Does the treatment of initial conditions affect the result?
+- Are the induced and intrinsic contributions both accounted for?
+
+This is not the same as asking whether curvature is numerically large. A low-curvature solution can still require careful stability analysis; a high-curvature solution does not automatically tell us which approximation fails without specifying the state, dynamics, and observable.
+
+### 37.3 Criterion three — is the mean stress-energy an adequate summary?
+
+The semiclassical source is an expectation value. A mean is useful when the fluctuations around it do not materially undermine the approximation for the question at hand.
+
+A more complete diagnostic examines the connected two-point stress-energy correlations, often summarized by the noise kernel. Schematically, for a suitably defined and smeared stress-energy observable:
+
+\[
+N_{abcd}(x,y)
+=\frac{1}{2}
+\left\langle
+\left\{\hat t_{ab}(x),\hat t_{cd}(y)\right\}
+\right\rangle,
+\qquad
+\hat t_{ab}=\hat T_{ab}-\langle\hat T_{ab}\rangle.
+\]
+
+The precise definition, renormalization, and smearing prescription matter. The expression is a schematic indication of the connected symmetrized stress-energy fluctuations, not a license to multiply singular operator distributions at coincident points without a regulator or distributional prescription.
+
+Hu and Verdaguer's stochastic-gravity review explains that the noise kernel encodes stress-energy fluctuations and provides the stochastic source in the Einstein–Langevin equation. The induced metric correlations can then be calculated within the approximation.
+
+Source: B. L. Hu and Enric Verdaguer, “Stochastic Gravity: Theory and Applications,” *Living Reviews in Relativity* 7, 3 (2004; updated 2008). https://doi.org/10.12942/lrr-2004-3
+
+### 37.4 Criterion four — are the relevant scales inside the approximation's domain?
+
+A theory may be reliable at one energy, length, curvature, or time scale and fail at another. The Planck length and Planck energy are natural dimensional scales constructed from \(G\), \(\hbar\), and \(c\):
+
+\[
+\ell_P=\sqrt{\frac{\hbar G}{c^3}},
+\qquad
+E_P=\sqrt{\frac{\hbar c^5}{G}}.
+\]
+
+They identify a scale at which quantum-gravitational effects are expected to become important in many arguments. But the appearance of these units does not, by itself, demonstrate that spacetime is discrete, that a particular degree of freedom becomes quantized, or that every physical system at that scale is described by one specific candidate theory.
+
+A controlled effective description must state its expansion parameters and domain of validity. When the relevant dimensionless corrections are no longer small, the approximation must be reassessed. The exact diagnostic depends on the model and the physical question.
+
+### 37.5 Criterion five — does the observable require quantum geometry?
+
+The strongest version of the question is not simply whether a calculation contains a large number or a Planck-scale quantity. It is whether an observable, correlation, or dynamical effect cannot be consistently described by the classical-geometry approximation once all controlled corrections and relevant fluctuations have been included.
+
+That requires:
+- a clearly defined observable or measurement protocol;
+- a candidate semiclassical prediction;
+- a calculation of the relevant corrections and uncertainties;
+- a comparison with a candidate quantum-gravity prediction;
+- a discriminating result, if the difference is experimentally accessible.
+
+Without that comparison, saying “classical geometry has failed” may be an interpretation rather than a demonstrated result.
+
+### 37.6 No universal switch
+
+The five diagnostics above are not five independent universal laws, nor do they form a new sequence in GUA-W. They are questions an investigator may need to ask in a specific physical model.
+
+The important conclusion is:
+
+**The breakdown of a classical spacetime approximation must be demonstrated relative to a defined state, observable, scale, stability condition, and accuracy requirement. It cannot be inferred merely from the word “quantum,” from a large curvature value, or from the Planck scale appearing in a dimensional estimate.**
+
+## 38. A real boundary versus a forced boundary
+
+The forced-fit audit also applies to claims that semiclassical gravity has failed.
+
+A researcher could make a forced claim in either direction:
+
+- “The metric must be quantum because the Planck length exists.”
+- “The metric can remain classical because the semiclassical equation can be written down.”
+
+Neither statement is sufficient.
+
+The first jumps from dimensional analysis to ontology. The second jumps from the existence of an equation to universal validity.
+
+A disciplined investigation instead asks:
+1. What is the specified physical system?
+2. What state of the quantum matter is being used?
+3. Which observable or metric correlation is being calculated?
+4. What approximation is made?
+5. What is the size of the neglected correction?
+6. Is the solution stable?
+7. Does the approximation remain valid over the relevant spacetime region and time interval?
+8. What alternative description predicts a distinguishable result?
+
+This keeps the boundary evidence-led.
+
+## 39. Triple Constraint update — validity of semiclassical gravity
+
+| Claim | Biblical compliance | Scientific coherence | GUA-W consistency | Disposition |
+|---|---|---|---|---|
+| The validity of semiclassical gravity is model- and state-dependent. | No Scriptural physical mechanism is asserted. | Supported by the fluctuation and stability analyses. | Preserves the scope of a derivative scientific description. | Accepted |
+| Stress-energy fluctuations can induce metric fluctuations beyond the mean description. | No direct theological claim follows. | Supported within stochastic-gravity formulations. | Recognizes a partial relationship without conflating it with complete unification. | Accepted |
+| A semiclassical solution's stability is relevant to its validity. | No Scriptural claim is made. | Supported by stability analyses of semiclassical solutions. | Keeps limitations visible. | Accepted |
+| The Planck scale alone proves spacetime discreteness. | Not established by the passages used in this study. | Dimensional analysis alone cannot establish this. | Would elevate a scale estimate into an unsupported mechanism. | Rejected |
+| Every high-curvature regime automatically requires the same quantum-gravity model. | Not a Scriptural claim. | Not established; the relevant state, observable, and dynamics matter. | Would force a single interpretation beyond evidence. | Rejected |
+| One universal numerical threshold marks the failure of semiclassical gravity in all situations. | No Scriptural basis. | No such universal criterion is established here. | Would conceal domain-specific limits. | Rejected |
+| A candidate quantum-gravity theory should be compared with semiclassical predictions in a defined regime. | Compatible with the project's evidence-first method. | A sound research requirement. | Preserves scientific independence and the completed map. | Accepted |
+
+## 40. Provisional answer to the breakdown question
+
+A classical geometry approximation becomes questionable when a model-specific analysis shows that the quantum fluctuations it neglects are no longer small for the observables and accuracy under consideration, or when the relevant semiclassical solution is unstable or otherwise fails its stated consistency conditions.
+
+Stochastic gravity supplies a systematic intermediate method for investigating induced metric fluctuations. It can test the validity of semiclassical gravity within a defined approximation. It does not automatically provide the full quantum theory that replaces it.
+
+This is a more precise result than saying simply that quantum gravity is required at the Planck scale.
+
+## 41. Next investigation — choose a candidate without prejudging it
+
+We now have three levels of evidence-led description:
+
+1. QFT on curved spacetime: quantum fields on classical geometry.
+2. Semiclassical gravity: mean quantum stress-energy backreacts on classical geometry.
+3. Stochastic gravity: quantum stress-energy fluctuations induce metric fluctuations in a controlled stochastic framework.
+
+The next step is to compare these intermediate descriptions with one explicit candidate quantum-gravity program.
+
+A fair first comparison should not begin by asking which candidate sounds most like GUA-W. It should ask which candidate has a clear mathematical formulation, identifies its fundamental degrees of freedom, explains how classical spacetime is recovered, recovers the established quantum-field predictions, and offers consequences that can distinguish it from alternatives.
+
+The next study pass should compare **loop quantum gravity** and **string theory** only after each is introduced on its own terms, or select one first and examine its primary formulation in depth. The comparison must preserve their differences rather than blend them into a generic “quantum geometry” story.
+
+## 42. Additional references — technical pass 4
+
+- B. L. Hu, Albert Roura, and Enric Verdaguer, “Induced quantum metric fluctuations and the validity of semiclassical gravity,” *Physical Review D* 70, 044002 (2004). https://doi.org/10.1103/PhysRevD.70.044002
+- Bei-Lok Hu and Enric Verdaguer, “Stochastic Gravity: Theory and Applications,” *Living Reviews in Relativity* 7, 3 (2004; updated 2008). https://doi.org/10.12942/lrr-2004-3
+- “The Einstein–Langevin Equation,” in *Semiclassical and Stochastic Gravity*, Cambridge University Press (2020). https://doi.org/10.1017/9780511667497.014
+- Rosario Martín and Enric Verdaguer, “On the semiclassical Einstein-Langevin equation,” *Physics Letters B* 465 (1999), 113–118. https://doi.org/10.1016/S0370-2693(99)01068-0
+
+## 43. Change record — continuation 2026-11-29
+
+- Added technical pass 4 on model-dependent criteria for the validity of semiclassical gravity.
+- Distinguished intrinsic from induced metric fluctuations.
+- Added stability, stress-energy noise, scale-of-validity, and observable-based diagnostics.
+- Clarified that the Planck scale does not, by dimensional analysis alone, prove discrete spacetime.
+- Preserved the distinction between stochastic gravity as an intermediate effective framework and a complete quantum theory of spacetime.
+- Added an updated Triple Constraint table and the next candidate-theory comparison question.
+- No GUA-W architectural component, definition, or sequence was added or changed.
