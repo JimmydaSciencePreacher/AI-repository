@@ -1651,3 +1651,21 @@ Do not infer full recovery from one successful approximation or one vertex calcu
 - Added a 2025 phenomenology example with a strict claim ceiling.
 - Added a first Triple Constraint disposition and defined the next classical-recovery investigation.
 - No GUA-W architectural component, definition, or sequence was added or changed.
+
+
+### 46.1 Current continuum-limit research update (published 8 September 2026)
+
+A particularly relevant new paper appeared in *Physical Review D* on 8 September 2026: Matteo Bruno, Eugenia Colafranceschi, Fabio M. Mele, and Carlo Rovelli, “Structure of the continuum limit of spin foams,” *Physical Review D* 114, 066005 (2026), DOI: https://doi.org/10.1103/7493-9nb7.
+
+The paper addresses a central difficulty already identified above: spin-foam amplitudes are defined through spacetime discretizations, and the continuum limit is a major open problem.
+
+The authors formulate an axiomatic, model-independent framework for continuum limits of spin-foam amplitudes. They report:
+- Under sufficiently strong convergence assumptions, the resulting continuum theory is forced to be topological.
+- They therefore investigate a weaker, distributional notion of convergence.
+- Under that assumption, the cylinder amplitude defines a rigging map and a construction of a physical Hilbert space for the framework they formulate.
+
+This is a substantive mathematical development and should be included in any current account of the spin-foam continuum problem. It is not, however, a completed empirical theory of four-dimensional quantum gravity, nor does the abstract alone establish that a specific phenomenologically successful continuum limit has been realized in nature.
+
+**Updated status:** the continuum question remains active, but it is not accurate to say that no precise mathematical work on continuum limits exists. This 2026 paper gives a specific axiomatic proposal and a conditional construction. Its assumptions, relation to concrete spin-foam models, recovery of Einstein dynamics, and phenomenological consequences require further examination.
+
+Source: https://journals.aps.org/prd/abstract/10.1103/7493-9nb7
