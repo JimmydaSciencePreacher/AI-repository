@@ -636,3 +636,228 @@ Within GUA-W, the One-Creation premise remains the theological orientation. Phys
 ## 17. Change record
 
 - **2026-11-29:** Created as the first explicit scientific case study following Study 0051's methodological work. Distinguished the scientific reconciliation problem from the GUA-W theological premise; examined GR, quantum theory, curved-spacetime QFT, semiclassical gravity, and the current status of quantum-gravity research; constructed two deliberately artificial forced-fit examples; recorded the limits of the toy models; applied reciprocal navigation and the Triple Constraint Law. No GUA-W architectural component or sequence was added or changed.
+
+
+---
+
+## 18. Technical pass 1 — what must be recovered?
+
+**Question:** What does a candidate deeper theory have to preserve from the two established frameworks?
+
+This pass examines two well-defined correspondence requirements. They are separate tests. Passing them independently is necessary for a candidate theory, but not sufficient to establish unification.
+
+### 18.1 GR must recover Newtonian gravity in its proper domain
+
+A weak-field description writes the metric as a small perturbation of flat spacetime:
+
+\[
+g_{\mu\nu}=\eta_{\mu\nu}+h_{\mu\nu},\qquad |h_{\mu\nu}|\ll 1.
+\]
+
+In the Newtonian regime, the gravitational field is weak, matter moves slowly compared with the speed of light, and the field is approximately stationary. Under these conditions, the linearized Einstein equations yield the Newtonian gravitational potential \(\Phi\), satisfying:
+
+\[
+\nabla^2\Phi=4\pi G\rho.
+\]
+
+The geodesic equation for a slowly moving test body then reduces to:
+
+\[
+\frac{d^2\mathbf{x}}{dt^2}=-\nabla\Phi.
+\]
+
+This is the Newtonian equation of motion in a gravitational potential.
+
+David Tong's Cambridge GR course derives this limit explicitly from the linearized Einstein equations. The same treatment shows that the relativistic metric contains more information than the Newtonian potential alone; even in the weak-field expansion, spatial metric components matter for relativistic effects such as light bending.
+
+**What this establishes:** Newtonian gravity is recovered as a controlled approximation of GR in a defined regime.
+
+**What it does not establish:** Newtonian gravity and GR are identical theories, or that the Newtonian limit exhausts the empirical content of GR.
+
+A candidate deeper theory must therefore do more than reproduce Newton's inverse-square law. It must recover the tested relativistic predictions of GR in the regimes where they matter, including the appropriate weak-field corrections, gravitational time effects, light propagation, binary-system behavior, and gravitational-wave phenomena.
+
+Source: David Tong, University of Cambridge, *General Relativity*, “When Gravity is Weak,” especially §5.1.2, “The Newtonian Limit.” https://www.damtp.cam.ac.uk/user/tong/gr/grhtml/S5.html
+
+### 18.2 Quantum theory must recover classical predictions in specified regimes
+
+The correspondence requirement for quantum theory is not one universal switch that turns a quantum system into a classical one.
+
+Different classical-looking results arise under different conditions. Examples include:
+
+- expectation values following approximately classical equations for suitable states;
+- localized wave packets whose centers track classical trajectories for limited times;
+- semiclassical approximations in which classical paths dominate phases;
+- environmental decoherence suppressing interference between selected alternatives in a reduced description;
+- coarse-grained observations that do not resolve fine quantum structure.
+
+The Ehrenfest relations illustrate the qualification. For a nonrelativistic particle with Hamiltonian \(H=P^2/(2m)+V(X)\):
+
+\[
+\frac{d\langle X\rangle}{dt}=\frac{\langle P\rangle}{m},
+\qquad
+\frac{d\langle P\rangle}{dt}=-\langle V'(X)\rangle.
+\]
+
+The second expression is the average force. It is not generally equal to the force evaluated at the average position:
+
+\[
+\langle V'(X)\rangle \ne V'(\langle X\rangle).
+\]
+
+The classical trajectory for the packet center therefore requires additional conditions, such as a sufficiently narrow packet and a suitable potential, and may fail as the packet spreads or nonlinear effects become important.
+
+This is why the phrase “the classical limit” must specify the system, state, observable, time interval, approximation, and required accuracy.
+
+### 18.3 Decoherence is important, but must not be made to answer every question
+
+Environmental decoherence is a well-developed physical account of why interference between certain alternatives becomes strongly suppressed for a subsystem interacting with its environment. Zurek's review describes how environmental monitoring selects stable pointer states and helps explain the emergence of robust classical records.
+
+There is an important qualification. Decoherence of a subsystem does not, by itself, settle every version of the quantum measurement problem. Schlosshauer's review explains that the total system-plus-environment state can retain coherence, and that an account of definite outcomes depends on the interpretation or additional foundations adopted.
+
+Therefore:
+
+- Decoherence is a physical mechanism for suppression of locally accessible interference.
+- It helps explain the stability and persistence of many classical-looking records.
+- It must not be casually equated with a complete explanation of why one unique outcome occurs.
+
+This distinction matters to the present investigation because “classical behavior emerges” is not a single claim. A candidate theory must state exactly which classical features it recovers and by what mechanism.
+
+Sources:
+- W. H. Zurek, “Decoherence, einselection, and the quantum origins of the classical,” *Reviews of Modern Physics* 75, 715 (2003). https://doi.org/10.1103/RevModPhys.75.715
+- Maximilian Schlosshauer, “Decoherence, the measurement problem, and interpretations of quantum mechanics,” *Reviews of Modern Physics* 76, 1267 (2005). https://doi.org/10.1103/RevModPhys.76.1267
+- Stanford Encyclopedia of Philosophy, “The Role of Decoherence in Quantum Mechanics,” archived Spring 2024. https://plato.stanford.edu/archives/spr2024/entries/qm-decoherence/
+
+### 18.4 A further nuance — GR can be treated as a low-energy quantum effective field theory
+
+A common misleading statement is: “General Relativity cannot be quantized, therefore it has no meaningful quantum description.”
+
+That is too strong.
+
+John Donoghue's work treats GR as a quantum effective field theory at ordinary, sufficiently low energies. In that framework, low-energy quantum corrections can be calculated in a controlled expansion even though the theory is not thereby established as a complete high-energy theory.
+
+This distinction is essential:
+
+- **Low-energy quantum effective field theory:** meaningful quantum calculations can be made within a stated range of validity.
+- **Fundamental ultraviolet completion:** a deeper theory that remains mathematically and physically adequate at arbitrarily high energies, or up to its own specified fundamental regime.
+
+The first does not automatically provide the second.
+
+The existence of low-energy quantum corrections to gravitational interactions is a genuine physical result of the effective-field-theory treatment. It is not a completed unification of GR with all of quantum physics.
+
+Source: John F. Donoghue, “General relativity as an effective field theory: The leading quantum corrections,” *Physical Review D* 50, 3874 (1994). https://doi.org/10.1103/PhysRevD.50.3874
+
+## 19. The two correspondence tests — necessary, not sufficient
+
+| Requirement | What a candidate must recover | What would not be enough |
+|---|---|---|
+| GR correspondence | Newtonian gravity in the weak-field, slow-motion regime; tested relativistic GR predictions in their respective domains | Reproducing only Newton's inverse-square law |
+| Quantum correspondence | Quantum statistical predictions and established quantum phenomena in the regimes where QM/QFT are successful | Producing probabilities without a defined quantum state, observable, and physical interpretation |
+| Classical emergence | Specified classical predictions at stated resolution, time, and state conditions | Saying “large objects are classical” without deriving the approximation |
+| Quantum/classical interface | Valid partial frameworks, such as QFT on curved spacetime or semiclassical gravity, where the candidate claims to cover those regimes | Claiming that a classical metric plus quantum matter is already a complete quantum spacetime |
+| Shared regime | A coherent account of the domain where quantum effects and dynamical gravity both matter | Two separate limits with no consistent theory connecting them |
+| Empirical discrimination | Consequences that can distinguish the candidate from alternatives, where experimentally accessible | A flexible model that can be tuned to fit known results but makes no discriminating test |
+
+### 19.1 Why the two separate limits are not enough
+
+Imagine a hypothetical theory that reproduces GR whenever quantum effects are negligible and reproduces ordinary quantum theory whenever gravity is negligible.
+
+That would be encouraging, but it would not yet solve the central problem.
+
+The theory must also explain what happens in the overlap: where quantum fields, quantum states, and dynamical gravitational geometry must be treated together. It must define the relevant degrees of freedom, their dynamics, their observables, and how its predictions are extracted.
+
+A theory can pass two boundary tests and still fail in the region between them. This is the exact place where a forced fit could hide a missing mechanism.
+
+The central test is therefore threefold:
+
+1. Recover GR where GR is established.
+2. Recover quantum theory where quantum theory is established.
+3. Provide a mathematically coherent, physically interpretable account in the regime where both descriptions are required.
+
+## 20. A recovery ladder — not a new GUA-W sequence
+
+The following is a research diagram of what a candidate quantum-gravity framework may need to demonstrate. It is not a proposed physical mechanism and it is not a new GUA-W layer or runtime sequence.
+
+\[
+\boxed{\text{Candidate deeper framework}}
+\]
+
+\[
+\begin{array}{c}
+\downarrow \text{ appropriate regimes and approximations}\\
+\text{Quantum matter + gravitational geometry}\\
+\downarrow \text{ distinct controlled limits}\\
+\begin{cases}
+\text{Classical GR}\\
+\text{Quantum theory / QFT}
+\end{cases}\\
+\downarrow\\
+\begin{cases}
+\text{Newtonian gravity in its domain}\\
+\text{Classical predictions in their domains}
+\end{cases}
+\end{array}
+\]
+
+The arrows represent required derivations or controlled approximations, not assumed causal stages. The diagram does not imply that the deeper theory must literally contain two independent branches, nor that the low-energy limits are the only possible limits.
+
+## 21. Methodological audit — correspondence versus forced fit
+
+The forced-fit toy model from §7 remains the control. The correspondence tests above are different because their limits are not invented merely to create agreement:
+
+- GR's Newtonian limit follows from the Einstein equations under stated approximations.
+- Quantum classical behavior is established through specific approximation schemes and physical mechanisms, each with defined assumptions and limits.
+- Low-energy quantum corrections to gravity arise within an explicit effective-field-theory framework.
+
+These are legitimate relationships because the mathematical derivations and physical conditions are independently specified.
+
+However, these established correspondences do not by themselves prove that a complete common framework has been found. They demonstrate how a theory must connect to successful descriptions, not which deeper theory is correct.
+
+The audit question remains:
+
+**Can the proposed relationship be derived from the candidate theory without inserting the desired answer by hand?**
+
+A second question is now necessary:
+
+**Does the candidate theory explain the overlap of quantum behavior and dynamical geometry, or does it merely reproduce each theory when the other can be neglected?**
+
+## 22. Provisional findings from technical pass 1
+
+1. A candidate deeper theory must recover the empirically successful predictions of GR within GR's tested domains.
+2. It must recover the empirical predictions of quantum mechanics and quantum field theory within their tested domains.
+3. The Newtonian limit of GR is a controlled derivation under weak-field and slow-motion assumptions.
+4. The classical limit of quantum theory is not one universal operation; it is a family of controlled approximations and mechanisms.
+5. Decoherence explains important features of classical appearance and stable records, but does not by itself settle every interpretation of definite measurement outcomes.
+6. GR's effective-field-theory treatment permits controlled low-energy quantum calculations; this is not equivalent to a complete ultraviolet theory.
+7. Recovering GR and quantum theory separately is necessary but insufficient. A successful unification must also address their shared domain.
+
+**Current disposition:** these are correspondence requirements and established partial results. They do not select string theory, loop quantum gravity, emergent-spacetime approaches, or any other candidate. The deeper unification remains unresolved.
+
+## 23. Next technical question
+
+**What does a candidate theory have to do in the shared regime where quantum fields and dynamical spacetime geometry both matter?**
+
+The next pass should compare two concrete intermediate frameworks before selecting a full candidate theory:
+
+1. Quantum field theory in curved spacetime: what it successfully describes while the geometry remains classical.
+2. Semiclassical gravity: what changes when the quantum stress-energy expectation value sources classical geometry, and what limitations remain.
+
+Only after those limits are clear should we compare candidate quantum-gravity programs.
+
+## 24. Additional references for technical pass 1
+
+- David Tong, University of Cambridge, *General Relativity*, §5.1.2, “The Newtonian Limit.” https://www.damtp.cam.ac.uk/user/tong/gr/grhtml/S5.html
+- Sarah Geller, MIT 8.962, “Recitation Notes: The Newtonian Limit” (29 April 2021). https://static1.squarespace.com/static/63cd6bb40de33a009efac827/t/63d723422e9dc54fe7b2ba3a/1675043651098/NewtonianLimit.pdf
+- W. H. Zurek, “Decoherence, einselection, and the quantum origins of the classical,” *Reviews of Modern Physics* 75, 715 (2003). https://doi.org/10.1103/RevModPhys.75.715
+- Maximilian Schlosshauer, “Decoherence, the measurement problem, and interpretations of quantum mechanics,” *Reviews of Modern Physics* 76, 1267 (2005). https://doi.org/10.1103/RevModPhys.76.1267
+- Stanford Encyclopedia of Philosophy, “The Role of Decoherence in Quantum Mechanics,” archived Spring 2024. https://plato.stanford.edu/archives/spr2024/entries/qm-decoherence/
+- John F. Donoghue, “General relativity as an effective field theory: The leading quantum corrections,” *Physical Review D* 50, 3874 (1994). https://doi.org/10.1103/PhysRevD.50.3874
+
+## 25. Change record — continuation 2026-11-29
+
+- Added technical pass 1 on the correspondence requirements a candidate theory must meet.
+- Derived the significance of the Newtonian limit of GR and distinguished it from the full empirical content of GR.
+- Distinguished the family of quantum classical-limit mechanisms from a simplistic universal \(\hbar \to 0\) slogan.
+- Preserved the distinction between decoherence and the unresolved interpretive problem of definite outcomes.
+- Added the low-energy effective-field-theory clarification for quantum gravity.
+- Established that separate recovery of GR and QM is necessary but insufficient: a candidate must also address their shared regime.
+- No GUA-W architectural component, definition, or sequence was added or changed.
