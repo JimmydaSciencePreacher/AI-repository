@@ -783,11 +783,251 @@ The central audit question is whether the quantum algebra follows consistently f
 - https://arxiv.org/html/2611.34924v1
 
 
-## 18. Change record
+
+
+---
+
+## 19. Technical pass 3 — from the reduced Poisson brackets to the quantum observable algebra
+
+**Source passages examined:** Section 4.1, equations (4.1)–(4.5); Section 4.2, equations (4.7)–(4.19); Section 4.3, equations (4.20)–(4.28); Section 4.4, equations (4.29)–(4.31).
+
+### 19.1 Quantization follows the reduced symplectic structure
+
+The paper's construction proceeds from the reduced canonical variables \(\phi^I\) and the inverse reduced symplectic form \(J^{IJ}\). For real smearings \(\lambda,\lambda'\), the corresponding Weyl operators obey
+
+\[
+D(\lambda)=e^{i\lambda_I\widehat\phi^I},
+\qquad
+D(\lambda)D(\lambda')
+=
+e^{-i\hbar\lambda_IJ^{IJ}\lambda'_J/2}
+D(\lambda+\lambda').
+\]
+
+This is the Weyl form of the canonical commutation relations. It makes explicit that the quantum algebra's commutation phase is fixed by the classical reduced symplectic structure.
+
+The paper therefore does not choose the commutators independently of the preceding classical analysis. The normalization and cross-couplings in the reduced symplectic form matter directly.
+
+### 19.2 Observables are defined before choosing a Hilbert-space representation
+
+The paper couples sources to classical observables by deforming the reduced action. If \(F[j]\) is a source deformation, the associated relative evolution operator is
+
+\[
+S_I(F)=U_I^\dagger U_{I+F}.
+\]
+
+Differentiating with respect to the source produces operator insertions and time-ordered correlation functions. The construction requires the deformed action to use the same reduced phase space, including its boundary terms and constraints.
+
+The authors impose relations expressing:
+- invariance under changes of integration variables that vanish near the boundary;
+- compatibility of those changes with the action deformation;
+- causal composition when one source acts later than another.
+
+The observable algebra is built from the source-generated unitaries and their adjoints, with these relations imposed. A norm completion and quotient by the kernel of the universal unitary seminorm then gives the paper's \(C^*\)-algebra \(\mathcal A\).
+
+This is the algebraic-QFT strategy: specify observables and their relations before selecting a particular state or Hilbert-space representation.
+
+### 19.3 Causal ordering is a composition requirement
+
+For source deformations \(F\) and \(G\) with \(F\) later than \(G\), the paper's causal factorization relation fixes the order of insertions. The ordering is not a decorative convention added after the fact; it follows from composing the corresponding time evolutions.
+
+For a spacetime region split by an intermediate slice, the amplitudes compose as
+
+\[
+U_{\mathscr M_2\circ_\Sigma\mathscr M_1}
+=
+U_{\mathscr M_2}U_{\mathscr M_1}.
+\]
+
+Inserting a complete orthonormal basis on the shared slice yields
+
+\[
+\langle\phi|U_{\mathscr M_2}U_{\mathscr M_1}|\psi\rangle
+=
+\sum_\alpha
+\langle\phi|U_{\mathscr M_2}|e_\alpha\rangle
+\langle e_\alpha|U_{\mathscr M_1}|\psi\rangle.
+\]
+
+The intermediate-state sum is the quantum version of composing the two region amplitudes after matching their common boundary data.
+
+### 19.4 The fixed-area Gaussian state and Fock space
+
+At fixed corner area \(\mathscr A\), the paper chooses a Gaussian state for each independent canonical pair. For each mode, its center and width specify the expectation values and fluctuations of the corresponding canonical variables.
+
+The resulting excitations form a bosonic Fock space:
+
+\[
+\mathcal K_{\mathscr A}
+\simeq
+\bigoplus_{m=0}^{\infty}
+\operatorname{Sym}^{m}\ell^2(\mathbb N).
+\]
+
+This is an infinite-dimensional space. It includes arbitrary occupation numbers of the countably many radiative and corner modes in the construction.
+
+The paper also shows that the incoming observables at fixed area generate
+
+\[
+\mathcal M_{\mathscr A}
+=
+\mathcal B(\mathcal K_{\mathscr A}).
+\]
+
+Thus, before imposing the later clock restriction, the fixed-area Fock sector is not finite-dimensional.
+
+### 19.5 The area-changing observables
+
+The area operator is related to the generator of a uniform relative boost at the corner. The paper uses the boost transformation of a graviton insertion to identify its boost frequency with a change in corner area:
+
+\[
+\widehat{\mathscr A}\,a|i\rangle
+=
+(\mathscr A_i+8\pi G_N\hbar k)\,a|i\rangle.
+\]
+
+The source-generated operators can therefore move states between different corner-area sectors. The full Hilbert space must include more than a single fixed-area Fock space.
+
+The paper constructs the inner products between such preparations by extending the Gaussian state from the incoming subalgebra to a pure state \(\omega\) on the full observable algebra \(\mathcal A\).
+
+### 19.6 GNS construction and the type-I result
+
+Given the state \(\omega\), the GNS inner product is
+
+\[
+\langle a|b\rangle_\omega=\omega(a^\dagger b).
+\]
+
+Preparations of zero norm are identified, and the resulting space is completed. The observable algebra acts by left multiplication.
+
+The paper chooses a **pure extension** of the incoming Gaussian state to the full algebra. In the corresponding GNS representation, purity implies irreducibility. The represented von Neumann algebra is therefore
+
+\[
+\pi_\omega(\mathcal A)''
+=
+\mathcal B(\mathcal H_\omega),
+\]
+
+which is a type-I factor.
+
+The scope of this conclusion must be kept exact:
+- it is a statement about the particular observable algebra and pure-state GNS representation constructed in the paper;
+- it is not a claim that every local algebra in quantum field theory is type I;
+- it is not a claim that every possible state or representation of quantum gravity has this property;
+- it does not by itself imply a finite-dimensional Hilbert space.
+
+Indeed, the paper explicitly states that \(\mathcal H_\omega\) is infinite-dimensional before the clock restriction is imposed.
+
+### 19.7 Unitary evolution and the norm argument
+
+For an admissible deformation representing evolution between caps, the paper obtains a unitary \(U_{\mathscr M}\) in the observable algebra. The GNS norm satisfies
+
+\[
+\|\,|U_{\mathscr M}b\rangle\,\|_\omega^2
+=
+\omega(b^\dagger U_{\mathscr M}^\dagger U_{\mathscr M}b)
+=
+\omega(b^\dagger b).
+\]
+
+Thus the evolution preserves the norm, preserves the null vectors used in forming the GNS quotient, and extends continuously to a unitary action on the Hilbert space.
+
+This is the mathematical basis for composing the transition amplitudes consistently in the construction.
+
+### 19.8 Why the intermediate-state sum converges absolutely
+
+The paper's finite-amplitude claim must be stated accurately.
+
+It does not say that the intermediate slice has only finitely many possible states. The sum can range over an infinite orthonormal basis. Instead, the two sets of amplitude coefficients are components of norm-preserving evolved states. Cauchy–Schwarz gives
+
+\[
+\sum_\alpha
+\left|
+\langle\phi|U_{\mathscr M_2}|e_\alpha\rangle
+\langle e_\alpha|U_{\mathscr M_1}|\psi\rangle
+\right|
+\leq
+\|\phi\|\,\|\psi\|.
+\]
+
+The absolute convergence follows from square-summability and unitarity, not from truncating the intermediate Hilbert space to a finite number of states.
+
+This distinction is essential. The paper has two separate claims:
+1. an absolute-convergence result for the composition sum over intermediate states at finite \(G_N\);
+2. a later finite-dimensionality result for a bounded macroscopic causal diamond after restricting the gravitational clock.
+
+They must not be collapsed into one argument.
+
+### 19.9 What is established, and what remains to audit?
+
+**Established as the paper's construction:**
+- the reduced symplectic form fixes the Weyl commutation relations;
+- source deformations define an algebra of observables before a representation is chosen;
+- Gaussian states define fixed-area Fock sectors;
+- a pure extension yields the stated GNS representation and type-I factor;
+- admissible evolution acts unitarily;
+- the intermediate-state composition sum is absolutely convergent by Cauchy–Schwarz.
+
+**Still requiring independent scrutiny:**
+- the full domain and operator-theoretic details of the unbounded canonical and source operators;
+- the existence and role of the chosen pure extension for the full algebra;
+- the precise assumptions under which every source deformation defines an admissible unitary;
+- the treatment of all boundary phases and contact terms;
+- the later clock restriction and its finite-dimensionality conclusion.
+
+### 19.10 GUA-W comparison — preserve causal order and source hierarchy
+
+The paper offers a technical example in which the order of operations matters:
+
+**Reduced classical relationships → commutation relations → observable algebra → state/representation → unitary evolution → composed amplitudes.**
+
+This may be investigated as a scientific example of a system whose later operations depend on relationships established upstream.
+
+It does not establish that the GUA-W runtime is a quantum observable algebra, that its stages are commutators, or that the Hilbert space corresponds to a GUA-W state. The comparison is limited to the methodological question of whether downstream operations preserve the relationships fixed by their source construction.
+
+### 19.11 Technical pass 3 disposition
+
+| Question | Finding | Status |
+|---|---|---|
+| Are commutators chosen independently? | No. They are fixed by the inverse reduced symplectic form through Weyl relations. | Supported by source |
+| Are observables defined only after a Hilbert space? | No. The source-deformation algebra is constructed before selecting a representation. | Supported by source |
+| Is the fixed-area Fock space finite? | No. It is infinite-dimensional. | Explicit in source |
+| Why is the represented algebra type I? | The chosen pure-state GNS representation is irreducible, giving the full bounded-operator algebra. | Supported by source |
+| Does type I mean finite-dimensional? | No. The paper's own GNS space is infinite-dimensional before clock restriction. | Explicit in source |
+| Why does the intermediate-state sum converge? | Cauchy–Schwarz and norm preservation, even when the intermediate basis is infinite. | Supported by source |
+| Is the finite causal-diamond dimension proved by this convergence argument? | No. The finite-dimensional result is a separate later clock-restriction argument. | Distinction established |
+
+### 19.12 Next technical pass
+
+The next pass must focus on the paper's most consequential and most delicate claim:
+
+**How does a bounded gravitational clock, together with the positive shear operator, restrict the allowed graviton states strongly enough to make the Hilbert space of a macroscopic causal diamond finite-dimensional?**
+
+That audit must reconstruct:
+1. the operator \(\widehat\Xi_y(v)\) and its positivity;
+2. the ordered clock operator and its self-adjointness domain;
+3. the bound relating the clock reading to corner area;
+4. the count of allowed graviton excitations;
+5. the treatment of different spatial topologies and null states;
+6. the transition from finite-dimensionality to the area spectrum and entropy.
+
+No conclusion about finite dimensionality should be accepted until each step is traced.
+
+## 20. Additional source references for technical pass 3
+
+- Chandrasekaran, arXiv:2611.34924v1, §4.1, equations (4.1)–(4.5): source deformations, observable algebra, and causal composition.
+- §4.2, equations (4.7)–(4.19): Gaussian states, Fock space, area-changing insertions, GNS construction, type-I factor, and unitary evolution.
+- §4.3, equations (4.20)–(4.28): Weyl relations, positive shear operator, clock operator, and source insertions.
+- §4.4, equations (4.29)–(4.31): intermediate-state composition and absolute convergence.
+- https://arxiv.org/html/2611.34924v1
+
+
+## 21. Change record
 
 - 2026-11-30: Created the initial study of arXiv:2611.34924v1.
 - 2026-11-30: Added Technical Pass 1, reconstructing null initial data, the focusing constraint, the reduced phase space, and the boundary/gauge distinction.
 - 2026-11-30: Added Technical Pass 2, tracing the symplectic potential, radiative and corner variables, surface charges, reduced Hamiltonian, and gluing cancellations.
+- 2026-11-30: Added Technical Pass 3, reconstructing the observable algebra, Weyl relations, Gaussian Fock sectors, pure-state GNS representation, type-I result, and absolute convergence argument.
 - Recorded source claims separately from interpretation and GUA-W comparison.
 - Preserved unresolved mathematical and empirical questions.
 - No GUA-W source or architectural definition was modified.
