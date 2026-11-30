@@ -2843,3 +2843,348 @@ The completed GUA-W architecture remains unchanged.
 - Identified mathematical, laboratory, astrophysical, and cosmological routes for independent tests.
 - Added Triple Constraint dispositions, limitations, and unresolved questions.
 - No GUA-W architectural component, definition, sequence, or governing source was added or changed.
+
+
+---
+
+## 74. Technical pass 11 — comparative foundations of quantum-gravity programs
+
+### 74.1 Governing question
+
+Do independent quantum-gravity programs converge on a common underlying physical structure, or do they reach selected similar results through fundamentally different assumptions and mechanisms?
+
+The comparison must not assume that every program has the same goal. Some seek a quantum theory of gravity alone; others seek a unification of gravity with the other interactions. Some quantize gravitational geometry; others replace the microscopic description of spacetime, or seek a consistent ultraviolet completion of gravitational field theory.
+
+The comparison therefore records each program's actual starting point before comparing its results.
+
+### 74.2 A necessary baseline: what all programs are trying to reconcile
+
+General relativity treats gravitation as dynamical spacetime geometry. Matter and energy are related to curvature through Einstein's field equations. Ordinary quantum field theory, in its standard formulations, describes quantum fields on a specified spacetime background.
+
+The tension is not simply that one theory is quantum and the other is not. It is that the geometry that determines localization, causal structure, and the meaning of time in general relativity is itself dynamical, while conventional quantum field theory ordinarily presupposes a background on which fields and their evolution are defined.
+
+A quantum-gravity theory must therefore clarify:
+- what is quantized: matter on geometry, the gravitational field, geometry itself, or a more primitive structure;
+- what counts as a physical state and observable;
+- how causal and temporal relations are defined when geometry is quantum;
+- how the theory recovers tested general relativity and quantum field theory in their respective domains.
+
+There is no single generally accepted quantum-gravity theory at present. The approaches also differ in ambition: string theory has traditionally sought a wider unification, while LQG is more directly a quantization program for gravity. These differences matter when comparing their claims.
+
+### 74.3 String theory — extended objects and dual descriptions
+
+**Primitive starting point:** one-dimensional extended objects (strings), with open and closed sectors in the familiar formulations. Their excitations include a massless spin-two mode interpreted as the graviton. Consistent superstring formulations introduce additional dimensions and other structures.
+
+**Mathematical machinery:** worldsheet quantum field theory, conformal field theory, perturbation theory, D-branes, dualities, and, in particular settings, gauge/gravity duality.
+
+**Treatment of spacetime:** perturbative formulations commonly describe strings relative to a chosen target-space background. This is not the end of the story: dualities and nonperturbative developments can relate descriptions with apparently different spacetime structures. AdS/CFT gives a particularly sharp example in which a gravitational bulk description is dual to a nongravitational boundary theory.
+
+**Treatment of time:** time is present in the target-space and worldsheet formulations, but its physical interpretation and the relation between dual descriptions depend on the construction. The existence of dual descriptions does not by itself provide a completed, universal account of time's origin.
+
+**What is achieved:** string perturbation theory supplies a mathematically powerful framework containing a graviton mode; dualities connect apparently different formulations; AdS/CFT gives controlled examples of a relation between gravitational and nongravitational descriptions.
+
+**What remains unresolved:** a complete nonperturbative definition of the theory in general backgrounds, selection of a vacuum or construction corresponding to our universe, and a decisive connection to distinctive empirical predictions. M-theory is a proposed broader framework, not a completed universally accepted formulation.
+
+**Background-independence qualification:** it is too simple to label all string theory background-dependent or all string theory background-independent. Perturbative worldsheet formulations often take a target-space background as input. Holographic dualities and string-field-theoretic developments complicate the assessment. The 2023 analysis by James Read emphasizes that the verdict depends on the definition of background independence; a 2026 study of string field theory reaches a similarly qualified conclusion.
+
+**Finding:** string theory provides a substantial quantum framework with gravitational content and powerful dualities. Its strongest geometric-emergence claims are established within specified constructions, not as a universal experimentally confirmed derivation of our spacetime.
+
+### 74.4 Loop quantum gravity — quantized gravitational geometry
+
+**Primitive starting point:** the gravitational field of general relativity, reformulated in connection variables and quantized using canonical methods.
+
+**Mathematical machinery:** holonomies, fluxes, an SU(2)-based connection formulation, spin-network states, geometric operators, and constraints inherited from general relativity.
+
+Spin networks are not simply pictures of particles connected by ordinary physical wires. They are mathematical quantum states whose graph labels and representation data encode quantum-geometric information. In the standard kinematical construction, area and volume operators have discrete spectra.
+
+**Treatment of spacetime:** LQG attempts to quantize geometry without selecting a fixed classical spacetime metric as the physical background. Its kinematical results concern quantum geometry; they do not by themselves show that every spin-network state describes a smooth classical spacetime.
+
+**Treatment of time:** canonical LQG inherits the problem of time from canonical general relativity. The Hamiltonian constraint and the construction of physical observables make the interpretation of evolution nontrivial. Relational-clock strategies are investigated, but the general issue is not simply solved by writing a clock variable into the model.
+
+**Covariant development:** spin-foam models describe transition amplitudes between spin-network boundary states. They provide a path-integral or history-based route to dynamics. The relation between canonical and covariant formulations, and the control of the full physical dynamics, remain important research questions.
+
+**What is achieved:** a mathematically developed kinematical framework; discrete spectra for selected geometric operators; black-hole entropy results in specified isolated-horizon constructions; and semiclassical investigations of how classical geometry may be recovered.
+
+**What remains unresolved:** construction and control of the full physical Hilbert space, the Hamiltonian constraint, robust semiclassical and continuum limits, generic matter coupling, and the derivation of distinctive testable predictions.
+
+**Finding:** LQG directly quantizes gravitational geometry rather than beginning with a universal non-geometric information substrate. It is a serious background-independent program, but discrete geometric spectra are kinematical results and do not alone establish complete quantum spacetime dynamics.
+
+### 74.5 Causal Set Theory — events and causal order
+
+**Primitive starting point:** a locally finite partially ordered set. Its elements represent elementary events; its order relation represents causal precedence. Local finiteness means that the number of elements between any causally related pair is finite.
+
+The causal-set proposal uses a key feature of continuum relativity: under suitable conditions, causal order together with volume information captures much of the spacetime structure. In a causal set, the number of elements in a region plays the role of volume.
+
+**Mathematical machinery:** partial orders, random Poisson sprinklings, discrete causal-set actions, path sums over causal sets, and growth dynamics in selected formulations.
+
+**Treatment of spacetime:** the continuum manifold and metric are not the primitive input in the fundamental proposal. The aim is to recover an approximately continuous spacetime from discrete causal order and cardinality.
+
+A critical distinction is required. Sprinkling a causal set into an already specified Lorentzian manifold demonstrates how a causal set can approximate that manifold. It does not, by itself, demonstrate the reverse direction: that a generic causal set dynamically produces a realistic continuum.
+
+**Treatment of time:** causal order is fundamental to the construction. Some growth models describe the addition of elements in a sequential process, but the interpretation of that growth as physical becoming rather than a mathematical labeling or gauge description requires further argument.
+
+**What is achieved:** causal-set kinematics; methods for reconstructing continuum dimension and geometric information from suitable causal sets; discrete action proposals that approach continuum gravitational actions in appropriate limits; and recent work on suppressing non-manifold-like causal sets in path sums.
+
+**What remains unresolved:** explaining why the physically relevant causal sets yield a realistic continuum, controlling the path sum, defining suitable dynamics and observables, and recovering realistic matter physics.
+
+A 2024 review by Steven Carlip reports a significant result: most non-manifold-like causal sets can be strongly suppressed in a gravitational path-integral treatment. But the author explicitly states that this does not yet demonstrate continuum emergence, because the remaining unsuppressed causal sets are not sufficiently understood.
+
+**Finding:** causal-set theory is the clearest of the programs in this comparison to make causal order itself a primitive ingredient. Its continuum-recovery problem remains central.
+
+### 74.6 Asymptotic Safety — ultraviolet completion through renormalization
+
+**Primitive starting point:** gravitational field theory and its scale-dependent couplings, usually expressed through a scale-dependent effective action.
+
+**Mathematical machinery:** renormalization-group flow, beta functions, functional renormalization-group equations, effective actions, and finite truncations of the space of possible operators.
+
+The central proposal is that gravity may possess a non-Gaussian ultraviolet fixed point. If the flow approaches such a fixed point at high energies with a sufficiently predictive number of relevant directions, the theory could be nonperturbatively renormalizable and remain predictive at arbitrarily high energies.
+
+**Treatment of spacetime:** the metric or related gravitational variables remain central to the description. The program does not generally begin by replacing spacetime with discrete events or strings. Background-field methods are often used computationally, and background dependence must be controlled when interpreting the resulting flow.
+
+**Treatment of time:** Lorentzian formulations are being developed, while many established calculations use Euclidean or analytically continued settings. The relationship between the renormalization-group description and physical Lorentzian observables is an important technical issue.
+
+**What is achieved:** nontrivial fixed points have appeared in many functional-renormalization-group calculations and other approximation schemes. A 2024 Lorentzian study finds a nontrivial fixed point in the Einstein-Hilbert truncation using universal contributions to the flow.
+
+**What remains unresolved:** whether the fixed point persists in the full, untruncated theory; whether the number of relevant parameters is finite and stable; how gauge and background dependence are controlled; and how the theory yields unambiguous physical observables.
+
+The qualification matters: a fixed point found in a finite truncation is evidence for the scenario, not proof that the complete theory exists and is predictive.
+
+**Finding:** asymptotic safety seeks a quantum completion of gravitational field theory through renormalization. It does not require the claim that spacetime is made of a particular discrete substance or that geometry is universally derived from entanglement.
+
+### 74.7 Spin foams and Group Field Theory — histories and quantum-geometric building blocks
+
+These approaches are related but should not be collapsed into one formulation.
+
+**Spin foams:** a covariant framework in which spin-network states are connected through a higher-dimensional combinatorial structure, often represented by a two-complex. Representation labels and amplitudes encode quantum-geometric information. A spin-foam amplitude sums over possible histories or geometries subject to the model's rules.
+
+**Group Field Theory:** a field-theoretic framework whose field arguments live on group manifolds and whose quanta can be interpreted as elementary building blocks of quantum geometry. Its perturbative expansion generates combinatorial structures related to spin foams. Interactions can combine the elementary quanta into larger complexes.
+
+**Treatment of spacetime:** both seek to describe quantum geometry through structures that are not simply a pre-existing smooth metric spacetime. Spin foams emphasize transition histories; GFT emphasizes field quanta and their interactions.
+
+**Treatment of time:** covariant spin-foam amplitudes are not ordinary evolution in an external universal time parameter. Canonical GFT formulations face a version of the problem of time, and relational-clock approaches are studied.
+
+**What is achieved:** precise links between spin-network boundary data, spin-foam amplitudes, and group-field-theoretic expansions; cosmological models and condensate approaches; and a research program for continuum or hydrodynamic behavior from many quantum-geometric constituents.
+
+**What remains unresolved:** the relation between canonical and covariant GFT formulations, the physical interpretation of the fundamental quanta, control of the continuum limit, and the demonstration that the resulting collective phase reproduces realistic four-dimensional spacetime and matter.
+
+A 2024 foundational analysis by Álvaro Mozota Frauca argues that the relationship between covariant and canonical GFT is not fully justified and identifies interpretive and time-related difficulties. This is a critical scholarly assessment, not a consensus verdict that the whole program is invalid.
+
+**Finding:** spin foams and GFT share important mathematical structures with LQG and other discrete approaches. Shared combinatorial structures do not establish identical ontologies or equivalent dynamics.
+
+### 74.8 A related comparison: Causal Dynamical Triangulations
+
+CDT should be included as a closely related discrete, nonperturbative program even though it is not one of the six principal entries in the handoff.
+
+**Primitive starting point:** a regulated sum over piecewise-flat Lorentzian spacetime geometries assembled from simplices, with causal restrictions on the triangulations.
+
+**Mathematical machinery:** Regge-like discretization, a gravitational path integral, Monte Carlo simulations, phase diagrams, and continuum-limit analysis.
+
+**Treatment of spacetime:** CDT sums over discrete geometric histories rather than beginning with a single fixed continuum metric. Its causal restrictions are designed to preserve important aspects of Lorentzian time structure.
+
+**What is achieved:** numerical simulations exhibit an extended four-dimensional de Sitter-like phase whose large-scale volume behavior is consistent with a semiclassical spacetime.
+
+**What remains unresolved:** the full continuum limit, the recovery of all physical observables and matter sectors, and the universality of the results beyond the explored ensembles.
+
+The 2024 handbook chapter by Jakub Gizbert-Studnicki reviews the semiclassical and prospective continuum limits. The existence of a de Sitter-like phase is an important numerical result, but it should not be confused with a completed derivation of the universe's microscopic structure.
+
+### 74.9 The conservative baseline: gravitational effective field theory
+
+A comparison of candidate ultraviolet programs should not omit the established low-energy effective-field-theory treatment of gravity.
+
+In this approach, general relativity is treated as a low-energy effective field theory. Quantum corrections can be calculated systematically at energies below the scale where the effective description loses predictive power without a specified ultraviolet completion.
+
+This does not solve the full quantum-gravity problem. It does establish that quantum gravitational effects can be treated consistently in a controlled low-energy regime.
+
+The distinction is important:
+- effective field theory is a controlled low-energy framework;
+- asymptotic safety seeks an ultraviolet completion through a fixed point;
+- string theory seeks a broader quantum framework;
+- LQG and discrete approaches seek different quantizations or microscopic structures.
+
+These are different achievements and should not be ranked as if they had all answered the same question.
+
+### 74.10 Comparative matrix
+
+| Program | Starting structure | Geometry status | Time / dynamics | Principal achievement | Central unresolved issue |
+|---|---|---|---|---|---|
+| String theory | Extended strings, branes, worldsheet fields | Backgrounds in perturbative formulations; dual descriptions can alter geometric interpretation | Worldsheet and target-space dynamics; nonperturbative time interpretation varies | Graviton mode, dualities, AdS/CFT | General nonperturbative definition and connection to our universe |
+| LQG | Connection variables, holonomies, fluxes, spin networks | Quantum geometry; aims at background independence | Canonical constraints and covariant spin foams | Discrete geometric spectra and developed kinematics | Full physical dynamics and classical continuum |
+| Causal sets | Discrete events and partial causal order | Continuum geometry sought as an emergent approximation | Causal order and path-sum/growth models | Discrete causal structure and candidate continuum action | Why realistic manifold-like spacetime dominates |
+| Asymptotic safety | Scale-dependent gravitational field theory | Metric/gravitational variables remain central | Renormalization-group flow | Repeated fixed-point evidence in approximations | Full-theory fixed point and predictive observables |
+| Spin foams | Spin networks and two-complex histories | Quantum-geometric histories | Covariant transition amplitudes | Explicit models connecting quantum boundary states and histories | Controlled dynamics and continuum limit |
+| Group field theory | Group-valued fields and quantum-geometric quanta | Collective geometry sought from interacting quanta | Field interactions; canonical and covariant versions | Links to spin foams and condensate cosmology | Formulation equivalence and physical interpretation |
+| CDT | Causally restricted triangulated geometries | Continuum geometry sought from a regulated ensemble | Lorentzian-inspired path sum and numerical dynamics | Four-dimensional semiclassical de Sitter-like phase | Continuum universality and full physical content |
+| Gravitational EFT | Metric and matter fields on a low-energy spacetime description | Classical background/metric description in its domain | Perturbative quantum corrections | Controlled low-energy quantum gravity calculations | Ultraviolet completion |
+
+### 74.11 Background independence is not a simple yes/no label
+
+The phrase *background independent* is frequently used as though it had one universally agreed technical meaning. It does not.
+
+At minimum, a comparison must ask:
+1. Is a fixed metric or spacetime geometry supplied as an input?
+2. Is that geometry dynamically varied or merely used to define the theory?
+3. Are coordinate or foliation choices physically irrelevant after constraints are imposed?
+4. Can the theory describe changes in topology or causal structure?
+5. Are physical observables independent of arbitrary background choices?
+6. Does a proposed background-independent formulation remain background independent after regularization, truncation, or approximation?
+
+LQG is background independent in important standard senses, although its canonical formulation introduces a foliation as part of its technical construction. Perturbative string theory usually uses a target-space background, while holographic duality and string-field-theory developments make the broader classification more subtle. Asymptotic-safety calculations often use background-field methods, so the role of the auxiliary background must be carefully distinguished from the physical metric.
+
+**Finding:** background independence is a property to be assessed formulation by formulation and with a stated definition. It is not a badge that automatically proves physical completeness.
+
+### 74.12 What genuinely converges across the programs?
+
+There are several levels of convergence.
+
+**A. Shared target**
+
+All of these programs seek to address the failure of current descriptions to provide a complete account of gravity and quantum physics in regimes where both are important.
+
+This is convergence on a problem, not a shared microscopic ontology.
+
+**B. Shared recovery requirement**
+
+Any viable approach must recover general relativity in its tested classical regime and reproduce appropriate quantum-field behavior for matter and interactions where those theories are successful.
+
+This is convergence on a required limit, not proof that the microscopic structures are identical.
+
+**C. Shared mathematical tools**
+
+Some approaches use:
+- Hilbert spaces and quantum states;
+- path integrals and transition amplitudes;
+- discrete complexes and combinatorial structures;
+- renormalization and continuum limits;
+- geometric operators and symmetry constraints;
+- entanglement and information-theoretic quantities.
+
+The same mathematical tool can be used in different physical theories. Its appearance in multiple programs does not make the programs equivalent.
+
+**D. More specific structural overlap**
+
+LQG, spin foams, and GFT have particularly close technical relationships. Discrete structures and spin-foam-like amplitudes also connect to some triangulation and matrix-model approaches. These overlaps are real and worth investigating.
+
+But even here, one must distinguish:
+- a shared mathematical representation;
+- a shared kinematical state space;
+- equivalent dynamical amplitudes;
+- equivalent physical observables;
+- a common microscopic ontology.
+
+Evidence for one does not automatically establish the others.
+
+### 74.13 The central result — convergence without forced identity
+
+The current comparison supports the following distinctions:
+
+1. **String theory and LQG** approach quantum gravity from substantially different starting points: extended-object quantum theory and quantized gravitational geometry, respectively.
+2. **Causal-set theory** makes discrete causal order fundamental and attempts to recover a continuum.
+3. **Asymptotic safety** seeks a predictive ultraviolet fixed point for gravitational field theory rather than necessarily replacing the geometric variables.
+4. **Spin foams and GFT** have close structural connections to quantum-geometric discrete approaches, but their formulations and interpretations are not automatically equivalent.
+5. **CDT** supplies numerical evidence for an extended semiclassical spacetime phase in a regulated ensemble.
+6. **Effective field theory** provides a controlled low-energy baseline without claiming to solve the ultraviolet problem.
+
+The most defensible common ground is methodological and physical: each program must explain how a successful low-energy spacetime description arises or remains valid, how quantum consistency is maintained, and how the theory can be tested or constrained.
+
+**No common microscopic substance, universal causal mechanism, or complete shared ontology has been established by these overlaps.**
+
+### 74.14 Independent discrimination tests
+
+A serious comparison requires results that could distinguish the programs, not merely examples that each can accommodate.
+
+Candidate tests and requirements include:
+
+- **Classical-limit tests:** demonstrate recovery of Einstein dynamics, gravitational waves, and appropriate matter couplings in controlled regimes.
+- **Lorentz and causal tests:** identify whether a program predicts measurable deviations from Lorentz invariance, locality, or standard causal propagation.
+- **Cosmological tests:** derive specific, quantitative predictions for primordial perturbations, early-universe evolution, or possible bounce signatures.
+- **Black-hole tests:** identify distinctive corrections to entropy, evaporation, ringdown, or horizon behavior.
+- **Quantum-mediator tests:** establish whether gravity can generate entanglement under clearly stated locality and mediator assumptions.
+- **Mathematical consistency tests:** demonstrate that physical Hilbert spaces, constraints, amplitudes, and continuum limits are well defined and stable under improvements.
+- **Universality tests:** show that the macroscopic physics does not depend on arbitrary discretization, gauge, truncation, or representation choices.
+
+A theory that can reproduce an already-known result has passed an important consistency test. It has not necessarily produced a distinctive confirmation.
+
+### 74.15 Triple Constraint examination — technical pass 11
+
+| Claim | Biblical compliance | Scientific coherence | GUA-W consistency | Disposition |
+|---|---|---|---|---|
+| Quantum gravity remains an open theoretical problem with several competing approaches. | No biblical claim is inferred. | Supported by the research landscape. | Preserves the distinction between investigation and established knowledge. | Accepted |
+| String theory contains gravitational modes and controlled holographic dualities. | No theological conclusion is required. | Supported within the specified formulations. | Does not identify a mathematical duality with the GUA-W hierarchy. | Accepted with scope |
+| LQG has discrete spectra for selected geometric operators. | No biblical conclusion is required. | Supported within its kinematical construction. | Does not equate discrete geometry with GUA-W Structure. | Accepted with scope |
+| Causal order and discrete cardinality can encode substantial spacetime information. | No theological conclusion is required. | Supported in the causal-set framework. | Does not establish that causality is the ultimate Author or source. | Accepted with scope |
+| Causal-set theory has demonstrated the complete emergence of realistic continuum spacetime. | No biblical conclusion is required. | Exceeds the current result; manifold recovery remains open. | Would register an incomplete derivation as completion. | Rejected |
+| Asymptotic safety has a nontrivial fixed point in specified approximations. | No theological conclusion is required. | Supported in particular truncations and calculations. | Does not identify a fixed point with a GUA-W constraint or source. | Accepted with scope |
+| A fixed point in one truncation proves the complete theory is ultraviolet complete. | No biblical conclusion is required. | Not established by the finite approximation. | Would confuse a partial result with a completed structure. | Rejected |
+| Spin foams and GFT have meaningful structural connections to LQG. | No theological conclusion is required. | Supported at the mathematical and formal level. | Does not force identity of physical mechanisms. | Accepted with scope |
+| A de Sitter-like phase in CDT simulations is a completed derivation of our universe. | No biblical conclusion is required. | Exceeds the numerical result and its model scope. | Would force a model result into universal identity. | Rejected |
+| All programs converge on the same microscopic ontology. | No biblical conclusion is required. | Not established. | Would manufacture unity from shared goals and selected tools. | Rejected |
+| Different programs can recover aspects of the same classical gravitational physics through distinct mathematical structures. | No biblical conclusion is required. | Supported as a broad research pattern, with program-specific limits. | Allows legitimate comparison without forced equivalence. | Accepted with scope |
+
+### 74.16 GUA-W registration — preserve the hierarchy and the distinctions
+
+This pass registers the following:
+
+1. **Disciplinary finding:** quantum-gravity programs use substantially different primitive mathematical structures and research strategies.
+2. **Supported inference:** some programs share discrete geometric tools, path-integral methods, quantum states, or continuum-recovery problems.
+3. **Unresolved:** whether any of these programs, or a synthesis of them, describes the physical microstructure of our universe.
+4. **Unresolved:** whether spacetime is fundamental, emergent, or represented differently in a deeper physical theory.
+5. **GUA-W relationship:** scientific descriptions may be compared as distinct investigations of one physical Creation. Similarity of mathematical structure is not identity of physical cause.
+6. **Admissibility discipline:** no approach is promoted to GUA-W architecture merely because it offers a compelling analogy to Structure, Constraint, Pattern, or Witness.
+7. **Hierarchy preserved:** a scientific model describes or investigates physical reality; it does not become the Author of the reality it models.
+
+No GUA-W architectural component, definition, sequence, or governing source is altered.
+
+### 74.17 Limitations and counter-evidence
+
+- The programs are not all equally mature, and their achievements are not directly comparable by a single score.
+- Some results are kinematical; others concern dynamics, numerical ensembles, perturbative expansions, or dualities.
+- A discrete spectrum does not prove that physical spacetime is a discrete lattice.
+- A successful semiclassical limit does not uniquely identify the microscopic theory.
+- A duality may establish equivalence between descriptions without deciding which description is ontologically fundamental.
+- A fixed point in a truncated renormalization-group flow does not establish the complete fixed-point theory.
+- A continuum approximation constructed from a known manifold does not prove that the reverse emergence problem has been solved.
+- Shared combinatorial or information-theoretic tools do not establish a shared physical substance.
+- No distinctive experimental result currently selects one of these programs as the complete theory of quantum gravity.
+
+### 74.18 Unresolved questions and next technical pass
+
+1. Can the classical spacetime limit be derived in a controlled way from each program, including matter, causal structure, and local observables?
+2. Which programs possess a well-defined physical Hilbert space or equivalent complete state space?
+3. Which approaches can change topology or causal structure, and which assume restrictions that exclude such possibilities?
+4. Can LQG and spin-foam formulations be shown to yield the same physical observables in a controlled regime?
+5. Can GFT's canonical and covariant formulations be connected beyond heuristic correspondence?
+6. Can causal-set path sums establish a realistic continuum without imposing manifold-like structure by hand?
+7. Does the asymptotic-safety fixed point survive systematic truncation improvements and the transition to physical Lorentzian observables?
+8. Which string-theory dualities provide genuinely background-independent information, and which still depend on background choices?
+9. Can CDT's semiclassical phase be connected to a universal continuum theory with realistic matter?
+10. Which observable predictions genuinely distinguish the programs rather than merely reproduce the common low-energy limit?
+11. Is there a deeper mathematical structure shared by the programs that can be derived independently rather than imposed by analogy?
+12. If a common structure is eventually found, does it represent a common mathematical language, a common physical mechanism, or merely equivalent descriptions of the same observables?
+
+## 75. References — technical pass 11
+
+1. Thomas Thiemann, “Quantum Gravity,” Stanford Encyclopedia of Philosophy, substantive revision 2024; archived Summer 2025 edition. https://plato.stanford.edu/archives/sum2025/entries/quantum-gravity/
+2. James Read, “Quantum Theories of Spacetime,” in *The Philosophy of Cosmology and Quantum Gravity* (Oxford University Press, 2023), chapter 5. https://doi.org/10.1093/oso/9780192889119.003.0005
+3. Sam Carlip, “Causal sets and an emerging continuum,” *General Relativity and Gravitation* 56, 95 (2024). https://doi.org/10.1007/s10714-024-03281-1
+4. Álvaro Mozota Frauca, “Foundational Issues in Group Field Theory,” *Foundations of Physics* 54, 33 (2024). https://doi.org/10.1007/s10701-024-00763-9
+5. Edoardo D’Angelo, “Asymptotic safety in Lorentzian quantum gravity,” *Physical Review D* 109, 066012 (2024). https://doi.org/10.1103/PhysRevD.109.066012
+6. Jakub Gizbert-Studnicki, “Semiclassical and Continuum Limits of Four-Dimensional CDT,” *Handbook of Quantum Gravity* (first online 2024). https://doi.org/10.1007/978-981-99-7681-2_95
+7. Martin Bojowald, “Space-Time Physics in Background-Independent Theories of Quantum Gravity,” review. https://par.nsf.gov/servlets/purl/10323778
+8. Matěj Krátký, Bhanu Narra, and James Read, “Is String Field Theory Background Independent?” *Foundations of Physics* (2026). https://doi.org/10.1007/s10701-026-00925-x
+9. Steven Weinberg, “Ultraviolet Divergences in Quantum Theories of Gravitation,” in *General Relativity: An Einstein Centenary Survey* (1979), pp. 790–831.
+10. Martin Reuter, “Nonperturbative Evolution Equation for Quantum Gravity,” *Physical Review D* 57, 971–985 (1998). https://doi.org/10.1103/PhysRevD.57.971
+11. Jan Ambjørn, Jerzy Jurkiewicz, and Renate Loll, “Reconstructing the Universe,” *Physical Review D* 72, 064014 (2005). https://doi.org/10.1103/PhysRevD.72.064014
+12. Lee Smolin, “The Case for Background Independence,” arXiv:hep-th/0507235 (2005). https://arxiv.org/abs/hep-th/0507235
+13. Sam Baron and Baptiste Le Bihan, “Causal Set Theory is (Strongly) Causal,” *Foundations of Physics* 55, 63 (2025). https://doi.org/10.1007/s10701-025-00875-w
+
+## 76. Change record — technical pass 11
+
+- Added a comparative study of string theory, loop quantum gravity, causal-set theory, asymptotic safety, spin foams, and group field theory.
+- Added causal dynamical triangulations as a closely related discrete quantum-gravity program.
+- Added gravitational effective field theory as the low-energy control framework.
+- Distinguished each program's starting structure, mathematical machinery, geometry, time, achievements, and unresolved problems.
+- Clarified that background independence requires a formulation-specific definition and cannot be assigned as a simple universal yes/no label.
+- Identified shared goals, shared recovery requirements, common mathematical tools, and more specific structural overlaps.
+- Distinguished shared mathematical structures from equivalent dynamics, observables, and microscopic ontology.
+- Added independent discrimination tests, Triple Constraint dispositions, limitations, and unresolved questions.
+- No GUA-W architectural component, definition, sequence, or governing source was changed.
