@@ -3791,3 +3791,341 @@ Laboratory gravitational-entanglement proposals are especially important because
 - Added program-by-program observational prospects and an experimental discrimination matrix.
 - Added null-result/falsifiability requirements, Triple Constraint dispositions, and unresolved questions.
 - No GUA-W architectural component, definition, sequence, or governing source was changed.
+
+
+---
+
+## 79. Technical pass 14 — the problem of time, causal order, and relational clocks
+
+### 79.1 Governing question
+
+When a physical theory describes time as fundamental, external, relational, emergent, or absent, what does that claim mean mathematically and operationally?
+
+The comparison must distinguish:
+- coordinate time: a label used in a chosen coordinate system;
+- proper time: elapsed time measured by an ideal clock along a timelike worldline;
+- external evolution parameter: the parameter used in a formulation of quantum dynamics;
+- relational time: change of one physical subsystem described relative to another subsystem serving as a clock;
+- causal order: the relation that determines which events can causally precede others;
+- thermodynamic arrow: the direction associated with increasing entropy under specified coarse-graining and boundary conditions;
+- psychological or experienced passage: not a primitive quantity in the equations under examination.
+
+These concepts are related but not interchangeable. A coordinate parameter is not automatically a clock reading; causal order is not a complete measure of duration; and an entropy gradient is not automatically the fundamental origin of temporal direction.
+
+### 79.2 General relativity — time is geometrical and dynamical
+
+In General Relativity, spacetime is a four-dimensional Lorentzian geometry. The metric determines intervals, light cones, and the proper time accumulated along timelike worldlines.
+
+For an ideal clock following a timelike path, proper time is determined by the metric along that path. In a common sign convention:
+
+\[
+d\tau^2=-\frac{1}{c^2}g_{\mu\nu}dx^\mu dx^\nu
+\]
+
+for metric signature \((-+++ )\).
+
+Coordinate time is not itself an invariant clock reading. Different coordinate choices can describe the same physical spacetime. Different worldlines can accumulate different proper times between events.
+
+There is no universal preferred global time coordinate in generic GR. Some spacetimes admit useful global time functions or foliations; others have more complicated causal structures. The existence and properties of a global time function are mathematical features of the spacetime, not a universal external clock supplied to the theory.
+
+**Finding:** GR does not make time unreal. It makes temporal measurement part of dynamical geometry and distinguishes coordinate labels from physical clock readings.
+
+### 79.3 Canonical GR and the Hamiltonian constraint
+
+Canonical formulations describe spacetime using spatial data on a sequence of hypersurfaces, together with lapse and shift variables specifying how the hypersurfaces are embedded or related.
+
+The Hamiltonian is a combination of constraints. Schematically:
+
+\[
+H_{\mathrm{tot}}=\int d^3x\left(N\mathcal H+N^a\mathcal H_a\right)
+\]
+
+where \(\mathcal H\) is the Hamiltonian (scalar) constraint, \(\mathcal H_a\) are spatial diffeomorphism constraints, \(N\) is the lapse, and \(N^a\) is the shift.
+
+The constraints express the gauge and spacetime-diffeomorphism structure of the theory. In a compact setting without relevant boundary contributions, the total Hamiltonian is constrained rather than functioning as an ordinary external-time evolution generator.
+
+Upon canonical quantization, one encounters a Wheeler–DeWitt-type condition:
+
+\[
+\widehat{\mathcal H}\,\Psi=0
+\]
+
+together with quantum versions of the spatial diffeomorphism constraints.
+
+This is the schematic source of the canonical problem of time: the physical state is constrained by an equation that does not look like the ordinary Schrödinger equation with an external time parameter.
+
+Important qualifications:
+- boundary terms can contribute nonzero Hamiltonian charges in appropriate settings;
+- different canonical formulations and choices of variables alter technical details;
+- the equation above is schematic, since operator ordering, regularization, domains, and physical state spaces are nontrivial;
+- a timeless-looking constraint equation does not by itself prove that physical change is absent.
+
+The problem is how to define physical change and observables without treating a coordinate label as an observable external clock.
+
+### 79.4 Relational observables and clock variables
+
+A relational observable describes one physical quantity when another physical quantity takes a specified value.
+
+For example, rather than asking, “What is the scalar field at external time t?”, one can ask, “What is the value of the scale factor when the scalar field used as a clock reads T?”
+
+This is an attempt to define change through correlations among physical variables.
+
+A clock variable must satisfy demanding conditions:
+- it must have a sufficiently monotonic range in the regime of interest;
+- its correlations with the rest of the system must define useful conditional predictions;
+- its own quantum fluctuations and backreaction must be controlled;
+- the construction must be compatible with the constraints;
+- different admissible clock choices must be compared carefully.
+
+A variable that works as a clock in one sector may fail globally or in another sector. Clock choice is therefore not a harmless substitution.
+
+### 79.5 Page–Wootters relational time
+
+The Page–Wootters proposal considers a total system in a stationary or constrained state, with a clock subsystem correlated or entangled with the remaining system.
+
+The conditional state of the rest of the system, given a particular clock reading, can exhibit evolution relative to that clock even when the total state is stationary.
+
+The conceptual structure is:
+
+1. Consider a clock subsystem and a system of interest.
+2. Describe their joint state.
+3. Condition the system's state on a clock reading.
+4. Study how the conditional state changes as the clock reading changes.
+
+The proposal shows how an effective notion of evolution can arise from correlations without assuming a universal external time parameter at the fundamental level of that model.
+
+However:
+- the clock must be sufficiently well-defined;
+- idealizations about isolation and interactions matter;
+- clock quality, finite resolution, and backreaction affect the result;
+- different formulations of quantum reference frames can have distinct operational interpretations.
+
+A 2025 study by Kuypers and Rijavec analyzes measuring time in a timeless universe using a Page–Wootters framework and explicitly addresses limitations associated with ideal clock isolation. A 2025 Quantum article by Hausmann, Schmidhuber, and Castro-Ruiz compares operational approaches to measurements relative to temporal quantum reference frames.
+
+**Finding:** relational time is a mathematically developed proposal for recovering conditional evolution. It is not a universal proof that time is fundamentally emergent in every quantum-gravity theory.
+
+### 79.6 The multiple-choice problem
+
+If different physical variables can serve as clocks, they may produce different descriptions of evolution after reduction or quantization.
+
+This is known as the multiple-choice problem of time.
+
+The issue is not merely that two clocks have different readings, which is expected in relativity. The deeper issue is that different choices of internal time can lead to inequivalent quantum descriptions, different domains of validity, or different predictions in some formulations.
+
+A satisfactory theory should explain:
+- which clock choices are physically admissible;
+- whether different choices are related by a unitary or otherwise physically meaningful map;
+- which predictions are clock-independent;
+- whether apparent differences are gauge artifacts, approximation effects, or genuine physical inequivalence.
+
+The 2023 analysis by Mozota Frauca raises a critical objection: familiar resolutions using deparametrizable models may not straightforwardly extend to general relativity, which is not generally deparametrizable in the required sense. This is a scholarly argument, not a consensus demonstration that the problem is insoluble.
+
+**Finding:** relational clocks are useful but do not automatically solve the general problem of time.
+
+### 79.7 Semiclassical time from the Wheeler–DeWitt framework
+
+Another strategy seeks ordinary time as an approximation in a semiclassical regime.
+
+A broad outline:
+1. Separate gravitational degrees of freedom into slowly varying semiclassical variables and other quantum degrees of freedom.
+2. Use a WKB-like ansatz for the gravitational state.
+3. Identify an approximate background spacetime from the semiclassical gravitational branch.
+4. Derive an approximate Schrödinger equation for matter fields propagating on that background.
+5. Calculate corrections to the ordinary quantum evolution where the approximation permits.
+
+This is an important bridge between quantum cosmology and quantum field theory on curved spacetime.
+
+But the approximation has a domain:
+- it relies on a suitable semiclassical branch;
+- it can fail near turning points or where the WKB approximation breaks down;
+- multiple branches can carry different effective time descriptions;
+- quantum-gravitational corrections depend on the chosen model and approximation.
+
+**Finding:** semiclassical time can be recovered in appropriate regimes. This does not prove that the same time variable is fundamental at the deepest level.
+
+### 79.8 Causal-set theory — order before duration
+
+Causal-set theory takes a locally finite partial order as fundamental. If element \(x\) precedes element \(y\), the relation encodes a causal precedence relation in the intended continuum interpretation.
+
+For suitable causal sets approximating a Lorentzian manifold:
+- order relations encode causal structure;
+- the number of elements in an interval approximates spacetime volume;
+- together, order and cardinality can encode substantial geometric information.
+
+However, a partial order is not automatically a complete clock:
+- it identifies causal precedence, not a unique elapsed duration for every pair;
+- unrelated elements can be spacelike separated and have no order relation;
+- continuum proper time and volume information require suitable approximation and reconstruction;
+- the physical dynamics selecting realistic causal sets remains an open issue.
+
+The 2019 review by Sumati Surya explains the order-plus-cardinality construction and its continuum interpretation.
+
+**Finding:** causal-set theory makes causal order fundamental in its proposed ontology. It does not thereby solve every question about duration, clock readings, or the thermodynamic arrow.
+
+### 79.9 String theory — background time, duality, and emergent geometry
+
+In perturbative string formulations, a worldsheet theory is commonly defined relative to a target-space background. A target-space time coordinate is part of that description, although the physical interpretation depends on the chosen background and formulation.
+
+String theory also contains dualities in which apparently different geometric descriptions can encode equivalent physics. In holographic settings, a gravitational bulk description can be related to a nongravitational boundary theory.
+
+These results complicate simple statements about whether spacetime or time is fundamental:
+- a perturbative description may use a background time;
+- a dual formulation may reorganize the degrees of freedom;
+- emergent bulk geometry in a particular duality is not a universal proof that all time is emergent;
+- the operational meaning of time must be specified in each construction.
+
+**Finding:** string theory contains examples of nontrivial geometric and spacetime duality, but no single universal conclusion about the ontological status of time follows from them.
+
+### 79.10 Loop quantum gravity and spin foams — canonical constraints and covariant histories
+
+Canonical LQG inherits the Hamiltonian-constraint problem from GR. Its quantum states and operators do not automatically supply an external time variable.
+
+Possible strategies include:
+- relational matter clocks;
+- deparametrized sectors;
+- physical observables defined with respect to reference fields;
+- transition amplitudes and covariant spin-foam histories.
+
+Spin-foam amplitudes are not ordinarily transitions in a pre-existing universal external time. They relate boundary quantum-geometric data through covariant amplitudes.
+
+But a covariant amplitude does not, by itself, explain the operational reading of clocks or the emergence of a macroscopic temporal order. Those require interpretation and recovery of suitable semiclassical observables.
+
+**Finding:** LQG and spin foams provide serious frameworks for treating time without a fixed external background clock, but the physical dynamics and clock interpretation remain active problems.
+
+### 79.11 Group field theory — relational and emergent cosmological time
+
+GFT cosmology often introduces a scalar matter field as a relational clock. The evolution of geometric observables can then be described relative to the scalar field's value.
+
+In condensate models, effective cosmological equations can be derived with respect to that relational variable. In selected models, the effective dynamics reproduce classical Friedmann behavior in an appropriate regime and may exhibit quantum corrections or bounce scenarios.
+
+Limitations:
+- the scalar clock may not be globally monotonic in every solution;
+- condensate and symmetry-reduction assumptions restrict the result;
+- the clock's physical status and backreaction require analysis;
+- relational cosmological evolution is not automatically the same as a complete microscopic account of time.
+
+**Finding:** GFT supplies explicit relational-time constructions in selected cosmological models, not a universal solution to time in all spacetime regimes.
+
+### 79.12 Asymptotic safety — scale is not time
+
+Asymptotic-safety calculations often describe the scale dependence of effective couplings through a renormalization-group parameter, commonly written \(k\).
+
+This parameter labels a coarse-graining or momentum scale. It is not ordinary physical time.
+
+A flow from ultraviolet to infrared means a change in the resolution scale at which the effective description is evaluated. It must not be interpreted as the universe literally moving through time from the ultraviolet toward the infrared.
+
+Lorentzian formulations and physical time evolution require additional structure beyond the renormalization-group flow parameter.
+
+**Finding:** renormalization-group scale and temporal evolution are distinct concepts. Their notation as flow variables must not create a false identification.
+
+### 79.13 Causal dynamical triangulations — a distinguished foliation and its limits
+
+CDT uses causally restricted triangulations with a preferred discrete proper-time slicing in its standard construction. The foliation is part of the regulator and construction used to define the ensemble.
+
+The key questions are:
+- whether the continuum limit retains or removes dependence on the regulator foliation;
+- how Lorentzian causal structure is recovered;
+- whether the effective macroscopic time is independent of arbitrary slicing choices;
+- how local observables and matter clocks are recovered.
+
+A discrete proper-time label in the construction is not automatically the final physical time of the continuum theory. Its status depends on the continuum limit and the observables that survive it.
+
+**Finding:** CDT builds causal and temporal structure into its regulated histories. The physical interpretation of the foliation and continuum time requires further demonstration.
+
+### 79.14 Four different arrows and structures of time
+
+The investigation must not collapse four distinct questions:
+
+**A. Causal direction**
+Which events can influence which other events? In relativistic physics this is encoded by light cones and causal relations.
+
+**B. Proper duration**
+How much time does a physical clock accumulate along a worldline? In GR this is determined by the spacetime metric.
+
+**C. Thermodynamic arrow**
+Why do macroscopic processes exhibit a direction associated with increasing entropy? This involves statistical mechanics, coarse-graining, and boundary conditions, especially the low-entropy past hypothesis in cosmological discussions.
+
+**D. Quantum evolution**
+How are quantum states related at different parameter values or conditional clock readings? Standard quantum mechanics uses an external parameter; relational proposals use correlations.
+
+The arrows and structures can be connected, but no single one automatically derives the others.
+
+### 79.15 Comparative time matrix
+
+| Program | Time in formulation | Candidate physical interpretation | Central unresolved issue |
+|---|---|---|---|
+| General Relativity | Coordinate choices plus metric-determined proper time | Clock readings along worldlines; no universal preferred global clock | Global time functions, observables, and causal structure in general spacetimes |
+| Quantum mechanics | Usually external evolution parameter | Laboratory clock and operational time standard | Relation of external parameter to fully dynamical clocks |
+| QFT on curved spacetime | Background spacetime time/causal structure where available | Field evolution relative to a specified geometry | Backreaction and fully dynamical quantum geometry |
+| Canonical quantum gravity / LQG | Hamiltonian and diffeomorphism constraints | Relational observables or recovered semiclassical time | Physical clock construction, constraints, multiple-choice problem |
+| Page–Wootters | Stationary joint state and clock correlations | Conditional evolution relative to clock readings | Clock quality, interactions, operational equivalence |
+| Semiclassical Wheeler–DeWitt | Approximate WKB time from gravitational branch | Matter evolution on emergent semiclassical background | Validity and branch dependence of approximation |
+| Causal sets | Fundamental partial causal order | Causal precedence; duration reconstructed in continuum approximation | Dynamics and physical duration/clock recovery |
+| String theory | Target-space time in many perturbative backgrounds; dual descriptions | Background-specific or duality-dependent time | General nonperturbative and operational status |
+| Spin foams | Covariant histories and amplitudes | Relational/semiclassical temporal observables | Macroscopic clock and causal recovery |
+| GFT | Relational scalar clocks in selected models | Evolution of geometry relative to matter field | Clock validity and generic spacetime dynamics |
+| Asymptotic safety | RG scale parameter plus Lorentzian time where formulated | Physical time in Lorentzian observables | Full Lorentzian dynamics; RG scale is not time |
+| CDT | Discrete proper-time foliation in standard construction | Continuum macroscopic time if regulator-independent | Continuum status of preferred slicing |
+
+### 79.16 Triple Constraint examination — technical pass 14
+
+| Claim | Scientific assessment | Admissibility disposition |
+|---|---|---|
+| GR makes time part of dynamical geometry and distinguishes proper time from coordinate time. | Supported by the theory's metric structure. | Accept. |
+| Canonical quantum gravity faces a problem defining physical change without external time. | Supported as a recognized foundational problem. | Accept. |
+| The Wheeler–DeWitt constraint proves that nothing changes. | Does not follow; relational and semiclassical approaches describe conditional or approximate change. | Reject. |
+| Page–Wootters demonstrates that relational evolution can arise in suitable constrained models. | Supported within its assumptions and constructions. | Accept with scope. |
+| Page–Wootters solves the problem of time for every realistic quantum-gravity theory. | Not established; clock assumptions and generalization remain debated. | Reject. |
+| Causal-set order supplies causal precedence. | Supported by the framework. | Accept. |
+| Causal order alone supplies all physical duration and the thermodynamic arrow. | Does not follow. | Reject. |
+| The RG scale in asymptotic safety is physical time. | Category error; it labels resolution scale. | Reject. |
+| Selected GFT models use matter fields as relational clocks. | Supported within those models. | Accept with scope. |
+| Time is definitively fundamental or definitively emergent in all quantum gravity. | Not established. | Leave unresolved. |
+
+### 79.17 GUA-W registration
+
+1. The scientific literature distinguishes temporal labels, clock readings, causal precedence, relational change, and thermodynamic direction.
+2. A mathematical parameter is not automatically a physical clock.
+3. A partial causal order is not automatically a complete theory of duration.
+4. An effective or relational clock is a physical modeling strategy whose validity must be demonstrated in its domain.
+5. The failure of one time formulation does not prove that time is unreal.
+6. The success of one relational-time construction does not prove that time is universally emergent.
+7. No scientific time variable is equated with a GUA-W architectural component.
+8. No GUA-W component, definition, sequence, or governing source is changed.
+
+### 79.18 Unresolved questions and next technical pass
+
+1. Can a physically complete quantum-gravity theory define clocks and relational observables without relying on a preferred external time?
+2. Under what conditions do different internal clocks yield equivalent quantum predictions?
+3. Can the Page–Wootters construction be extended to realistic interacting clocks with controlled backreaction?
+4. Which aspects of the canonical problem of time are conceptual, which are technical, and which are unresolved mathematical construction problems?
+5. Can causal-set dynamics recover proper time and local clock behavior in a realistic continuum?
+6. Can CDT's continuum limit remove dependence on its preferred discrete foliation?
+7. Can spin-foam and LQG constructions recover operational clock readings and macroscopic causal order?
+8. How does the thermodynamic arrow relate to cosmological boundary conditions in quantum cosmology?
+9. Can quantum evolution and relativistic causal order be unified without treating either as an unexplained external input?
+10. Which statements that time is emergent are backed by an explicit derivation, and which are interpretive proposals?
+11. What measurable difference, if any, follows from competing temporal ontologies?
+12. Can any experiment distinguish an external-time description from a relational-time description when both reproduce the same operational clock correlations?
+
+### 79.19 References — technical pass 14
+
+1. Thomas Thiemann, “Quantum Gravity,” *Stanford Encyclopedia of Philosophy*, Summer 2026 archive. https://plato.stanford.edu/archives/sum2026/entries/quantum-gravity/
+2. Álvaro Mozota Frauca, “Reassessing the problem of time of quantum gravity,” *General Relativity and Gravitation* 55, 21 (2023). https://doi.org/10.1007/s10714-023-03067-x
+3. Sam Kuypers and Simone Rijavec, “Measuring time in a timeless universe,” *Physical Review D* 112, 063544 (2025). https://doi.org/10.1103/qfns-48vq
+4. Ladina Hausmann, Alexander Schmidhuber, and Esteban Castro-Ruiz, “Measurement events relative to temporal quantum reference frames,” *Quantum* 9, 1616 (2025). https://doi.org/10.22331/q-2025-01-30-1616
+5. Sumati Surya, “The causal set approach to quantum gravity,” *Living Reviews in Relativity* 22, 5 (2019). https://doi.org/10.1007/s41114-019-0023-1
+6. John F. Donoghue and Gabriel Menezes, “Quantum causality and the arrows of time and thermodynamics,” *Progress in Particle and Nuclear Physics* 115, 103812 (2020). https://doi.org/10.1016/j.ppnp.2020.103812
+7. Rodolfo Gambini and Jorge Pullin, “The solution to the problem of time in quantum gravity also solves the time of arrival problem in quantum mechanics,” arXiv:2204.08371 (2022). https://arxiv.org/abs/2204.08371
+8. Leonardo Chataignier, “The problem of time in gravitation and quantum cosmology,” *Cadernos de Astronomia* 6(2) (2025). https://doi.org/10.47456/Cad.Astro.v6n2.49554
+
+### 79.20 Change record — technical pass 14
+
+- Distinguished coordinate time, proper time, external evolution parameters, relational time, causal order, and thermodynamic arrow.
+- Explained the canonical Hamiltonian constraint and the schematic Wheeler–DeWitt equation.
+- Audited Page–Wootters relational time, relational observables, multiple-choice problem, and semiclassical WKB time.
+- Compared temporal structures in GR, quantum mechanics, QFT on curved spacetime, string theory, LQG, spin foams, causal sets, GFT, asymptotic safety, and CDT.
+- Clarified that RG scale is not physical time and causal order is not a complete duration measure.
+- Included a critical scholarly challenge to overconfident claims that relational clocks solve the general problem.
+- Added a comparative matrix, Triple Constraint dispositions, and unresolved questions.
+- No GUA-W architectural component, definition, sequence, or governing source was changed.
