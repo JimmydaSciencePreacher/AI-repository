@@ -492,10 +492,302 @@ This is the next upstream step before evaluating the paper's quantization.
 - https://arxiv.org/html/2611.34924v1
 
 
-## 15. Change record
+
+
+---
+
+## 16. Technical pass 2 — symplectic structure, canonical pairs, and boundary charges
+
+**Source passages examined:** Section 3.3, equations (3.32)–(3.45); Section 3.4, equations (3.46)–(3.55); Section 3.5, equations (3.56)–(3.57); and the gluing discussion in Section 3.2, equations (3.29)–(3.31).
+
+### 16.1 Why the symplectic form is the next upstream step
+
+The paper's quantization does not begin by guessing commutators. It first obtains a symplectic structure on the reduced classical phase space.
+
+In Hamiltonian language, the symplectic form tells us which variables are canonically related. Its inverse, where defined on the reduced phase space, determines the Poisson brackets. Those brackets are the classical relations that the paper subsequently promotes to quantum commutators.
+
+The order is therefore:
+
+**Action → boundary variation → symplectic potential → reduced symplectic form → Poisson brackets → quantum commutators.**
+
+This order is essential. If the boundary and corner terms are omitted, the canonical structure of the system can be changed.
+
+### 16.2 The bulk symplectic potential
+
+The first-order gravitational action gives the spacetime symplectic potential current
+
+\[
+\boldsymbol\theta_{\mathscr M}
+=
+\frac{1}{16\pi G_N}
+B_{\mu\nu}\wedge\delta\omega^{\mu\nu},
+\qquad
+\boldsymbol\theta
+=
+\boldsymbol\theta_{\mathscr M}+\mathrm d\boldsymbol\alpha,
+\]
+
+with
+
+\[
+\boldsymbol\alpha
+=
+\frac{1}{16\pi G_N}
+\star_g(e_\mu\wedge\delta e^\mu).
+\]
+
+The exact-form contribution \(\mathrm d\boldsymbol\alpha\) matters because integrating it over a region produces contributions on its boundary. In the paper's construction, it removes the charge associated with a local Lorentz transformation acting on the tetrad and spin connection together, while a change of the boundary frame relative to the bulk remains physically relevant as a surface transformation.
+
+This is the first major boundary distinction:
+
+- transforming the bulk fields and their boundary frame together can be gauge;
+- changing the boundary frame relative to the bulk can change the relational location or components of an observable and carries a surface charge.
+
+### 16.3 Radiative variables on the null boundary
+
+After imposing the null conditions and including the boundary terms, the null symplectic potential contains the term
+
+\[
+\Theta_{\mathscr H}
+=
+\frac{1}{16\pi G_N}
+\int_{\mathscr H}
+\boldsymbol\eta
+\left[
+\sigma^{AB}\delta q_{AB}
+-
+(2\kappa+\Theta_{(\ell)})
+\delta\log\varrho^2
+\right]
++
+\Theta_{\partial}.
+\]
+
+The paper identifies shear as conjugate to the conformal two-metric. In its conventions,
+
+\[
+\sigma^{AB}\delta q_{AB}
+=
+\frac12
+(\partial_u\bar q)^{AB}\delta\bar q_{AB}.
+\]
+
+This gives a concrete canonical relationship:
+- the conformal two-metric \(\bar q_{AB}\) describes the radiative shape data;
+- its null variation determines the shear;
+- the shear supplies the momentum-like part of the radiative symplectic pairing.
+
+The scale/area sector also contributes. It cannot be discarded as if the radiative shape variables formed a completely separate system.
+
+### 16.4 Corner variables and their charges
+
+At the spacelike corner \(S\), the symplectic potential includes a boost/frame contribution. In the paper's notation,
+
+\[
+\Theta_S
+=
+\frac{1}{8\pi G_N}
+\int_S\boldsymbol\mu
+\left(
+\delta\Gamma
++
+\frac{\ell_a\delta n^a-n_a\delta\ell^a}
+{2(-\ell\cdot n)}
+\right).
+\]
+
+Here:
+- \(\Gamma\) describes a relative boost of the boundary frame;
+- \(\boldsymbol\mu\) is the corner area two-form;
+- \(\ell^a,n^a\) are the two null normals.
+
+The boost charge aspect is
+
+\[
+\mathscr K(y)=\frac{\varrho_S(y)^2}{8\pi G_N},
+\qquad
+\mathscr K=\int_S\boldsymbol\epsilon_0\mathscr K(y)
+=\frac{\mathscr A}{8\pi G_N}.
+\]
+
+Thus the corner area density is conjugate to a relative boost angle, subject to the paper's conventions and full symplectic structure.
+
+The angular embedding contributes additional edge variables. Their variations couple to the tangential surface momentum. The resulting phase space therefore contains radiative data and boundary-frame data, with nontrivial coupling between them.
+
+### 16.5 The reduced symplectic form
+
+For a smooth null cone, the paper rewrites the symplectic potential and form in terms of variables adapted to the cone:
+
+\[
+\Theta
+=
+\int_S\boldsymbol\epsilon_0\,
+\mathscr K(y)
+\left(\alpha-2\delta J+\delta\Gamma+\Upsilon\right),
+\]
+
+\[
+\Omega
+=
+\int_S\boldsymbol\epsilon_0
+\left[
+\mathscr K(y)\,\delta\alpha
++
+\mathscr K(y)\,\delta\Upsilon
++
+\delta\mathscr K(y)\wedge
+(\alpha-2\delta J+\delta\Gamma+\Upsilon)
+\right].
+\]
+
+The symbols \(\alpha\), \(J\), and \(\Upsilon\) are defined by integrals or variations of the conformal geometry and null normals in equations (3.42c)–(3.44) of the paper.
+
+The important point is not to treat the corner area, conformal geometry, and null-frame choices as independent blocks. The reduced symplectic form contains cross-couplings. The paper explicitly notes that even with angular embedding held fixed, \(\mathscr K(y)\) couples to the conformal metric and to the choice of null normals.
+
+The pullback of the symplectic form to the constraint surface is written schematically as
+
+\[
+\mathfrak h=\iota(\phi),
+\qquad
+\mathfrak C_A(\iota(\phi))=0,
+\qquad
+\Omega=\iota^*\delta\Theta.
+\]
+
+Here \(\phi=(q,p)\) denotes canonical coordinates on the reduced phase space, while \(\iota\) embeds those coordinates into the constrained gravitational data.
+
+This is the mathematical point at which the paper's later Poisson brackets become fixed by the reduced symplectic structure.
+
+### 16.6 Hamiltonian reduction: the bulk term becomes a surface charge
+
+The paper next decomposes the first-order action with respect to a foliation. Variation of the relevant multiplier fields imposes the spatial curvature and Gauss-type constraints. On the constraint surface, the bulk Hamiltonian reduces to a boundary contribution.
+
+The paper's reduced canonical action is
+
+\[
+I
+=
+\int_{t_i}^{t_f}
+(p_k\dot q^k-H_c)\,\mathrm dt
++
+[\chi_t]_{t_i}^{t_f}.
+\]
+
+The reduced Hamiltonian is
+
+\[
+H_c(\phi,t)
+=
+H(\iota_t(\phi),t)
+-
+\Theta_t(\partial_t\iota_t)
++
+\partial_t\chi_t.
+\]
+
+This expression distinguishes two effects:
+1. evolution of the reduced canonical variables;
+2. motion of the embedding or cap used to define the slice.
+
+The boundary displacement contributes a surface charge. It is therefore not enough to identify the Hamiltonian only with a bulk energy density and ignore the moving reference surface.
+
+### 16.7 Shear also enters the reduced Hamiltonian
+
+The paper shows that the lapse along the null cone depends on the shear accumulated between the cut and the corner:
+
+\[
+\partial_v\log N=\partial_v\Xi_y,
+\qquad
+N(v,y)=N(1,y)e^{\Xi_y(v)-\Xi_y(1)}.
+\]
+
+Consequently, even with the corner normalization fixed, the lapse at an inner cut depends on the radiation between that cut and the corner.
+
+This is stronger and more precise than saying only that shear changes a clock reading. In the paper's construction, shear also changes the relation between the chosen foliation parameter and displacement along the transverse null normal. It enters the reduced Hamiltonian through the boundary geometry and its canonical data.
+
+This remains a statement within the paper's gravitational model. It is not a universal persistence law.
+
+### 16.8 Gluing and cancellation of internal charges
+
+When two subregions are joined, the paper matches their induced geometries and the relevant boundary data. The two copies of an internal boundary have opposite outward orientations.
+
+For the boost sector, the matching condition makes the two area charge aspects agree. A simultaneous boost of the two boundary frames then has zero charge and is identified as a gauge transformation. The relative boost remains and is conjugate to the corner area density.
+
+For angular embeddings, the paper similarly separates:
+- a shared displacement whose outward charges cancel and which becomes gauge after gluing;
+- a relative identification variable that remains coupled to the bulk degrees of freedom.
+
+The internal boundary terms in the action cancel, so the reduced actions add. This is not an informal analogy: it is the variational and symplectic mechanism by which the joined description is made consistent.
+
+### 16.9 What is now established about the mathematical sequence?
+
+Within the paper's construction, the order is:
+
+1. The first-order action determines a symplectic potential.
+2. Boundary and corner terms alter the potential and must be retained.
+3. The null constraints and gauge identifications define the reduced phase space.
+4. The reduced symplectic form determines the canonical Poisson brackets.
+5. The Hamiltonian on the constraint surface reduces to a surface charge.
+6. Boundary-frame and corner variables remain in the physical description when they are relative to the bulk.
+7. When subregions are glued, matching conditions and opposite orientations cancel internal contributions while preserving the relative physical variables.
+
+The paper then uses these Poisson brackets to define its quantum commutators. Quantization is downstream of this classical reduction.
+
+### 16.10 GUA-W comparison — a more exact question
+
+This pass gives us a better formulated research question than “does the boundary create structure?”
+
+**What relationships must be preserved at the boundary for the interior description, its observables, and its composition with neighboring regions to remain consistent?**
+
+The paper's answer is technical:
+- preserve the symplectic structure;
+- retain necessary corner terms;
+- distinguish simultaneous gauge transformations from relative surface transformations;
+- match shared data;
+- cancel internal charges with opposite orientations;
+- retain the physical relative variables.
+
+This can be examined alongside GUA-W's interest in boundaries, distinction, joining, and integration. It does not prove that the physical boundary of a causal diamond is the same as a GUA-W boundary or that the gravitational symplectic form is a GUA-W operator.
+
+### 16.11 Technical pass 2 disposition
+
+| Question | Finding | Status |
+|---|---|---|
+| Where do the Poisson brackets come from? | From the reduced symplectic form obtained from the action with boundary and corner terms. | Supported by source |
+| What is the radiative canonical relationship? | Shear is conjugate to the conformal two-metric in the null symplectic potential. | Supported by source |
+| What is the corner boost relationship? | Corner area density is conjugate to relative boost angle, within the full symplectic structure. | Supported by source |
+| Are edge modes merely redundant gauge variables? | No. Relative boundary-frame changes carry surface charges; simultaneous transformations can be gauge. | Supported by source |
+| Does shear affect only the clock? | No. It also enters the lapse and reduced Hamiltonian construction. | Supported by source |
+| Why does gluing preserve the joined system? | Shared data are matched; internal contributions cancel by opposite orientation; shared transformations are quotiented. | Supported by source |
+| Has the full constraint algebra been independently derived here? | No. The paper's reduction has been traced, but a complete independent Dirac analysis remains open. | Open |
+
+### 16.12 Next technical pass
+
+Proceed to the transition from classical reduced phase space to the quantum observable algebra:
+
+1. Reconstruct the canonical pairs and their Poisson brackets from the displayed reduced symplectic form.
+2. Check the normalization and dimensions of the boost-area pair and the radiative pair.
+3. Examine how source deformations define observables before a Hilbert-space representation is selected.
+4. Audit the stated causal composition relation and time ordering.
+5. Trace the Gaussian state, Fock-space construction, pure extension, and GNS representation.
+6. Identify exactly which step yields the type-I factor and what assumptions that result requires.
+
+The central audit question is whether the quantum algebra follows consistently from the reduced classical structure, including its boundary degrees of freedom.
+
+## 17. Additional source references for technical pass 2
+
+- Chandrasekaran, arXiv:2611.34924v1, §3.3, equations (3.32)–(3.45): symplectic potential, radiative variables, corner variables, and reduced symplectic form.
+- §3.4, equations (3.46)–(3.55): Hamiltonian reduction, surface charges, canonical action, and shear-dependent lapse.
+- §3.5, equations (3.56)–(3.57): transverse null constraints and reconstruction of the metric.
+- §3.2, equations (3.29)–(3.31): matching, gluing, and symplectic consistency across subregions.
+- https://arxiv.org/html/2611.34924v1
+
+
+## 18. Change record
 
 - 2026-11-30: Created the initial study of arXiv:2611.34924v1.
 - 2026-11-30: Added Technical Pass 1, reconstructing null initial data, the focusing constraint, the reduced phase space, and the boundary/gauge distinction.
+- 2026-11-30: Added Technical Pass 2, tracing the symplectic potential, radiative and corner variables, surface charges, reduced Hamiltonian, and gluing cancellations.
 - Recorded source claims separately from interpretation and GUA-W comparison.
 - Preserved unresolved mathematical and empirical questions.
 - No GUA-W source or architectural definition was modified.
