@@ -1884,3 +1884,173 @@ The comparison must not assume that the two approaches are complementary pieces 
 - Kept full low-energy matter recovery and empirical confirmation of full LQG unresolved.
 - Added a recovery matrix, Triple Constraint disposition, provisional finding, and next comparative research questions.
 - No GUA-W architectural component, definition, or sequence was added or changed.
+
+
+---
+
+## 58. Technical pass 7 — String Theory: a different route to quantum gravity
+
+### 58.1 Starting proposal
+
+String theory replaces point-particle degrees of freedom with one-dimensional extended objects. A string may be open, with endpoints, or closed. Its allowed vibrational states appear as particle states in the target spacetime.
+
+The central quantum-gravity connection is that the closed-string spectrum contains a massless spin-two excitation, identified with the graviton. In suitable low-energy descriptions, this mode gives rise to Einstein-like gravitational dynamics. Gravity is therefore not merely appended as an unrelated force after quantization; it is part of the closed-string spectrum.
+
+This is a striking structural result. It does not mean that every formulation has solved the full background-independent quantum-spacetime problem.
+
+Sources: Stanford Encyclopedia of Philosophy, “Quantum Gravity,” Spring 2026 archive, §3.1; Polchinski, *String Theory*, Vols. 1–2 (1998).
+
+### 58.2 The worldsheet
+
+A moving string sweeps out a two-dimensional surface called its worldsheet. Its embedding into target spacetime is described by fields \(X^\mu(\tau,\sigma)\). A standard bosonic sigma-model term is:
+
+\[
+S_P=-\frac{1}{4\pi\alpha'}\int d^2\sigma\,
+\sqrt{-h}\,h^{ab}G_{\mu\nu}(X)
+\partial_aX^\mu\partial_bX^\nu
++\text{other background-field couplings}.
+\]
+
+Here \(h_{ab}\) is the worldsheet metric, \(G_{\mu\nu}\) is the target-space metric background, \(X^\mu\) are embedding fields, and \(\alpha'\) is related to string tension and sets the string length scale.
+
+The worldsheet theory has reparametrization and Weyl symmetries. Quantum consistency imposes stringent conditions on the theory and its backgrounds. This displayed expression is a schematic bosonic sigma-model term, not the complete superstring action.
+
+### 58.3 Critical dimensions and compactification
+
+The familiar bosonic string has critical spacetime dimension 26. The consistent superstring formulations have critical spacetime dimension 10: nine spatial dimensions and one time dimension.
+
+The bosonic string has a tachyonic instability and does not by itself provide a realistic fermionic particle spectrum. Superstring theory is the relevant route for realistic model building.
+
+If only three large spatial dimensions are observed, additional dimensions must be accounted for. A common proposal is compactification: extra dimensions have a compact internal geometry. Their topology, geometry, fluxes, branes, and moduli affect the four-dimensional effective spectrum and couplings.
+
+Compactification is not a free explanatory pass. The challenge is to recover the observed Standard Model, including its gauge group, chiral matter, generations, Higgs sector, couplings, masses, and the absence of unwanted light states.
+
+Source: Fernando Marchesano, Gary Shiu, and Timo Weigand, “The Standard Model from String Theory: What Have We Learned?”, *Annual Review of Nuclear and Particle Science* 74 (2024), 113–140. https://doi.org/10.1146/annurev-nucl-102622-012235
+
+### 58.4 Dualities and M-theory
+
+The familiar perturbative superstring formulations include Type I, Type IIA, Type IIB, heterotic \(SO(32)\), and heterotic \(E_8\times E_8\). Dualities relate descriptions that can appear very different in their perturbative variables. T-duality relates certain compactifications with different radii; S-duality relates strong- and weak-coupling descriptions in specified settings.
+
+These relationships motivated the proposal that the five perturbative theories are limiting descriptions or corners of a deeper structure commonly called M-theory.
+
+This is a powerful unifying conjecture, but there is no single, complete, universally accepted non-perturbative formulation of M-theory covering all backgrounds and observables. The duality web is evidence of deep mathematical relationships; it does not by itself settle a unique fundamental ontology.
+
+Source: Stanford Encyclopedia of Philosophy, “Quantum Gravity,” §3.1.
+
+### 58.5 AdS/CFT — a specific major result
+
+In its best-understood example, Type IIB string theory on \(AdS_5\times S^5\) is dual to four-dimensional \(\mathcal N=4\) supersymmetric Yang–Mills theory on the boundary.
+
+The bulk description contains gravity in a higher-dimensional spacetime; the boundary description is a nongravitational quantum field theory in fewer dimensions. The correspondence provides a non-perturbative description of certain string/gravity settings in terms of a quantum field theory and has enabled important studies of strongly coupled systems.
+
+The claim must remain specific. This is a highly developed duality for particular asymptotically anti-de Sitter settings. It is not a general, complete holographic description of our observed cosmological spacetime, which is not known to be asymptotically AdS. It shows that gravitational and nongravitational quantum descriptions can be deeply related in certain settings; it does not prove that all spacetime emerges in this way.
+
+Source: Stanford Encyclopedia of Philosophy, “Quantum Gravity,” §3.1.
+
+### 58.6 Background independence — a definition-sensitive question
+
+Perturbative string theory is commonly formulated around a chosen target-space background. Broader arguments for background independence involve dualities, string field theory, and holography.
+
+A 2026 analysis by Krátký, Narra, and Read directly examines whether string field theory is background independent. Its conclusion is mixed: the answer depends on the definition of background independence and on which formulation of string field theory is considered.
+
+Therefore, do not say string theory is simply background dependent in every formulation, and do not say it has conclusively solved background independence. State which formulation and criterion are under discussion.
+
+Source: Matěj Krátký, Bhanu Narra, and James Read, “Is String Field Theory Background Independent?”, *Foundations of Physics* 56, 26 (published 22 April 2026). https://doi.org/10.1007/s10701-026-00925-x
+
+### 58.7 The landscape and empirical testability
+
+Different compactifications, flux choices, brane configurations, and moduli can yield different effective low-energy theories. This large set of possible solutions is commonly called the string landscape. It creates a selection problem: which solution corresponds to our universe, what selects it, and how can the framework produce sufficiently sharp predictions before the solution is selected?
+
+A 2025 paper by Baumgart, Christeas, Heckman, and Hicks illustrates an attempt to sharpen falsifiability. It argues that detecting a particular isolated high-dimensional \(SU(2)_L\) representation scenario would falsify the known string landscape, while carefully distinguishing a conjecture about known constructions from a proof about every conceivable completion.
+
+Source: “How to falsify string theory at a collider,” *Physical Review Research* 7, 023184 (2025). https://doi.org/10.1103/PhysRevResearch.7.023184
+
+### 58.8 Evidence categories
+
+String theory has produced:
+- a quantum framework whose closed-string spectrum includes a massless spin-two mode;
+- perturbative string-scattering calculations;
+- low-energy effective actions with Einstein-like gravity;
+- dualities linking apparently different descriptions;
+- AdS/CFT in specific settings;
+- extensive compactification and particle-physics model building;
+- black-hole entropy calculations in particular classes of systems.
+
+These are substantial theoretical achievements. They are not equivalent to direct experimental detection of fundamental strings, extra dimensions, supersymmetry, a string excitation spectrum, or a uniquely string-derived Standard Model.
+
+Keep these levels separate:
+1. Mathematical consistency in a specified formulation.
+2. Derivation of a low-energy effective description.
+3. A model resembling some observed features.
+4. A distinctive prediction.
+5. Experimental detection or exclusion.
+
+No direct experimental confirmation of fundamental string theory is established by the sources examined in this pass.
+
+### 58.9 First comparison with LQG
+
+| Question | Loop Quantum Gravity | String Theory |
+|---|---|---|
+| Starting point | Canonical reformulation of GR; quantize connection/geometry variables | Quantize extended string degrees of freedom in a worldsheet framework |
+| Gravity | Geometry is quantized in the canonical construction | Massless spin-two closed-string mode gives gravity in low-energy description |
+| Background | Designed to avoid a fixed spatial metric at the outset | Perturbative formulations use target-space backgrounds; broader status depends on formulation |
+| Other interactions | Matter can be coupled; complete unification is not its starting ambition | Aims to incorporate gauge and gravitational interactions |
+| Extra dimensions | Not a defining feature of canonical LQG | Required in familiar consistent superstring formulations |
+| Classical recovery | Restricted semiclassical and continuum results; generic recovery remains open | Einstein-like gravity in suitable low-energy effective descriptions; realistic 4D selection remains challenging |
+| Main open issues | Physical Hilbert space, dynamics, continuum, matter sector, phenomenology | General non-perturbative formulation, vacuum selection, realistic compactification, distinctive tests |
+| Experimental status | No direct confirmation of full LQG | No direct confirmation of fundamental string theory |
+
+This is a comparison of research programs, not a ranking. Neither should be treated as the other's missing half.
+
+### 58.10 Triple Constraint disposition — first pass
+
+| Claim | Scientific status | GUA-W discipline | Disposition |
+|---|---|---|---|
+| Closed-string spectrum includes a massless spin-two mode. | Established feature of the relevant perturbative spectrum. | A disciplinary result, not a GUA-W identity. | Accepted |
+| Suitable low-energy string descriptions contain Einstein-like gravity. | Supported within specified expansions and backgrounds. | Distinguishes effective description from ultimate ontology. | Accepted with scope |
+| String theory has uniquely selected and experimentally confirmed our universe. | Not established. | Would overstate the witness record. | Rejected |
+| AdS/CFT proves our observed cosmological spacetime emerges from a boundary theory. | Generalization exceeds the known specific dualities. | Would force a special result into a universal claim. | Rejected |
+| All formulations of string theory are conclusively background independent. | The 2026 analysis finds the answer definition- and formulation-dependent. | Preserves distinctions. | Rejected |
+| String theory is a serious mathematical program relating quantum theory, gravity, and gauge interactions. | Supported by the theoretical literature. | Remains a derivative scientific witness. | Accepted |
+
+### 58.11 Provisional finding
+
+**String theory offers a distinct route to quantum gravity: gravity appears within the spectrum of a quantum theory of extended strings, and Einstein-like dynamics arise in suitable low-energy descriptions.** Its dualities, especially AdS/CFT, demonstrate deep relationships between gravitational and nongravitational quantum descriptions in particular settings.
+
+Its unresolved challenges include selecting a realistic four-dimensional vacuum, deriving all observed Standard Model features in a controlled way, clarifying the general non-perturbative formulation, and extracting distinctive empirical tests.
+
+This is neither a failure verdict nor a confirmation verdict. It is the current evidence boundary.
+
+### 58.12 Next investigation — compare shared outputs without forced synthesis
+
+The next pass should investigate:
+1. Black-hole entropy: what each program counts, for which black holes, and under what assumptions.
+2. Gravitational dynamics: how each recovers Einstein equations and which regimes have been demonstrated.
+3. Quantum information and entanglement: whether and how geometric relationships are encoded.
+4. Spacetime emergence: which specific results support it and which remain conjectural.
+5. Observable predictions: whether any proposed signatures distinguish one program from another or from non-quantum-gravity alternatives.
+
+Do not claim that shared mathematical vocabulary means shared mechanism. Do not claim that both theories' black-hole entropy calculations establish the same microscopic ontology.
+
+## 59. Additional references — technical pass 7
+
+- Stanford Encyclopedia of Philosophy, “Quantum Gravity,” Spring 2026 archive, §3.1. https://plato.stanford.edu/archives/spr2026/entries/quantum-gravity/
+- Joseph Polchinski, *String Theory*, Vol. 1: *An Introduction to the Bosonic String*; Vol. 2: *Superstring Theory and Beyond* (1998), Cambridge University Press.
+- Fernando Marchesano, Gary Shiu, and Timo Weigand, “The Standard Model from String Theory: What Have We Learned?”, *Annual Review of Nuclear and Particle Science* 74 (2024), 113–140. https://doi.org/10.1146/annurev-nucl-102622-012235
+- Matěj Krátký, Bhanu Narra, and James Read, “Is String Field Theory Background Independent?”, *Foundations of Physics* 56, 26 (2026). https://doi.org/10.1007/s10701-026-00925-x
+- Matthew Baumgart, Panagiotis Christeas, Jonathan J. Heckman, and Rebecca J. Hicks, “How to falsify string theory at a collider,” *Physical Review Research* 7, 023184 (2025). https://doi.org/10.1103/PhysRevResearch.7.023184
+- “Hiding the extra dimensions: A review on scale separation in string theory,” *Physics Reports* 1064 (2024), 1–28. https://doi.org/10.1016/j.physrep.2024.02.003
+
+## 60. Change record — continuation 2026-11-29
+
+- Added technical pass 7 introducing string theory as an independent candidate program.
+- Explained the worldsheet and Polyakov-action starting point.
+- Recorded the massless spin-two closed-string mode and its low-energy gravitational significance.
+- Distinguished perturbative string backgrounds from broader questions of background independence.
+- Recorded critical dimensions, compactification, and the Standard Model recovery challenge.
+- Introduced the five perturbative superstring formulations, dualities, and M-theory proposal with appropriate caveats.
+- Examined AdS/CFT as a specific and powerful duality, without generalizing it to our cosmology.
+- Recorded the string landscape and a 2025 falsifiability-oriented collider paper.
+- Added a first-pass comparison with LQG and Triple Constraint dispositions.
+- Set the next investigation: compare black-hole entropy, dynamics, entanglement, emergence, and observable predictions without forced synthesis.
+- No GUA-W architectural component, definition, or sequence was added or changed.
