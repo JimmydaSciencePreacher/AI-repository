@@ -861,3 +861,320 @@ Only after those limits are clear should we compare candidate quantum-gravity pr
 - Added the low-energy effective-field-theory clarification for quantum gravity.
 - Established that separate recovery of GR and QM is necessary but insufficient: a candidate must also address their shared regime.
 - No GUA-W architectural component, definition, or sequence was added or changed.
+
+
+---
+
+## 26. Technical pass 2 — quantum fields on curved spacetime
+
+### 26.1 What this framework actually does
+
+Quantum Field Theory in Curved Spacetime (QFTCS) studies quantum fields propagating on a prescribed classical spacetime \((\mathcal M,g_{ab})\).
+
+The division of roles is precise:
+
+- The spacetime manifold and metric provide the classical geometric background.
+- The field is quantized.
+- Quantum states and field observables are defined relative to that background.
+- The geometry can affect quantum-field behavior, including particle creation and the structure of quantum correlations.
+
+This is more than placing two unrelated theories next to one another. Curved geometry enters the quantum-field equations and changes their solutions and observable consequences.
+
+But the metric is still classical. QFTCS is therefore a controlled framework for quantum matter in a gravitational background, not a complete quantum theory of gravity.
+
+The 2015 review by Fewster and collaborators describes QFTCS as quantum fields on arbitrary classical globally hyperbolic spacetimes, with careful attention to local covariance, admissible states, renormalized observables, and the Unruh and Hawking effects.
+
+Source: C. J. Fewster and collaborators, “Quantum fields in curved spacetime,” *Physics Reports* 574 (2015), 1–35. https://doi.org/10.1016/j.physrep.2015.02.001
+
+### 26.2 Why the curved background matters
+
+In flat Minkowski spacetime, there is a standard global structure that supports familiar definitions of positive frequency and particles for inertial observers.
+
+In a general curved or time-dependent spacetime, there may be no unique global time-translation symmetry and no single preferred vacuum or particle definition shared by all observers.
+
+This does not mean that particle detection is meaningless. It means the definition must be tied to the physical setup: the observer, detector, quantum state, and spacetime region.
+
+The Unruh and Hawking effects are important examples of how the relationship between quantum fields, spacetime, and observers changes the particle content inferred by different physical arrangements.
+
+**Methodological caution:** “The vacuum” and “particle number” must not be treated as context-free labels in every curved spacetime. The state and measurement arrangement matter.
+
+### 26.3 The stress-energy tensor creates a technical hinge
+
+In classical GR, the stress-energy tensor \(T_{ab}\) supplies the matter-and-energy source for the gravitational field equations.
+
+For a quantum field, the corresponding stress-energy is an operator-valued distribution. Its expectation value at a point is not obtained by simply substituting a quantum operator into the classical formula and multiplying fields at exactly the same point. Such products require a controlled definition.
+
+Renormalization methods, including point-splitting, define a finite renormalized expectation value \(\langle T_{ab}\rangle_{\rm ren}\) for suitable states. The construction must respect the relevant local, covariant, and conservation requirements, while finite curvature-dependent ambiguities are handled through the allowed gravitational couplings.
+
+This is not merely a mathematical inconvenience. The renormalized expectation value is the quantity that enters the semiclassical gravitational source.
+
+Admissible quantum states matter. In the standard framework, Hadamard short-distance behavior supplies the ultraviolet condition needed for a physically sensible renormalized stress tensor.
+
+Source: Fewster et al. (2015), above; Adrian del Rio, “The backreaction problem for black holes in semiclassical gravity,” *General Relativity and Gravitation* 57, 30 (2025). https://doi.org/10.1007/s10714-025-03352-x
+
+### 26.4 What QFTCS has established as a framework
+
+QFTCS supplies a mathematically developed way to investigate quantum-field behavior in curved classical geometries. Its applications include:
+
+- quantum fields in expanding cosmological spacetimes;
+- particle creation in time-dependent geometries;
+- the Unruh effect;
+- Hawking radiation on black-hole backgrounds;
+- quantum stress-energy and its gravitational consequences.
+
+These are not all equally direct experimental observations. The framework's mathematical development and its physical applications must be distinguished from direct detection of every predicted effect.
+
+The key point for this study is narrower: quantum fields and curved geometry already have a disciplined, non-forced mathematical relationship in a regime where treating geometry classically is appropriate.
+
+### 26.5 Boundary of the framework
+
+QFTCS does not quantize the metric. It therefore cannot, by itself, answer what happens when quantum fluctuations of spacetime geometry become essential.
+
+It is a partial bridge:
+
+\[
+\text{Quantum fields} \quad \text{on} \quad \text{classical curved geometry}.
+\]
+
+It does not yet provide:
+
+\[
+\text{Quantum fields} \quad \text{and} \quad \text{quantum dynamical geometry}.
+\]
+
+This boundary must remain explicit.
+
+## 27. Technical pass 3 — semiclassical gravity and backreaction
+
+### 27.1 The next step: let quantum matter influence the geometry
+
+Semiclassical gravity takes the quantum stress-energy expectation value and uses it as a source for a classical gravitational field.
+
+In schematic form, with conventional constants displayed:
+
+\[
+G_{ab}+\Lambda g_{ab}
+=\frac{8\pi G}{c^4}
+\left\langle \hat T_{ab}\right\rangle_{\rm ren}.
+\]
+
+The left-hand side is classical geometry. The right-hand side is the renormalized expectation value of the quantum matter stress-energy operator.
+
+This creates a self-consistent coupling:
+
+1. A spacetime geometry helps define the quantum field's dynamics and state.
+2. The quantum state determines the renormalized stress-energy expectation value.
+3. That expectation value sources the classical geometry.
+4. The changed geometry affects the quantum field again.
+
+This feedback is called **backreaction**.
+
+The framework is more than QFTCS on a permanently fixed background, because the geometry is now required to respond to the quantum field. But the metric remains a classical field. The equation does not make spacetime geometry itself a quantum operator.
+
+### 27.2 A black-hole example
+
+Hawking radiation provides a major example of quantum-field behavior in a curved gravitational setting.
+
+For a stationary, uncharged, nonrotating black hole, the Hawking temperature is:
+
+\[
+T_H=\frac{\hbar c^3}{8\pi G M k_B}.
+\]
+
+The temperature is inversely proportional to the black-hole mass. In the semiclassical picture, outgoing radiation carries energy away, while a corresponding negative-energy flux across the horizon is associated with a decrease in the black hole's mass.
+
+But there are two different levels of calculation:
+
+- **Test-field or fixed-background treatment:** calculate quantum fields on a prescribed classical black-hole geometry.
+- **Backreaction treatment:** allow the quantum stress-energy to change the geometry as evaporation proceeds.
+
+The second is required for a self-consistent account of the changing black hole. It is also substantially harder.
+
+Del Rio's 2025 review emphasizes that the renormalized stress-energy tensor is difficult to calculate in general four-dimensional curved spacetimes. In many cases it remains a difficult functional of both the metric and the quantum state. Simplified models can provide useful insight, but their assumptions and dimensional reductions must be kept visible.
+
+Source: Adrian del Rio (2025), “The backreaction problem for black holes in semiclassical gravity.” https://doi.org/10.1007/s10714-025-03352-x
+
+### 27.3 The mean-value problem — expectation is not the whole quantum story
+
+The semiclassical equation uses the expectation value \(\langle\hat T_{ab}\rangle_{\rm ren}\). That is a mean description.
+
+But a quantum stress-energy tensor also has fluctuations and correlations. A mean can be an inadequate summary when fluctuations are large or when they induce significant metric fluctuations.
+
+Kuo and Ford (1993) examined the validity of semiclassical gravity and argued that coupling a classical metric to the mean stress tensor is a good approximation only when stress-tensor fluctuations are sufficiently small. In the cases they studied, fluctuations were small for states close to coherent states but could be large for other states, including examples involving negative local energy density.
+
+This is a crucial limitation, not a refutation of all semiclassical gravity. It says the approximation has a domain of validity that must be assessed rather than assumed.
+
+Source: Chung-I Kuo and L. H. Ford, “Semiclassical gravity theory and quantum fluctuations,” *Physical Review D* 47, 4510 (1993). https://doi.org/10.1103/PhysRevD.47.4510
+
+### 27.4 Stochastic gravity — tracking fluctuations beyond the mean
+
+Stochastic gravity develops an extension in which stress-energy fluctuations contribute a stochastic source to metric perturbations.
+
+A schematic Einstein–Langevin equation has the form:
+
+\[
+\mathcal L_{ab}{}^{cd}h_{cd}(x)=8\pi G\,\xi_{ab}(x),
+\]
+
+where:
+
+- \(h_{cd}\) represents metric perturbations around a background;
+- \(\mathcal L\) is the relevant linear response operator, including the appropriate dynamical terms;
+- \(\xi_{ab}\) is a stochastic source whose correlation structure is related to the quantum stress-energy fluctuations (the noise kernel).
+
+This is not a claim that the fundamental gravitational field is simply classical random noise. It is an effective description of induced metric fluctuations in a defined approximation, with a relationship to the underlying quantum correlation functions.
+
+Hu and Verdaguer's review describes stochastic gravity as extending semiclassical gravity by including the fluctuations of the quantum stress-energy source. The Einstein–Langevin equation allows one to study metric correlations that the mean semiclassical equation alone does not capture.
+
+Sources:
+- Bei-Lok Hu and Enric Verdaguer, “Stochastic Gravity: Theory and Applications,” *Living Reviews in Relativity* 7, 3 (2004). https://doi.org/10.12942/lrr-2004-3
+- B. L. Hu, Albert Roura, and Enric Verdaguer, “Induced quantum metric fluctuations and the validity of semiclassical gravity,” *Physical Review D* 70, 044002 (2004). https://doi.org/10.1103/PhysRevD.70.044002
+
+### 27.5 What stochastic gravity does not establish
+
+Stochastic gravity adds information about fluctuations beyond the mean-field description. It is an important intermediate framework in the study of quantum matter and gravitational response.
+
+It does not, by itself, establish that:
+- the metric is a fundamental quantum operator in the full theory;
+- spacetime is made of discrete units;
+- a specific candidate quantum-gravity program is correct;
+- all quantum-gravitational regimes can be described by a stochastic classical metric.
+
+It is a controlled research framework, not the final answer to the unification problem.
+
+## 28. Comparison — three frameworks, three levels of description
+
+| Framework | Quantum object | Geometric object | What it can do | Boundary |
+|---|---|---|---|---|
+| QFT on curved spacetime | Quantum fields and states | Prescribed classical metric | Describe quantum-field effects on curved backgrounds | Geometry does not respond dynamically to the quantum field in the basic fixed-background formulation |
+| Semiclassical gravity | Quantum fields; renormalized mean stress-energy | Classical metric responding to that mean | Include mean quantum backreaction on geometry | Metric remains classical; mean may fail when fluctuations matter |
+| Stochastic gravity | Quantum matter fluctuations represented through correlation/noise structures in an effective description | Classical background plus stochastic metric perturbations | Study induced metric fluctuations beyond the mean | Not a complete quantum theory of geometry |
+
+The three frameworks should not be collapsed into one label. They make different commitments and answer different questions.
+
+## 29. What the intermediate frameworks reveal about the shared regime
+
+The investigation now has a more precise result.
+
+The relationship between quantum theory and GR is not merely speculative. QFTCS and semiclassical gravity provide established mathematical frameworks in which quantum fields interact with curved spacetime descriptions.
+
+But the relationship is incomplete in a specific way:
+
+1. QFTCS quantizes matter fields while keeping geometry classical and prescribed.
+2. Semiclassical gravity allows the classical geometry to respond to the quantum mean stress-energy.
+3. Stochastic gravity examines additional metric fluctuations induced by quantum stress-energy fluctuations.
+4. None of these, by itself, supplies a complete quantum theory of dynamical spacetime geometry.
+
+This gives us a ladder of increasingly involved descriptions. It does not establish that the ladder is the final architecture of nature.
+
+### 29.1 A useful distinction: coupling is not yet unification
+
+A physical coupling between two descriptions is a real relationship. But a coupled classical-quantum system is not automatically a unified quantum theory.
+
+The semiclassical equation couples a quantum expectation value to classical geometry. It is meaningful precisely because it states which object is quantum and which remains classical.
+
+A complete unification must address whether that division remains valid in the regimes where quantum fluctuations of geometry itself cannot be neglected.
+
+### 29.2 The next pressure point
+
+The central issue is no longer simply whether quantum matter can influence gravity. Semiclassical gravity already investigates that.
+
+The sharper question is:
+
+**When do the fluctuations of the quantum source make a classical spacetime description inadequate, and what physical description replaces it?**
+
+That question directs us toward the transition from semiclassical and stochastic gravity to candidate quantum-gravity theories.
+
+## 30. Forced-fit audit — applied to the real intermediate frameworks
+
+| Audit question | QFTCS | Semiclassical gravity | Stochastic gravity |
+|---|---|---|---|
+| Is the mathematical framework independently motivated? | Yes; quantum fields are formulated on curved classical backgrounds | Yes; quantum stress-energy expectation sources classical geometry | Yes; stress-energy correlations motivate induced metric fluctuations |
+| Are the objects defined? | Quantum field, state, background metric, observables | Renormalized stress-energy expectation and classical metric | Noise kernel, metric perturbations, response operator |
+| Is there a physical mechanism or defined coupling? | Curved geometry enters field dynamics | Mean quantum stress-energy backreacts on geometry | Quantum stress fluctuations induce metric correlations |
+| Does it claim full quantum spacetime? | No | No | No |
+| Is its domain limited? | Yes, quantum gravity effects on geometry are neglected | Yes, classical geometry and mean-field validity are assumed | Yes, stochastic/effective approximation with specified assumptions |
+| Does it solve unification? | No | No | No |
+
+These frameworks pass a different standard from the artificial toy mapping in §7. Their mathematical structures are part of developed physical theories, their objects have defined roles, and their limitations are explicit.
+
+However, the fact that they are legitimate partial frameworks does not authorize a stronger conclusion than they support.
+
+**Finding:** a real relationship is present, but it is a partial relationship with a clearly stated boundary.
+
+## 31. GUA-W application — recognition without architectural alteration
+
+This investigation can now be stated carefully in GUA-W language without equating physics terms with architecture terms.
+
+- GR is a scientific description of gravitation through dynamical spacetime geometry.
+- QFTCS is a scientific framework for quantum fields on classical curved geometry.
+- Semiclassical gravity introduces a defined backreaction relationship between quantum mean stress-energy and classical geometry.
+- Stochastic gravity examines how quantum stress-energy fluctuations can induce metric fluctuations within an effective framework.
+
+These are disciplinary findings and relationships. They are not literal translations of Ontic Necessity, Constraint, Structure, Runtime, or Witness-state.
+
+The GUA-W map helps ask whether distinct scientific descriptions reveal connected order within One Creation. It does not authorize us to rename the stress tensor as Word, the metric as Structure, the quantum state as Witness, or backreaction as a GUA-W runtime operation.
+
+That restraint preserves the distinction between the map and the scientific territory.
+
+## 32. Triple Constraint disposition — technical passes 2 and 3
+
+| Claim | Biblical compliance | Scientific coherence | GUA-W consistency | Disposition |
+|---|---|---|---|---|
+| Quantum fields can be formulated on classical curved spacetime. | No theological contradiction is asserted by this disciplinary claim. | Supported by QFTCS literature. | A scientific framework is treated as a derivative description. | Accepted |
+| Quantum-field behavior can depend on curved spacetime and observer/state context. | No theological conclusion follows directly. | Supported within the framework; claims must specify state and detector context. | Avoids treating scientific descriptions as universal authority beyond their domain. | Accepted with qualification |
+| Renormalized quantum stress-energy can source classical geometry in semiclassical gravity. | No Scriptural mechanism is claimed. | Supported as a defined semiclassical framework. | A partial physical relationship may be recognized without claiming full unification. | Accepted |
+| Semiclassical gravity is valid whenever curvature is small. | Not a Scriptural claim. | Too broad; stress fluctuations, state, backreaction, and stability also matter. | Would overstate a limited witness. | Rejected as a general rule |
+| Stress-energy fluctuations can matter beyond the mean semiclassical source. | No direct Scriptural conclusion. | Supported by the Kuo–Ford analysis and stochastic-gravity literature. | Preserves limitations and unresolved boundaries. | Accepted |
+| Stochastic gravity is the final quantum theory of spacetime. | Not established by Scripture. | Not supported by the framework's stated scope. | Would turn an intermediate model into an ultimate mechanism. | Rejected |
+| These frameworks demonstrate a complete GR/QM unification. | No Scriptural conclusion follows. | They do not quantize geometry as a complete theory. | Would force the result beyond evidence. | Rejected |
+| The intermediate frameworks reveal genuine but partial physical relationships. | Compatible with the project's broad One-Creation orientation; not a proof of its theological premise. | Supported by the frameworks and their defined limits. | Preserves distinct witnesses and their relationships without conflation. | Accepted with qualification |
+
+**Disposition:** QFTCS, semiclassical gravity, and stochastic gravity are admissible scientific findings/frameworks for this investigation. They establish meaningful partial relationships, not complete unification.
+
+## 33. Provisional findings after technical passes 2 and 3
+
+1. QFTCS gives a rigorous framework for quantum fields on classical curved spacetime.
+2. Curved geometry can affect quantum-field behavior; the definition of vacuum and particles can depend on the spacetime, state, and observer/detector arrangement.
+3. Renormalized stress-energy is technically central to the gravitational coupling and requires controlled definitions for suitable quantum states.
+4. Semiclassical gravity couples the renormalized mean quantum stress-energy to classical geometry.
+5. This introduces backreaction but does not quantize the metric.
+6. The mean stress-energy description has a domain of validity; large stress-energy fluctuations can undermine it.
+7. Stochastic gravity studies induced metric fluctuations through an Einstein–Langevin framework and noise-kernel correlations.
+8. These intermediate frameworks are genuine physical relationships, not post hoc algebraic correspondences.
+9. Their limitations are explicit: none, by itself, is a complete quantum theory of dynamical spacetime.
+
+**Current answer to the opening question:** GR and quantum theory are not merely separated by scale. There are real, mathematically developed relationships between quantum fields and curved geometry. Whether these are partial manifestations of a deeper unified physical framework remains an open question.
+
+## 34. Next investigation — when does the classical geometry cease to suffice?
+
+The next question is:
+
+**What independent physical or mathematical criteria tell us that the classical metric approximation has broken down and that quantum degrees of freedom of geometry must be included?**
+
+The next pass should examine:
+- stress-energy fluctuation criteria;
+- stability of semiclassical solutions;
+- induced metric fluctuations and the Einstein–Langevin equation;
+- the role of the Planck scale, while avoiding the assumption that dimensional analysis alone proves discrete spacetime;
+- the specific regimes in black-hole evaporation and early-universe cosmology where semiclassical approximations may fail;
+- what observations or experiments could discriminate between semiclassical and genuinely quantum-gravitational descriptions.
+
+Only after this should a candidate theory be selected for detailed comparison.
+
+## 35. Additional references — technical passes 2 and 3
+
+- C. J. Fewster et al., “Quantum fields in curved spacetime,” *Physics Reports* 574 (2015), 1–35. https://doi.org/10.1016/j.physrep.2015.02.001
+- Adrian del Rio, “The backreaction problem for black holes in semiclassical gravity,” *General Relativity and Gravitation* 57, 30 (2025). https://doi.org/10.1007/s10714-025-03352-x
+- Chung-I Kuo and L. H. Ford, “Semiclassical gravity theory and quantum fluctuations,” *Physical Review D* 47, 4510 (1993). https://doi.org/10.1103/PhysRevD.47.4510
+- Bei-Lok Hu and Enric Verdaguer, “Stochastic Gravity: Theory and Applications,” *Living Reviews in Relativity* 7, 3 (2004). https://doi.org/10.12942/lrr-2004-3
+- B. L. Hu, Albert Roura, and Enric Verdaguer, “Induced quantum metric fluctuations and the validity of semiclassical gravity,” *Physical Review D* 70, 044002 (2004). https://doi.org/10.1103/PhysRevD.70.044002
+
+## 36. Change record — continuation 2026-11-29
+
+- Added technical pass 2 on QFT in curved spacetime.
+- Added technical pass 3 on semiclassical gravity, black-hole backreaction, stress-energy fluctuations, and stochastic gravity.
+- Distinguished fixed-background QFTCS, mean-field semiclassical backreaction, and stochastic metric-fluctuation descriptions.
+- Added a framework comparison table, forced-fit audit, GUA-W read-only application, and Triple Constraint disposition.
+- Identified the next question: what criteria show that classical geometry is no longer an adequate approximation?
+- No GUA-W architectural component, definition, or sequence was added or changed.
