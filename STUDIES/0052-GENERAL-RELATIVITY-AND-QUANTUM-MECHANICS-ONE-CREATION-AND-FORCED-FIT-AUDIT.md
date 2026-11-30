@@ -3249,3 +3249,262 @@ Do not jump from levels 1–3 to levels 6–7. Even an exact duality can establi
 - Distinguished shared vocabulary, methods, mathematical structures, dynamics, observables, equivalent theories, and ontology.
 - Added the 2025 canonical-quantum-gravity/asymptotic-safety bridge and the 2024 CDT/FRG comparison.
 - Preserved the distinction between evidence of cross-fertilization and proof of a unified microscopic mechanism.
+
+
+---
+
+## 77. Technical pass 12 — recovery of classical spacetime and general relativity
+
+### 77.1 Audit question
+
+Does each candidate quantum-gravity program demonstrably recover the tested physics of general relativity, or does it recover selected mathematical features under restricted assumptions?
+
+The term *classical limit* is not a single achievement. It can refer to:
+- a classical equation appearing in a saddle-point or stationary-phase approximation;
+- expectation values of quantum observables approximating classical values;
+- a large-spin or large-volume regime;
+- a continuum limit of a discrete regulator;
+- a coarse-grained or hydrodynamic regime;
+- recovery of a low-energy effective action;
+- recovery of the complete physical content of general relativity, including its propagating degrees of freedom, causal structure, matter coupling, and observables.
+
+These are not interchangeable. A program may succeed at one and remain incomplete at another.
+
+### 77.2 The reference target — what must be recovered?
+
+The comparison target is not merely the Einstein-Hilbert action written on paper. A convincing recovery of general relativity must ultimately address several linked requirements:
+
+1. **Dynamics:** Einstein's field equations, or an effective description demonstrably equivalent in the relevant regime.
+2. **Degrees of freedom:** the two local propagating tensor polarizations of four-dimensional vacuum general relativity, with the correct constraints and gauge structure.
+3. **Lorentzian causal structure:** light cones, causal propagation, and the appropriate relativistic symmetry in the regime where these are observed.
+4. **Matter coupling:** a consistent coupling to realistic matter fields, not just vacuum or a homogeneous scalar toy model.
+5. **Local observables:** a way to define and recover physical measurements, including relational observables where coordinates are gauge.
+6. **Continuum and scale control:** a limit stable under refinement, removal of regulators, and improvements of truncations.
+7. **Quantum-to-classical control:** a stated approximation regime, with quantum fluctuations and corrections quantified rather than simply assumed negligible.
+
+A derivation of a Friedmann equation in a homogeneous cosmological truncation is significant, but it is not a derivation of generic four-dimensional Einstein dynamics. A graviton propagator or one scattering amplitude is significant, but it is not by itself a complete spacetime limit.
+
+### 77.3 String theory — low-energy gravitational dynamics
+
+**Recovery route:** perturbative string theory has a low-energy effective description. The massless closed-string sector contains a spin-two excitation identified with the graviton. In suitable backgrounds and formulations, the leading low-energy effective action contains the Einstein-Hilbert gravitational term, together with additional fields such as the dilaton and antisymmetric tensor. Higher-derivative and string-scale corrections appear beyond the leading approximation.
+
+Worldsheet consistency conditions, expressed through vanishing beta functions in the relevant sigma-model expansion, yield target-space field equations. At leading order these include Einstein-like equations, with qualifications from the additional fields and higher-order corrections.
+
+**What this establishes:** within a controlled perturbative and low-energy regime, string theory reproduces gravitational dynamics of the general-relativistic type. It also supplies systematic corrections and scattering-amplitude relations.
+
+**What it does not establish:** this does not demonstrate that every string background flows to our observed universe, nor that a unique four-dimensional cosmology, Standard Model sector, and measured parameter set have been selected. It is not a universal geometry-free derivation of all spacetime from a single microscopic substrate.
+
+**Classification:** strong low-energy correspondence within specified string constructions; incomplete selection and empirical identification of our universe; no universal completed derivation of realistic spacetime.
+
+### 77.4 Loop quantum gravity — coherent states, spin foams, and continuum recovery
+
+LQG has several different classical-limit results that must be separated.
+
+**Kinematical recovery:** semiclassical states can be constructed whose expectation values approximate classical connection and geometric data on selected graphs. This shows that the kinematical state space can represent classical geometries in appropriate regimes. It does not by itself prove that the quantum dynamics preserves those states or yields Einstein's equations.
+
+**Spin-foam asymptotics:** large-spin asymptotic analyses of selected vertex amplitudes recover Regge-type phases for nondegenerate simplicial geometric boundary data. This is a meaningful correspondence between a restricted quantum amplitude and a discretized classical gravitational action. A single vertex or fixed complex does not establish the full continuum theory. Internal sums, orientation sectors, refinement, coarse graining, constraints, and physical observables remain essential.
+
+**Proposed coupled semiclassical-continuum limit:** Muxin Han (2017) proposed a limit coupling large-scale semiclassical behavior with refinement of spin-foam triangulations and showed how continuum Einstein equations can emerge under the construction's assumptions and regularization. This is a substantive derivation proposal, not a universally accepted proof that the full spin-foam theory has a controlled four-dimensional continuum limit.
+
+**Reduced-phase-space path integral:** Han and Liu (2020) showed that, for their reduced-phase-space formulation on a cubic lattice with dust reference fields, semiclassical equations reproduce the corresponding classical reduced-phase-space equations in the continuum limit when the initial and final states are semiclassical. This is a controlled result in that formulation and matter/reference-field setting. It should not be silently generalized to every LQG or spin-foam formulation.
+
+**Matter and observables:** matter couplings and relational reference fields are actively studied, but a complete recovery of realistic matter physics and generic local observables remains a major requirement.
+
+**Classification:** meaningful kinematical and selected dynamical semiclassical results; some explicit continuum-recovery constructions; no universally established complete recovery of generic four-dimensional GR plus realistic matter across the full theory.
+
+### 77.5 Causal-set theory — continuum action and the reverse-emergence problem
+
+Causal-set theory has a particularly instructive two-direction problem.
+
+**Direction A — continuum to causal set:** begin with a Lorentzian manifold and Poisson-sprinkle events at a chosen density, retaining causal order. This construction gives causal sets that approximate the chosen continuum spacetime in a statistically controlled sense. It is a well-developed approximation procedure.
+
+**Direction B — causal set to continuum:** begin with a causal set proposed as fundamental and show that its dynamics produces a continuum spacetime with the correct local geometry and gravitational physics. This is the more demanding emergence question, and it remains unresolved in general.
+
+The Benincasa-Dowker-Glaser action provides a discrete causal-set action whose expectation or continuum behavior can reproduce the Einstein-Hilbert action under specified sprinkling and limiting assumptions. The 2024 review by S. Carlip is explicit about the qualification: the action was constructed by starting from the continuum Einstein-Hilbert action and finding a discretized expression on a Poisson sprinkling. If causal sets are fundamental, deriving the correct action without importing the continuum target remains an open issue.
+
+The same review emphasizes that most causal sets do not resemble continuum spacetimes. Results suppressing certain non-manifold-like classes are encouraging but do not yet demonstrate that the dominant physical histories are realistic manifolds or that they recover spacetime locality and generic Einstein dynamics.
+
+**Classification:** strong continuum-approximation results in the direction from known spacetime to causal set; candidate discrete actions with controlled continuum behavior under assumptions; reverse emergence and complete dynamical recovery remain open.
+
+### 77.6 Asymptotic safety — infrared recovery and ultraviolet completion
+
+Asymptotic safety is not primarily a proposal that geometry is built from discrete atoms. It studies the scale-dependent gravitational effective action and asks whether the renormalization-group flow reaches a non-Gaussian ultraviolet fixed point with sufficient predictivity.
+
+The classical/low-energy recovery route is conceptually different from the discrete approaches:
+- near the infrared regime, the flow should approach a regime in which the effective gravitational description is governed by the familiar low-energy couplings;
+- below the Planck scale, the gravitational sector is expected to connect with the effective-field-theory description of general relativity;
+- at higher energies, a non-Gaussian fixed point is proposed to control ultraviolet behavior.
+
+A 2020 multi-author critical review describes this expected flow from the ultraviolet fixed point toward the infrared and stresses that most calculations use background-field approximations and truncations. It identifies open questions including unitarity, Lorentzian-signature calculations, and systematic control of approximations.
+
+A 2024 Lorentzian fixed-point calculation in an Einstein-Hilbert truncation is a relevant advance, but a fixed point in a truncation is not equivalent to a full proof of the fixed point in the complete theory.
+
+**Classification:** a plausible and extensively investigated route to ultraviolet completion while retaining a gravitational field description; low-energy GR/EFT recovery is the intended infrared behavior; full-theory control, unitarity, Lorentzian observables, and regulator/truncation independence remain unresolved.
+
+### 77.7 Spin foams — Regge correspondence is not yet full continuum GR
+
+Spin foams are the covariant-history side of the LQG family. Their amplitudes are built from discrete combinatorial structures and representation data. In suitable large-spin regimes, selected amplitudes yield phases related to the Regge action for discrete geometries.
+
+The necessary next steps are more demanding:
+- sum or integrate over internal labels;
+- control degenerate and non-geometric sectors;
+- refine the underlying two-complex;
+- establish coarse-graining or renormalization behavior;
+- impose the correct constraints;
+- construct physical boundary states and observables;
+- demonstrate a Lorentzian continuum regime with the correct degrees of freedom and matter.
+
+Han's 2017 coupled-limit construction is an important proposal for how semiclassical and continuum limits can be taken together. It must be described as a model-specific derivation with assumptions and regularization, not as a completed consensus result for all spin foams.
+
+**Classification:** selected semiclassical Regge correspondence and proposed continuum Einstein-equation derivations; generic continuum recovery remains a central open problem.
+
+### 77.8 Group field theory — cosmological sectors versus generic spacetime
+
+GFT seeks collective geometric behavior from interacting quantum-geometric building blocks. Its condensate and many-body methods provide a route to effective cosmological dynamics.
+
+Several results recover classical cosmological equations in restricted settings:
+- isotropic condensate states can yield effective Friedmann dynamics;
+- WKB or semiclassical approximations can recover classical Friedmann equations for specified models and matter content;
+- some perturbative treatments derive long-wavelength cosmological perturbation equations whose classical limit agrees with standard GR results.
+
+These are meaningful achievements. But homogeneous and isotropic cosmology is a symmetry-reduced sector of general relativity. Recovering its Friedmann equations does not demonstrate recovery of generic inhomogeneous four-dimensional Einstein dynamics, gravitational-wave degrees of freedom, local observables, or realistic matter.
+
+A thermal-condensate model, for example, reports the correct late-time classical Friedmann limit while also producing a quantum bounce and accelerated early-time behavior. The result is model-dependent and should not be generalized to all GFT constructions.
+
+**Classification:** explicit classical recovery in selected cosmological sectors; a broader continuum and generic spacetime recovery remains unproved.
+
+### 77.9 Causal Dynamical Triangulations — strongest explicit semiclassical geometry in this comparison
+
+CDT offers one of the clearest numerical demonstrations of an extended semiclassical spacetime phase among the approaches considered here.
+
+In four-dimensional simulations, the so-called de Sitter phase exhibits an extended universe whose average spatial-volume profile and scale-factor behavior are consistent with classical de Sitter solutions. Fluctuations are described with high accuracy by a minisuperspace effective action.
+
+This is a substantive result: it is not merely a formal analogy or a single equation copied into a model. It is a numerical, nonperturbative result for an ensemble of causally restricted triangulated geometries.
+
+But the limits must be stated:
+- the comparison is made in a highly symmetric, global volume sector;
+- the minisuperspace effective action does not by itself establish all local gravitational degrees of freedom;
+- the full continuum limit and universality remain under investigation;
+- realistic matter and generic local observables are not thereby recovered;
+- a de Sitter-like phase is not proof that the full observed universe has been derived.
+
+**Classification:** strong numerical evidence for a four-dimensional semiclassical de Sitter-like phase and its effective minisuperspace dynamics; complete continuum GR and realistic matter recovery remain open.
+
+### 77.10 Gravitational effective field theory — the low-energy control case
+
+General relativity can be treated as a low-energy effective field theory. This is not a speculative claim that a complete ultraviolet theory has already been found. It is a controlled framework for computing quantum corrections at energies below the scale where the effective description requires ultraviolet completion.
+
+The effective action contains the Einstein-Hilbert term and an organized series of higher-curvature and matter operators. Symmetry constrains the form of the allowed terms. Quantum corrections can be computed order by order in the low-energy expansion.
+
+This gives an important control benchmark:
+- quantum gravitational corrections can be treated consistently at low energies;
+- general relativity remains the leading classical description in its domain;
+- the framework does not determine the complete ultraviolet theory.
+
+Any proposed quantum-gravity theory should reproduce the relevant low-energy effective behavior, not merely the vacuum Einstein equations in a special limit.
+
+**Classification:** established low-energy quantum-gravity framework within its domain; not a complete ultraviolet theory.
+
+### 77.11 Comparative recovery matrix
+
+| Program | Classical recovery route | Strongest bounded result | Main missing step |
+|---|---|---|---|
+| String theory | Low-energy effective action; massless spin-two sector; worldsheet consistency | Einstein-type gravitational dynamics plus corrections in specified backgrounds | Select and establish the realistic four-dimensional universe and its full matter sector |
+| LQG | Semiclassical states, coherent data, reduced-phase dynamics, spin-foam asymptotics | Classical geometric data and selected classical equations in controlled constructions | Generic physical dynamics, continuum limit, local observables, realistic matter |
+| Causal sets | Poisson sprinkling, discrete wave operator/action, path sum | Continuum approximation and Einstein-Hilbert action behavior under specified assumptions | Derive realistic continuum spacetime from fundamental causal-set dynamics |
+| Asymptotic safety | RG flow toward infrared GR/EFT regime | Broad fixed-point evidence in approximations; controlled low-energy EFT expectation | Full fixed point, unitarity, Lorentzian observables, truncation/regulator control |
+| Spin foams | Large-spin Regge asymptotics and coupled semiclassical/refinement proposals | Selected discrete classical-gravity correspondence | Generic refinement, coarse graining, physical Hilbert space, continuum GR |
+| Group field theory | Condensate/WKB/relational cosmological dynamics | Classical Friedmann behavior in selected cosmological models | Generic inhomogeneous spacetime, local degrees of freedom, realistic matter |
+| CDT | Nonperturbative triangulation ensemble and semiclassical phase | Numerical four-dimensional de Sitter-like phase with minisuperspace behavior | Full continuum universality, local observables, matter |
+| Gravitational EFT | Low-energy expansion of quantum GR | Controlled low-energy quantum corrections | Ultraviolet completion |
+
+### 77.12 What the comparison actually establishes
+
+The programs do not all recover the same amount of general relativity, and they do not use the same meaning of *classical limit*.
+
+The evidence falls into distinct classes:
+
+**A. Low-energy effective recovery:** string theory and gravitational EFT provide routes to Einstein-type low-energy gravitational dynamics, with string theory adding model-dependent fields and corrections.
+
+**B. Semiclassical state recovery:** LQG constructs states that approximate classical geometric data, but kinematical recovery is not full dynamical recovery.
+
+**C. Discrete-action correspondence:** causal sets and spin foams recover selected continuum or Regge structures under specified assumptions. The reverse emergence and full continuum dynamics remain open.
+
+**D. Cosmological-sector recovery:** GFT recovers classical Friedmann behavior in particular condensate models. This is not generic four-dimensional GR.
+
+**E. Numerical semiclassical phase:** CDT exhibits an extended four-dimensional de Sitter-like phase with an effective minisuperspace description. This is strong evidence within its simulated sector, not a complete continuum theory.
+
+**F. Renormalization-group recovery:** asymptotic safety seeks a flow connecting a UV fixed point to the familiar low-energy gravitational regime. Its full-theory and Lorentzian status remain open.
+
+The correct conclusion is therefore not that the programs fail to recover GR. Several recover important parts of it. The correct conclusion is that *the scope and strength of recovery differ substantially, and no candidate in this comparison has demonstrated a complete, empirically selected quantum theory of our universe.*
+
+### 77.13 Triple Constraint examination — technical pass 12
+
+| Claim | Scientific assessment | GUA-W admissibility disposition |
+|---|---|---|
+| String theory contains a low-energy gravitational sector with Einstein-type dynamics in specified regimes. | Supported within controlled constructions and approximations. | Accept with scope; no architectural identification. |
+| LQG has semiclassical states approximating classical geometric data. | Supported for selected states and observables. | Accept with scope; distinguish kinematics from dynamics. |
+| A spin-foam large-spin asymptotic result proves full continuum GR. | Does not follow; fixed-complex or vertex asymptotics are restricted. | Reject the overstatement. |
+| Causal-set actions can approach Einstein-Hilbert behavior under continuum/sprinkling assumptions. | Supported with qualifications concerning expectation, boundaries, fluctuations, and assumptions. | Accept with scope. |
+| Causal-set dynamics has fully derived realistic continuum spacetime from fundamental causal order. | Not established. | Leave unresolved; reject as a completed result. |
+| Asymptotic safety has a nontrivial fixed point in several approximation schemes. | Supported as evidence within approximations. | Accept with scope; do not promote to full-theory proof. |
+| GFT recovers classical Friedmann behavior in selected condensate models. | Supported in restricted cosmological sectors. | Accept with scope; not generic GR recovery. |
+| CDT has a four-dimensional semiclassical de Sitter-like phase. | Supported by numerical results and effective minisuperspace analysis. | Accept with scope; continuum and matter recovery remain open. |
+| Gravitational EFT gives controlled low-energy quantum corrections. | Established within its domain. | Accept as a low-energy benchmark, not a UV completion. |
+| One of these programs has fully recovered all tested GR physics, realistic matter, and distinctive empirical confirmation as a complete quantum theory. | Not established by the evidence reviewed here. | Reject as an unsupported conclusion. |
+
+### 77.14 GUA-W registration
+
+1. The scientific comparison reveals several different ways in which a classical description can be recovered from a quantum or discrete framework.
+2. The words *emergence*, *continuum*, *semiclassical*, and *classical limit* must not be treated as synonyms.
+3. A restricted model can recover a valid part of a larger theory without recovering the whole theory.
+4. A mathematical result is a witness to what its assumptions and derivation establish; it is not authority to expand those conclusions beyond their scope.
+5. No physical mechanism in these programs is identified with a GUA-W architectural term.
+6. No scientific result is used to alter the Author → Word → Creation → Witness hierarchy.
+7. No GUA-W component, definition, sequence, or governing source is changed.
+
+### 77.15 Unresolved questions and next pass
+
+1. Which approaches recover the two propagating tensor polarizations of generic four-dimensional GR, not only homogeneous cosmological dynamics?
+2. Which recover the full constraint algebra or a demonstrably equivalent gauge structure?
+3. Which produce local, gauge-invariant or relational observables with controlled continuum behavior?
+4. Which include realistic matter fields and reproduce known interactions?
+5. Which continuum limits are independent of arbitrary regulators, triangulations, graph choices, and truncations?
+6. How do quantum fluctuations scale in the claimed classical regime?
+7. Which approaches recover Lorentz invariance and local causal propagation dynamically rather than assuming them in the construction?
+8. Can the CDT semiclassical phase be connected to a continuum theory with local graviton observables and matter?
+9. Can causal-set dynamics select manifold-like histories without importing the continuum action as an unexplained input?
+10. Can LQG and spin foams establish a common, controlled physical continuum limit?
+11. Can GFT extend beyond symmetry-reduced cosmological sectors to generic spacetime dynamics?
+12. Can asymptotic safety establish a full Lorentzian, unitary, predictive theory with controlled truncation errors?
+13. Which distinctive observable predictions survive all approximations and can discriminate among approaches?
+
+### 77.16 References — technical pass 12
+
+1. S. Carlip, “Causal sets and an emerging continuum,” *General Relativity and Gravitation* 56, 95 (2024). https://doi.org/10.1007/s10714-024-03281-1
+2. Jakub Gizbert-Studnicki, “Semiclassical and Continuum Limits of Four-Dimensional CDT,” *Handbook of Quantum Gravity* (online 2024). https://doi.org/10.1007/978-981-99-7681-2_95
+3. Muxin Han, “Einstein Equation from Covariant Loop Quantum Gravity in Semiclassical Continuum Limit,” *Physical Review D* 96, 024047 (2017). https://doi.org/10.1103/PhysRevD.96.024047
+4. Muxin Han and Hongguang Liu, “Semiclassical limit of new path integral formulation from reduced phase space loop quantum gravity,” *Physical Review D* 102, 024083 (2020). https://doi.org/10.1103/PhysRevD.102.024083
+5. Florian Gerhardt, Daniele Oriti, and Edward Wilson-Ewing, “Separate universe framework in group field theory condensate cosmology,” *Physical Review D* 98, 066011 (2018). https://doi.org/10.1103/PhysRevD.98.066011
+6. “Homogeneous cosmologies as group field theory condensates,” *Journal of High Energy Physics* 06 (2014) 013. https://doi.org/10.1007/JHEP06(2014)013
+7. “Thermal quantum gravity condensates in group field theory cosmology,” *Physical Review D* 102, 044024 (2020). https://doi.org/10.1103/PhysRevD.102.044024
+8. Alfio Bonanno et al., “Critical Reflections on Asymptotically Safe Gravity,” *Frontiers in Physics* 8 (2020). https://doi.org/10.3389/fphy.2020.00269
+9. D’Angelo, “Asymptotic safety in Lorentzian quantum gravity,” *Physical Review D* 109, 066012 (2024). https://doi.org/10.1103/PhysRevD.109.066012
+10. Daniel Nemeth et al., “Is lattice quantum gravity asymptotically safe? Making contact between causal dynamical triangulations and the functional renormalization group,” *Physical Review D* 110, 126006 (2024). https://doi.org/10.1103/PhysRevD.110.126006
+11. John F. Donoghue, “General Relativity as an Effective Field Theory: The Leading Quantum Corrections,” *Physical Review D* 50, 3874 (1994). https://doi.org/10.1103/PhysRevD.50.3874
+12. John F. Donoghue, “Quantum Gravity in Everyday Life: General Relativity as an Effective Field Theory,” *Living Reviews in Relativity* 17, 4 (2014). https://doi.org/10.12942/lrr-2014-4
+13. Zvi Bern, “Perturbative Quantum Gravity and its Relation to Gauge Theory,” *Living Reviews in Relativity* 5, 5 (2002). https://doi.org/10.12942/lrr-2002-5
+14. Rosa-Laura Lechuga-Solis and Daniel Sudarsky, “Addressing the so called quantum/classical ‘divide’ in gravitational contexts, and its implications in cosmology,” *General Relativity and Gravitation* 57, 86 (2025). https://doi.org/10.1007/s10714-025-03420-2
+
+### 77.17 Change record — technical pass 12
+
+- Added a precise definition of the distinct meanings of classical-limit recovery.
+- Established the required recovery targets: dynamics, degrees of freedom, Lorentzian causal structure, matter coupling, observables, continuum control, and quantum-to-classical error control.
+- Audited string theory, LQG, spin foams, causal sets, asymptotic safety, GFT, CDT, and gravitational EFT.
+- Distinguished fixed-graph/vertex asymptotics from full continuum dynamics.
+- Distinguished continuum-to-causal-set approximation from causal-set-to-continuum emergence.
+- Distinguished homogeneous cosmological recovery from generic four-dimensional GR.
+- Recorded CDT's numerical de Sitter-like phase as a significant but bounded semiclassical result.
+- Recorded EFT as the low-energy control case rather than a UV completion.
+- Added Triple Constraint dispositions and unresolved questions.
+- No GUA-W architectural component, definition, sequence, or governing source was changed.
