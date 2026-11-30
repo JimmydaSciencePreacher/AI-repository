@@ -74,6 +74,8 @@ This index follows the numbered study sequence already established in the reposi
 
 51. [Study 0051 — GUA-W Is a Map That Can Be Traveled: Reciprocal Navigation Across One Creation](0051-GUA-W-IS-A-MAP-THAT-CAN-BE-TRAVELED.md)
 
+52. [Study 0052 — General Relativity and Quantum Mechanics: One Creation, Distinct Descriptions, and the Forced-Fit Audit](0052-GENERAL-RELATIVITY-AND-QUANTUM-MECHANICS-ONE-CREATION-AND-FORCED-FIT-AUDIT.md)
+
 
 ---
 
