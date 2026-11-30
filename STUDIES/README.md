@@ -76,6 +76,8 @@ This index follows the numbered study sequence already established in the reposi
 
 52. [Study 0052 — General Relativity and Quantum Mechanics: One Creation, Distinct Descriptions, and the Forced-Fit Audit](0052-GENERAL-RELATIVITY-AND-QUANTUM-MECHANICS-ONE-CREATION-AND-FORCED-FIT-AUDIT.md)
 
+53. [Study 0053 — An Algebraic Quantization of Gravity from the Null Cone: Constraints, Gluing, and the Semiclassical Limit](0053-ALGEBRAIC-QUANTIZATION-GRAVITY-NULL-CONE.md)
+
 
 ---
 
