@@ -312,9 +312,190 @@ The comparison preserves the distinction between Author, Word, Creation, and Wit
 6. Guide 04 — Study Format.
 7. Guide 05 — The Author Alignment Principle.
 
-## 12. Change record
 
-- 2026-11-30: Created an initial technical study of arXiv:2611.34924v1.
+
+---
+
+## 13. Technical pass 1 — reconstructing the null data and constraint reduction
+
+**Source passages examined:** Sections 3.1–3.3, especially equations (3.17)–(3.31), (3.42)–(3.45), and Appendix A.3, equations (A.30a)–(A.30b). The paper's Hamiltonian and transverse-constraint discussion in Sections 3.4–3.5 was also consulted.
+
+### 13.1 The starting data are not an unrestricted metric
+
+On an incoming null cone \(\mathscr H_p\), the paper identifies the two gravitational-wave polarizations with the conformal two-metric \(\bar q_{AB}\) on the cone's cuts.
+
+The induced two-metric is separated into scale and shape:
+
+\[
+q_{AB}=\varrho^2\bar q_{AB},
+\qquad
+\mathrm dA=\varrho^2\bm\epsilon_0.
+\]
+
+Here:
+- \(\bar q_{AB}\) carries the conformal shape information and is normalized to unit determinant relative to a fixed area two-form;
+- \(\varrho^2\) carries the area scale;
+- the null generators are labeled by angular coordinates \(y^A\);
+- the affine parameter \(u\) follows each generator.
+
+This split matters. The radiative shape data and the area evolution are not treated as two unrelated arbitrary functions.
+
+### 13.2 What is freely specified, and what is determined?
+
+The paper states that the two polarizations of gravitational radiation may be specified through \(\bar q_{AB}\). Its variation along the null generator determines the shear.
+
+At the initial cut, the area element and expansion are also specified. The Raychaudhuri focusing equation then determines \(\varrho\), and therefore the area element, along the generator.
+
+The central relation is
+
+\[
+\frac{\mathrm d^2\varrho}{\mathrm du^2}
++
+\frac{\varrho}{8}
+(\partial_u\bar q)^{AB}\partial_u\bar q_{AB}=0.
+\]
+
+For the paper's vacuum, affinely parametrized null generators, this is the null focusing equation expressed in the conformal-metric variables. It is not an independent extra force or a separate GUA-W operation.
+
+The sequence within this characteristic initial-value construction is:
+
+1. Specify the conformal two-metric data along the null generators.
+2. Its variation fixes the shear.
+3. Specify the initial area scale and expansion at the initial cut.
+4. Solve the focusing equation for the area scale \(\varrho\).
+5. Use compatible data at the cap and corner, together with the field equations, to reconstruct the solution in the relevant domain of dependence.
+
+**Important qualification:** The paper does not say that every component of the spacetime metric is freely chosen on one null cone. The null data are constrained, and the intersecting cone supplies transverse information needed to reconstruct the metric away from the first cone.
+
+### 13.3 The simplicity and gravitational constraints
+
+The four-dimensional starting point is first-order gravity with a tetrad \(e^\mu\), spin connection \(\omega^{\mu\nu}\), and two-form \(B^{\mu\nu}\).
+
+The simplicity constraint restricts \(B\) to the tetrad geometry:
+
+\[
+B^{\mu\nu}
+=
+\frac12\epsilon^{\mu\nu}{}_{\rho\sigma}
+e^\rho\wedge e^\sigma.
+\]
+
+For an invertible tetrad with fixed orientation, this determines the tetrad up to local Lorentz transformations and thereby determines the metric. The connection and two-form field equations then impose torsionlessness and the vacuum Einstein equations with cosmological constant.
+
+The paper's reduction identifies the constraints being imposed as including:
+- simplicity, \(\mathfrak S=0\);
+- torsion/connection-preservation constraints, \(\mathfrak T=0\);
+- the Gauss constraint;
+- the null constraints;
+- the associated gauge identifications of bulk fields and boundary frames.
+
+Appendix A.3 makes an additional distinction: the constraint \(\mathfrak C_v=0\) generates a reparametrization of the null generator rather than a change in the underlying null data. Its generator has a cut charge. The focusing constraint for affine parameter \(u\) is related by \(\mathfrak C_u=\varrho^2\mathfrak C_\ell\).
+
+The paper's displayed reduction does not, in the passages examined here, provide a complete Dirac classification of every constraint as first-class or second-class. This study therefore does not assign those labels without a separate constraint-algebra calculation.
+
+### 13.4 The reduced phase space — what the quotient means
+
+For the smooth, invertible tetrads and the allowed regular null data, the paper writes the reduced phase space schematically as
+
+\[
+\mathcal P(\mathscr D)=
+\left\{
+(e,\omega(e),\mathfrak e_\Sigma)
+\;\middle|\;
+R_{ab}=\Lambda g_{ab},(e,\mathfrak e_\Sigma)\in\mathscr B_\epsilon
+\right\}/\sim.
+\]
+
+The equivalence relation identifies descriptions related by a diffeomorphism or local Lorentz transformation acting on the bulk fields and gravitational boundary data together.
+
+This is a substantive distinction:
+
+- A coordinate or frame change applied consistently to the fields and their boundary reference data is treated as gauge-equivalent description.
+- A change of the boundary embedding or frame relative to the bulk fields changes the relational reference frame and can carry a surface charge. Those boundary variables are retained as edge modes.
+
+The boundary is therefore not simply fixed and discarded after the bulk equations are solved. Its embedding and frame participate in the physical observable construction.
+
+### 13.5 What the cap and intersecting cone contribute
+
+The paper states that data on the incoming null cone and the spacelike cap, with compatible data at their joint, determine the solution in their domain of dependence. This determines the induced geometry on the outgoing null cone.
+
+However, the paper also emphasizes a limit: gravitational focusing can produce caustics before a chosen null cone reaches the desired corner. A single null cone then ceases to provide a regular embedded boundary across that region.
+
+The proposed response is not to pretend the caustic is absent. Where the spacetime remains smooth, one chooses a new, sufficiently small causal diamond whose null boundaries are regular and continues the description by matching the fields in the overlap.
+
+The paper thus uses a cover by local causal diamonds, with matching tetrads and spin connections and compatible transition transformations, to recover the full reduced phase space of a smooth globally hyperbolic vacuum spacetime.
+
+### 13.6 What the equations establish — and what they do not
+
+**Established within the paper's construction:**
+- the conformal two-metric encodes the two radiative polarizations on the null cone;
+- its variation determines the shear;
+- the initial area and expansion plus the focusing equation determine the area evolution;
+- the simplicity, torsion, Gauss, and null constraints restrict the admissible gravitational data;
+- quotienting by simultaneous bulk/boundary gauge transformations defines the reduced phase space;
+- compatible characteristic data reconstruct the local solution in its domain of dependence.
+
+**Not established by these equations alone:**
+- that the initial data are generated from nothing;
+- that the null-cone construction is the only possible formulation of quantum gravity;
+- that every singularity can be crossed by this local covering procedure;
+- that the paper's quantum finiteness and finite-dimensionality results follow merely from writing the classical constraints;
+- that the physical constraints are identical to GUA-W's Constraint term.
+
+### 13.7 GUA-W comparison — preserve the distinction
+
+This pass gives us a more disciplined comparison question:
+
+**Within a specified physical theory, how do constraints distinguish freely specifiable data from quantities that must be determined consistently?**
+
+In the paper, the distinction is concrete:
+- radiative conformal geometry is freely specified subject to the stated regularity and boundary conditions;
+- shear follows from its variation;
+- area evolution follows from the focusing constraint and initial data;
+- the physical phase space follows after imposing the full constraints and identifying gauge-equivalent descriptions.
+
+This may be examined beside GUA-W's Constraint → Structure hinge. It is not a direct mapping, because GUA-W's Constraint is part of a different, Scripture-founded architecture, whereas the paper's constraints are equations and restrictions inside a specified mathematical theory of gravity.
+
+No GUA-W component, definition, or sequence is changed.
+
+### 13.8 Technical pass 1 disposition
+
+| Question | Finding | Status |
+|---|---|---|
+| Is all initial geometry arbitrary? | No. The conformal radiative data are specified, while area evolution is constrained. | Supported by source |
+| What determines the shear? | Variation of the conformal two-metric along each null generator. | Supported by source |
+| What determines area evolution? | Raychaudhuri focusing equation plus initial area and expansion. | Supported by source |
+| What is removed in reduction? | Constraint-violating data and descriptions related by the specified gauge transformations. | Supported by source |
+| Are boundary frames discarded? | No. Relative boundary embeddings and frames remain as edge modes with surface charges. | Supported by source |
+| Are all constraint classes fully classified here? | Not yet. A separate constraint-algebra audit is required. | Open |
+| Is this identical to GUA-W Constraint → Structure? | No identity established; only a carefully bounded comparison question. | Not admitted as equivalence |
+
+### 13.9 Next technical pass
+
+Proceed to the symplectic form and canonical pairs:
+
+1. Reconstruct how the null symplectic potential is obtained from the first-order action and boundary terms.
+2. Identify the radiative canonical pair and the corner/edge-mode canonical pairs.
+3. Trace how the area density couples to the conformal metric and null-frame variations.
+4. Verify which boundary transformations carry charges and which simultaneous transformations are gauge.
+5. Determine how the reduced symplectic form fixes the Poisson brackets later promoted to quantum commutators.
+
+This is the next upstream step before evaluating the paper's quantization.
+
+## 14. Additional source references for technical pass 1
+
+- Chandrasekaran, arXiv:2611.34924v1, §3.1, especially equations (3.2)–(3.5): first-order gravity and simplicity.
+- §3.2, equations (3.17)–(3.31): null initial data, Raychaudhuri focusing, reduced phase space, and gluing.
+- §3.3, equations (3.32)–(3.45): edge modes and symplectic structure.
+- §3.4–3.5, equations (3.47)–(3.57): reduced Hamiltonian and transverse null constraints.
+- Appendix A.3, equations (A.30a)–(A.30b): null reparametrization constraint and its generator.
+- https://arxiv.org/html/2611.34924v1
+
+
+## 15. Change record
+
+- 2026-11-30: Created the initial study of arXiv:2611.34924v1.
+- 2026-11-30: Added Technical Pass 1, reconstructing null initial data, the focusing constraint, the reduced phase space, and the boundary/gauge distinction.
 - Recorded source claims separately from interpretation and GUA-W comparison.
 - Preserved unresolved mathematical and empirical questions.
 - No GUA-W source or architectural definition was modified.
