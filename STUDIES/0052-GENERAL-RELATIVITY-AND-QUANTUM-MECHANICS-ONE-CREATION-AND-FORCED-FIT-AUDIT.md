@@ -4749,3 +4749,251 @@ The exact notion of a measurement event and its localization can be subtle, part
 - Distinguished empirically equivalent interpretations from dynamically modified, testable collapse models.
 - Added relativistic-QFT context, Triple Constraint dispositions, references, and unresolved questions.
 - No GUA-W architectural component, definition, sequence, or governing source was changed.
+
+
+---
+
+## 82. Technical pass 17 — quantum nonlocality, causality, and relativistic compatibility
+
+### 82.1 Governing question
+
+How can quantum theory exhibit correlations that violate Bell inequalities while preserving relativistic no-signalling—and what, precisely, is nonlocal in the formalism or in a physical interpretation?
+
+Keep separate:
+- entanglement;
+- Bell-inequality violation;
+- Bell local causality / factorizability;
+- parameter independence;
+- outcome independence;
+- operational no-signalling;
+- relativistic microcausality;
+- causal influence and controllable communication.
+
+These are related but not equivalent.
+
+### 82.2 Bell correlations and factorization
+
+For settings x and y, outcomes a and b, and a putative complete shared specification \(\lambda\), Bell-local factorization is:
+
+\[
+P(a,b\mid x,y,\lambda)
+=P(a\mid x,\lambda)P(b\mid y,\lambda).
+\]
+
+A local-causal model averages over \(\lambda\) with a distribution independent of the measurement settings:
+
+\[
+P(a,b\mid x,y)
+=\int d\lambda\,\rho(\lambda)
+P(a\mid x,\lambda)P(b\mid y,\lambda).
+\]
+
+Under the relevant assumptions, this structure yields Bell inequalities such as CHSH:
+
+\[
+|S|\leq 2.
+\]
+
+Quantum theory predicts and experiments observe violations up to the quantum bound \(2\sqrt2\) for CHSH.
+
+The conclusion is precise: the observed correlations cannot be reproduced by models satisfying the full Bell-local factorization assumptions together with the measurement-independence and other experimental assumptions. It is not a theorem that all causal explanation, all realism, or all hidden-variable approaches are impossible.
+
+### 82.3 Parameter independence and outcome independence
+
+A useful decomposition of factorization distinguishes two conditions.
+
+**Parameter independence (PI):** conditional on \(\lambda\), the local outcome probabilities do not depend on the distant measurement setting:
+
+\[
+P(a\mid x,y,\lambda)=P(a\mid x,\lambda),
+\quad
+P(b\mid x,y,\lambda)=P(b\mid y,\lambda).
+\]
+
+**Outcome independence (OI):** conditional on \(\lambda\) and the settings, the local outcomes are probabilistically independent:
+
+\[
+P(a,b\mid x,y,\lambda)
+=P(a\mid x,y,\lambda)P(b\mid x,y,\lambda).
+\]
+
+With the standard definitions, PI and OI together yield factorizability. The distinction matters because a theory can violate one condition while satisfying the other.
+
+In standard quantum theory, the observable marginal probabilities obey no-signalling. Depending on how the hidden-variable state \(\lambda\) is specified, a decomposition may assign nonlocal dependence differently. Bohmian mechanics, for example, is explicitly nonlocal at the hidden-variable level while reproducing no-signalling quantum statistics in quantum equilibrium.
+
+### 82.4 Operational no-signalling
+
+No-signalling requires that Bob's local outcome distribution not depend on Alice's freely chosen setting, and vice versa:
+
+\[
+P(b\mid x,y)=P(b\mid y),
+\qquad
+P(a\mid x,y)=P(a\mid x).
+\]
+
+The parties can observe correlations after comparing records, but neither party can choose a local setting that controls the distant marginal outcome distribution.
+
+This is why Bell nonlocality does not provide a controllable faster-than-light messaging channel. The joint distribution contains correlations that cannot be Bell-factorized, while each local marginal remains independent of the distant setting.
+
+No-signalling is an operational statistical condition. Bell local causality is a stronger condition involving a causal explanation conditioned on a complete past specification. One must not substitute one for the other.
+
+### 82.5 Relativistic microcausality
+
+In relativistic quantum field theory, microcausality requires local observables associated with spacelike separated regions to commute (or, for fermionic fields, to satisfy the appropriate graded commutation relations):
+
+\[
+[\mathcal O(x),\mathcal O(y)]=0
+\quad \text{for spacelike-separated }x,y
+\]
+
+for bosonic local observables in the usual formulation.
+
+This supports the consistency of spacelike-separated local operations: the order of such operations does not change the joint observable predictions, and local operations cannot be used to transmit controllable signals outside the light cone.
+
+Microcausality does not imply that the vacuum or other quantum states are unentangled across spacelike regions. Relativistic QFT can contain Bell-correlated states for spacelike-separated local algebras while maintaining the operational no-signalling structure.
+
+**Finding:** relativistic compatibility is not equivalent to Bell local causality. Quantum field theory can preserve microcausality and no-signalling while exhibiting Bell-nonlocal correlations.
+
+### 82.6 Entanglement swapping
+
+Entanglement swapping involves two initially independent entangled pairs. An intermediate joint measurement on one member of each pair can conditionally entangle the two distant remaining members, even though those two particles never directly interacted.
+
+The joint measurement outcome determines which conditional entangled state describes the distant pair. Before the relevant classical outcome information is available, local observers cannot use the correlations to send a controllable message.
+
+Entanglement swapping demonstrates the nonclassical structure and composability of entanglement. It does not show that a physical signal travelled instantaneously between the remote particles.
+
+### 82.7 Quantum teleportation
+
+Quantum teleportation uses:
+1. a previously shared entangled resource;
+2. a joint measurement by the sender;
+3. a classical message carrying the measurement result;
+4. a conditional operation by the receiver.
+
+The receiver's state cannot be recovered as the intended input state until the classical message arrives. The protocol therefore does not permit faster-than-light transmission of usable quantum information.
+
+Teleportation transfers an unknown quantum state using entanglement plus classical communication. It does not transport matter, and it does not demonstrate that a particle or message physically travelled along a hidden superluminal path.
+
+### 82.8 Delayed-choice entanglement swapping
+
+Delayed-choice variants arrange the timing so that the joint measurement choice occurs after other detections in a chosen reference frame. The correlations are still described by the full joint quantum probability distribution.
+
+The word “delayed” does not establish that a later human choice reaches backward and changes a past physical event. The protocol demonstrates that the quantum correlations cannot be understood by assigning a simple, measurement-independent classical pairing to each particle in advance.
+
+Interpretations differ about the underlying ontology. The observed statistics alone do not select retrocausality, superdeterminism, or a preferred collapse narrative.
+
+### 82.9 Vacuum entanglement and spacelike regions
+
+Algebraic quantum field theory describes local observables using operator algebras associated with spacetime regions. For spacelike-separated regions, the relevant local algebras commute under microcausality, yet quantum states can exhibit entanglement and Bell correlations across them.
+
+This demonstrates that:
+- spacelike separation does not imply a product state;
+- correlations do not require a controllable signal between the regions;
+- local commutativity is compatible with nonclassical joint statistics;
+- the operational meaning of local operations must be distinguished from formal algebraic statements about all operators.
+
+The vacuum entanglement result does not imply that one can extract usable information from a distant region or communicate faster than light.
+
+### 82.10 Alternative causal strategies
+
+**Nonlocal hidden-variable theories:** Bohmian mechanics is a major example. It reproduces standard quantum statistics in quantum equilibrium while using explicitly nonlocal guidance relations. The theory does not permit controllable superluminal signalling in its equilibrium regime.
+
+**Retrocausal approaches:** Some proposals allow future measurement settings or boundary conditions to enter the explanation of earlier hidden variables. They seek to avoid a direct instantaneous influence across spacelike separation, but must specify a consistent dynamical and probabilistic model and recover observed statistics.
+
+**Superdeterministic approaches:** These relax measurement independence, allowing hidden variables and measurement settings to be statistically correlated. A serious model must explain the origin and structure of those correlations without merely stipulating the observed settings and outcomes after the fact.
+
+**Operational quantum theory:** It accepts the quantum probability rules and no-signalling without requiring a unique underlying causal mechanism.
+
+These approaches are not interchangeable. Each has distinct assumptions and burdens of explanation. Bell experiments constrain specified model classes; they do not automatically exclude every logically possible retrocausal or measurement-dependent account.
+
+### 82.11 What Bell experiments rule out
+
+Loophole-free Bell tests rule out, to the tested statistical confidence and under stated experimental assumptions, broad models that satisfy Bell-local factorization and measurement independence.
+
+They do not by themselves rule out:
+- all hidden-variable theories;
+- explicitly nonlocal theories;
+- every retrocausal model;
+- every superdeterministic model;
+- all forms of realism;
+- relational or agent-centered interpretations that reproduce the same observable statistics.
+
+A 2025 analysis by Vieira, Ramanathan, and Cabello examines stronger Bell-like tests with multiple settings and high-dimensional systems that can constrain certain partial relaxations of measurement independence, parameter independence, or outcome independence. These are additional, more specific results—not a blanket experimental elimination of every alternative causal framework.
+
+### 82.12 Comparative distinctions
+
+| Concept | Mathematical/operational condition | What it means | What it does not mean |
+|---|---|---|---|
+| Entanglement | Nonseparability of a joint quantum state | Nonclassical correlations/resources | A signal or physical wire between particles |
+| Bell violation | Observed correlations exceed a Bell inequality bound | No Bell-factorizable model under the relevant assumptions | Every form of realism is false |
+| Bell local causality | Factorization conditional on a complete past specification | A strong local causal explanatory condition | Merely no-signalling |
+| Parameter independence | Local probabilities independent of distant settings given \(\lambda\) | No setting dependence at hidden-variable conditional level | The whole Bell locality condition |
+| Outcome independence | Outcomes conditionally independent given settings and \(\lambda\) | No residual outcome correlation after conditioning | Operational no-signalling |
+| No-signalling | Local marginals independent of distant settings | No controllable faster-than-light message | Bell locality |
+| Microcausality | Spacelike local observables commute | Relativistic local-algebra compatibility | Absence of entanglement across spacelike regions |
+| Teleportation | Entanglement + joint measurement + classical message | Transfer of quantum state | Instantaneous transport |
+| Entanglement swapping | Joint measurement conditionally entangles remote systems | Entanglement can be established without direct particle interaction | A superluminal signal |
+| Retrocausality | Future boundary/setting variables enter model's past description | Alternative causal model | Experimentally established backward signalling |
+| Superdeterminism | Measurement settings correlated with hidden variables | Relaxation of measurement independence | Automatically a coherent or predictive theory |
+
+### 82.13 Triple Constraint examination — technical pass 17
+
+| Claim | Scientific assessment | Disposition |
+|---|---|---|
+| Quantum theory violates Bell inequalities. | Experimentally established in loophole-free tests. | Accept. |
+| Bell violations imply controllable faster-than-light communication. | False; local marginals obey no-signalling. | Reject. |
+| No-signalling is equivalent to Bell local causality. | False; Bell local causality is stronger. | Reject. |
+| Relativistic microcausality forbids all spacelike entanglement. | False; commuting local algebras can be entangled. | Reject. |
+| Teleportation requires classical communication. | Yes, for the receiver to recover the intended state. | Accept. |
+| Entanglement swapping demonstrates correlations between particles that did not directly interact. | Demonstrated in experiments; interpretation remains distinct. | Accept. |
+| Delayed-choice experiments prove retrocausality. | The observed statistics do not uniquely establish that interpretation. | Reject. |
+| Bohmian mechanics is explicitly nonlocal but operationally no-signalling in quantum equilibrium. | Correct characterization of the standard theory. | Accept with scope. |
+| Bell tests exclude every hidden-variable theory. | Overstatement. | Reject. |
+| A specific alternative causal ontology has been uniquely confirmed. | Not established. | Leave unresolved. |
+
+### 82.14 GUA-W registration
+
+1. Quantum correlations can be nonseparable without providing a controllable communication channel.
+2. Bell local causality, no-signalling, and relativistic microcausality are distinct scientific conditions.
+3. A correlation does not by itself specify a causal mechanism.
+4. A mathematical model's causal interpretation must not be promoted beyond its assumptions and empirical reach.
+5. Entanglement swapping and teleportation are physical protocols with defined interactions and records; they do not establish instantaneous transport or backward signalling.
+6. No quantum nonlocality concept is equated with GUA-W Witness, Author, Word, or another architectural term.
+7. No GUA-W component, definition, sequence, or governing source is changed.
+
+### 82.15 Unresolved questions and next technical pass
+
+1. Can a relativistically covariant ontology reproduce Bell correlations without a preferred foliation or controllable superluminal influence?
+2. Which precise formulations of parameter independence and outcome independence are most useful across different hidden-variable theories?
+3. How should measurement independence be operationally tested, and what limits remain for cosmic-setting experiments?
+4. Can a retrocausal model make a distinctive quantitative prediction beyond standard quantum theory?
+5. Can a superdeterministic model provide independent explanatory and predictive structure rather than fitting correlations by construction?
+6. How do vacuum Bell correlations manifest in physically implementable local detector operations?
+7. Which aspects of algebraic-QFT entanglement are operationally accessible in finite-energy experiments?
+8. Can quantum teleportation and entanglement swapping be performed over gravitationally significant baselines, and what new tests would that enable?
+9. What changes when entanglement is distributed through curved spacetime or in non-inertial frames?
+10. Can any experiment distinguish nonlocal hidden-variable dynamics from empirically equivalent operational quantum theory?
+11. What is the relation between Bell nonlocality and causal structure in quantum gravity?
+12. Which statements about nonlocality are invariant physical results, and which depend on an interpretation's ontology?
+
+### 82.16 References — technical pass 17
+
+1. John S. Bell, “On the Einstein Podolsky Rosen paradox,” *Physics Physique Fizika* 1, 195–200 (1964). https://doi.org/10.1103/PhysicsPhysiqueFizika.1.195
+2. Travis Norsen, “Bell’s Theorem,” *Stanford Encyclopedia of Philosophy*. https://plato.stanford.edu/entries/bell-theorem/
+3. Carlos Vieira, Ravishankar Ramanathan, and Adán Cabello, “Test of the physical significance of Bell non-locality,” *Nature Communications* 16, 4390 (2025). https://doi.org/10.1038/s41467-025-59247-7
+4. “Relativistic Consistency of Nonlocal Quantum Correlations,” *Entropy* 26(7), 548 (2024). https://doi.org/10.3390/e26070548
+5. Thomas Jennewein, Gregor Weihs, Jian-Wei Pan, and Anton Zeilinger, “Experimental nonlocality proof of quantum teleportation and entanglement swapping,” *Physical Review Letters* 88, 017903 (2002). https://doi.org/10.1103/PhysRevLett.88.017903
+6. Hans Halvorson and Rob Clifton, “Generic Bell correlation between arbitrary local algebras in quantum field theory,” *Journal of Mathematical Physics* 41, 1711–1717 (2000). https://doi.org/10.1063/1.533ಿಸಿದ್ದ
+7. Stephen J. Summers and Reinhard F. Werner, “Bell’s inequalities and quantum field theory,” *Journal of Mathematical Physics* 28, 2440–2447 (1987). https://doi.org/10.1063/1.527733
+8. “The deep space quantum link: prospective fundamental physics experiments using long-baseline quantum optics,” *EPJ Quantum Technology* (2022). https://doi.org/10.1140/epjqt/s40507-022-00143-0
+
+### 82.17 Change record — technical pass 17
+
+- Distinguished Bell factorization, parameter independence, outcome independence, operational no-signalling, and relativistic microcausality.
+- Explained how Bell-violating correlations coexist with no controllable faster-than-light signalling.
+- Audited entanglement swapping, teleportation, and delayed-choice entanglement swapping.
+- Examined spacelike vacuum entanglement in algebraic QFT.
+- Compared nonlocal hidden-variable, retrocausal, superdeterministic, and operational approaches.
+- Clarified the scope and limits of Bell experiments.
+- Added a comparative matrix, Triple Constraint dispositions, references, and unresolved questions.
+- No GUA-W architectural component, definition, sequence, or governing source was changed.
