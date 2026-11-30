@@ -4983,7 +4983,7 @@ A 2025 analysis by Vieira, Ramanathan, and Cabello examines stronger Bell-like t
 3. Carlos Vieira, Ravishankar Ramanathan, and Adán Cabello, “Test of the physical significance of Bell non-locality,” *Nature Communications* 16, 4390 (2025). https://doi.org/10.1038/s41467-025-59247-7
 4. “Relativistic Consistency of Nonlocal Quantum Correlations,” *Entropy* 26(7), 548 (2024). https://doi.org/10.3390/e26070548
 5. Thomas Jennewein, Gregor Weihs, Jian-Wei Pan, and Anton Zeilinger, “Experimental nonlocality proof of quantum teleportation and entanglement swapping,” *Physical Review Letters* 88, 017903 (2002). https://doi.org/10.1103/PhysRevLett.88.017903
-6. Hans Halvorson and Rob Clifton, “Generic Bell correlation between arbitrary local algebras in quantum field theory,” *Journal of Mathematical Physics* 41, 1711–1717 (2000). https://doi.org/10.1063/1.533ಿಸಿದ್ದ
+6. Hans Halvorson and Rob Clifton, “Generic Bell correlation between arbitrary local algebras in quantum field theory,” *Journal of Mathematical Physics* 41, 1711–1717 (2000). https://doi.org/10.1063/1.533961
 7. Stephen J. Summers and Reinhard F. Werner, “Bell’s inequalities and quantum field theory,” *Journal of Mathematical Physics* 28, 2440–2447 (1987). https://doi.org/10.1063/1.527733
 8. “The deep space quantum link: prospective fundamental physics experiments using long-baseline quantum optics,” *EPJ Quantum Technology* (2022). https://doi.org/10.1140/epjqt/s40507-022-00143-0
 
