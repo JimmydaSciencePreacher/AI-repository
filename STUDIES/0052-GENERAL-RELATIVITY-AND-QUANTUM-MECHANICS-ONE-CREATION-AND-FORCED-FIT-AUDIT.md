@@ -3188,3 +3188,64 @@ No GUA-W architectural component, definition, sequence, or governing source is a
 - Distinguished shared mathematical structures from equivalent dynamics, observables, and microscopic ontology.
 - Added independent discrimination tests, Triple Constraint dispositions, limitations, and unresolved questions.
 - No GUA-W architectural component, definition, sequence, or governing source was changed.
+
+
+### 74.19 Cross-program convergence map — a refinement
+
+The comparison must not stop at the conclusion that the programs have different starting points. There is documented cross-fertilization between them.
+
+A multi-author quantum-gravity white paper by de Boer, Dittrich, Eichhorn, Giddings, Gielen, Liberati, Livine, Oriti, Papadodimas, Pereira, Sakellariadou, Surya, and Verlinde identifies several concrete overlaps:
+
+- Holography and topological field theory connect aspects of string theory and spin-foam research.
+- Discrete graphs and lattices appear in spin foams, tensor models, GFT, CDT, and causal sets.
+- Spin-network states occur in canonical LQG, spin foams, tensor models, and GFT.
+- Causality is central in both CDT and causal-set theory.
+- Tensor-network methods are used in AdS/CFT, GFT, and LQG.
+- Renormalization-group methods and fixed-point searches appear in asymptotic safety, spin foams, GFT, tensor models, and CDT.
+
+This is more than a superficial similarity: techniques and partial results can move between research communities and help solve problems in another framework. Yet the authors explicitly note that fundamental principles and perspectives can remain very different even while methods converge.
+
+**Refined finding:** there is real convergence in research tools, mathematical structures, and selected technical problems. This does not establish a common primitive ontology, equivalent dynamics, or a single underlying mechanism.
+
+The white paper is an overview and collaboration document, not a proof that the approaches are equivalent. Its own stated scope is informal and incomplete.
+
+### 74.20 A new possible bridge — renormalization and canonical quantum gravity
+
+The boundary between research programs is not always fixed. A 2025 review by Renata Ferrero examines a connection between asymptotic-safety methods and canonical quantum gravity. The proposed synthesis uses physically meaningful, gauge-invariant observables from the Hamiltonian formulation and functional-renormalization-group methods to study the flow from ultraviolet to infrared.
+
+This is an important research direction because it attempts to connect:
+- canonical constraints and physical observables;
+- covariant or Lagrangian path-integral methods;
+- nonperturbative renormalization-group flow.
+
+The existence of this synthesis does not mean the two programs have already become one completed theory. It identifies a technical bridge under active development.
+
+A related 2024 CDT/FRG study compares effective actions and fixed-point behavior. Its authors state that the numerical precision permits a possible ultraviolet fixed point but does not prove its existence. This is a good example of how cross-program comparison can sharpen a question without prematurely declaring convergence.
+
+### 74.21 Evidence discipline — a hierarchy of convergence claims
+
+For subsequent passes, classify cross-program relationships in this order:
+
+1. **Shared vocabulary:** two approaches use the same word, such as geometry, entropy, or information. This alone is weak evidence.
+2. **Shared mathematical tool:** both use tensor networks, renormalization, or path integrals. This is a methodological overlap.
+3. **Shared mathematical structure:** both contain related state spaces, graphs, constraints, or amplitudes. This is a stronger formal relationship.
+4. **Shared dynamical result:** both derive the same equation or transition amplitude under mapped assumptions. This is stronger still.
+5. **Equivalent physical observables:** the approaches give the same measurable predictions through a demonstrated dictionary.
+6. **Equivalent theories:** a well-defined map establishes equivalence of physical content in a specified domain.
+7. **Common ontology or mechanism:** a much stronger claim requiring evidence beyond the equivalence of selected descriptions.
+
+Do not jump from levels 1–3 to levels 6–7. Even an exact duality can establish equivalence of physical descriptions without uniquely deciding which description is ontologically fundamental.
+
+### 74.22 Additional references — convergence and cross-program bridges
+
+14. Jan de Boer, Bianca Dittrich, Astrid Eichhorn, Steven B. Giddings, Steffen Gielen, Stefano Liberati, Etera R. Livine, Daniele Oriti, Kyriakos Papadodimas, Antonio D. Pereira, Mairi Sakellariadou, Sumati Surya, and Herman L. Verlinde, “Frontiers of Quantum Gravity: shared challenges, converging directions,” Snowmass 2021 white paper, arXiv:2207.10618 (2022). https://arxiv.org/abs/2207.10618
+15. Renata Ferrero, “Asymptotic safety and canonical quantum gravity,” *International Journal of Modern Physics A* (2025). https://doi.org/10.1142/S0217751X25300236
+16. Daniel Nemeth et al., “Is lattice quantum gravity asymptotically safe? Making contact between causal dynamical triangulations and the functional renormalization group,” *Physical Review D* 110, 126006 (2024). https://doi.org/10.1103/PhysRevD.110.126006
+17. Thomas Thiemann, “Quantum Gravity,” *Stanford Encyclopedia of Philosophy*, substantive revision 2024; Summer 2026 archive. https://plato.stanford.edu/archives/sum2026/entries/quantum-gravity/
+
+### 74.23 Change record — convergence refinement
+
+- Added concrete cross-program connections documented in the Snowmass quantum-gravity white paper.
+- Distinguished shared vocabulary, methods, mathematical structures, dynamics, observables, equivalent theories, and ontology.
+- Added the 2025 canonical-quantum-gravity/asymptotic-safety bridge and the 2024 CDT/FRG comparison.
+- Preserved the distinction between evidence of cross-fertilization and proof of a unified microscopic mechanism.
