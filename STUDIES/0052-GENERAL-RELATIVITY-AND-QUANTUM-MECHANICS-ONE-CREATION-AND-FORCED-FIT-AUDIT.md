@@ -3508,3 +3508,286 @@ The correct conclusion is therefore not that the programs fail to recover GR. Se
 - Recorded EFT as the low-energy control case rather than a UV completion.
 - Added Triple Constraint dispositions and unresolved questions.
 - No GUA-W architectural component, definition, sequence, or governing source was changed.
+
+
+---
+
+## 78. Technical pass 13 — observables, experimental constraints, and discrimination
+
+### 78.1 Governing question
+
+What observable result could distinguish one quantum-gravity program from another, rather than merely showing that a model can reproduce physics already explained by general relativity and quantum field theory?
+
+This pass separates:
+1. Mathematical consistency.
+2. A prediction that is observable in principle.
+3. A prediction within feasible experimental reach.
+4. An experimental constraint on a parameter or model class.
+5. A result that discriminates between competing models.
+6. A result that confirms a distinctive prediction.
+7. Evidence sufficient to identify a complete theory.
+
+These categories must not be collapsed. A theory may be testable without being tested; constrained without being confirmed; and consistent with data without being uniquely supported by them.
+
+### 78.2 The observational baseline
+
+General relativity has been tested in weak-field settings, in binary pulsars, through gravitational-wave observations of compact-object mergers, and through strong-field black-hole observations. Quantum theory is also extraordinarily well tested in its domain. These successes do not amount to an experimentally completed unification of the two.
+
+The 2025 review by Marletto and Vedral describes laboratory information-theoretic tests of gravity as a nascent research field and focuses on proposed detection of gravitationally mediated entanglement between quantum probes. It does not report a completed detection of that effect.
+
+The observational program is therefore asymmetric:
+- astrophysical observations already test gravity and constrain departures from GR;
+- laboratory proposals seek direct evidence about whether gravity can act as a quantum information mediator;
+- neither class has yet selected a complete quantum-gravity theory.
+
+### 78.3 Gravitational waves — strong-field tests, not automatic quantum-gravity detection
+
+**What is observed:** interferometers measure strain produced by passing gravitational waves. For compact binaries, the waveform contains information about inspiral, merger, and ringdown.
+
+**What can be tested:**
+- consistency of inspiral phase evolution with GR;
+- consistency of merger and ringdown with the expected remnant;
+- dispersion or frequency-dependent propagation;
+- departures from the Kerr black-hole description;
+- additional polarizations or modified generation/propagation effects;
+- possible late-time echoes, if a specific model predicts them.
+
+**What this establishes:** gravitational waves provide direct strong-field tests of classical gravitational dynamics. Parameterized waveform analyses can constrain deviations from GR, graviton-mass parameters, and Lorentz-violating propagation coefficients under the assumptions of each analysis.
+
+For example, the LIGO–Virgo analysis of the second gravitational-wave transient catalog reported waveform consistency with GR, no evidence for postmerger echoes in that catalog, and bounds on selected deviations. These are constraints on specified phenomenological departures, not a direct measurement of the graviton or proof that gravity is fundamentally classical.
+
+**What it does not establish:** a waveform compatible with GR does not discriminate among quantum-gravity theories that share the same low-energy classical limit. A bound on a phenomenological dispersion parameter does not uniquely identify a microscopic theory.
+
+**Discriminating potential:** future high-signal-to-noise observations, broader frequency coverage, population studies, and precision ringdown measurements may constrain specific modified-gravity or quantum-corrected models. The prediction must be calculated for the actual observable, including astrophysical uncertainties and detector response.
+
+### 78.4 Black-hole imaging and strong-field observations
+
+Event Horizon Telescope observations and stellar-orbit/interferometric measurements provide information about the spacetime around compact objects. Black-hole shadows and photon-ring structure can constrain the mass-to-distance-scaled geometry and deviations from particular black-hole metrics.
+
+The 2023 analysis of the Sgr A* image by Vagnozzi and collaborators tested several proposed departures from classical GR black-hole solutions. It found the observed image consistent with GR predictions while constraining some alternatives; it also showed that multiple well-motivated alternatives remain allowed.
+
+The 2025 perspective by Gregory and Nissanke emphasizes that gravitational-wave detections and black-hole imaging have opened strong-field tests of GR near horizons. These data make black holes laboratories for gravity, but not yet direct laboratories of Planck-scale quantum geometry.
+
+**What black-hole imaging can do:**
+- constrain metric deviations and selected alternative compact-object models;
+- test aspects of the Kerr description;
+- compare predicted shadow observables with measured images;
+- combine with gravitational-wave and orbital data to break degeneracies.
+
+**What it cannot do alone:**
+- image the Planck scale;
+- establish that a black-hole horizon has a particular quantum microstructure;
+- distinguish theories that predict observationally indistinguishable exterior geometries;
+- prove Hawking radiation or resolve the information paradox.
+
+A quantum-gravity model becomes observationally relevant here only after it derives a robust, quantitative exterior signature that survives astrophysical modeling uncertainties.
+
+### 78.5 Hawking radiation and black-hole thermodynamics
+
+Hawking radiation is a central theoretical prediction linking quantum fields, curved spacetime, and black-hole thermodynamics. Direct detection from astrophysical black holes is extraordinarily difficult because the expected temperature for stellar-mass and supermassive black holes is far below the relevant astrophysical background temperatures.
+
+The existence of black-hole entropy relations and semiclassical Hawking calculations is not equivalent to a direct observation of Hawking radiation from an astrophysical horizon.
+
+Analogue systems can reproduce selected kinematical or mode-conversion features associated with horizons. Such systems test aspects of the mathematics and robustness of analogue Hawking processes; they do not demonstrate that astrophysical black holes emit the predicted radiation or that a particular quantum-gravity theory is correct.
+
+**Discrimination potential:** a confirmed deviation in evaporation, spectrum, correlations, or remnant behavior could constrain models, but only if the observable is derived quantitatively and competing astrophysical or semiclassical explanations are excluded.
+
+### 78.6 Cosmology — potentially sensitive, but highly model-dependent
+
+Early-universe observations may probe energy scales and spacetime regimes inaccessible to terrestrial experiments. Candidate signatures include:
+- primordial tensor modes and the tensor-to-scalar ratio;
+- departures from near scale-invariant scalar perturbations;
+- non-Gaussian correlations;
+- modified primordial power spectra;
+- bounce or pre-inflationary features;
+- primordial gravitational-wave backgrounds;
+- signatures of modified dispersion or additional degrees of freedom.
+
+These are not generic quantum-gravity signatures. Inflationary physics, reheating, initial conditions, particle content, astrophysical foregrounds, and late-time cosmological evolution can produce overlapping effects.
+
+A claimed quantum-gravity signature must therefore answer:
+1. What precise quantum-gravity mechanism generates it?
+2. What parameter range controls its size?
+3. Is the prediction robust across allowed initial states and model variants?
+4. Which conventional models can mimic it?
+5. What observation would falsify the proposed mechanism?
+
+A feature in the cosmic microwave background or primordial gravitational-wave spectrum is not automatically evidence for quantum spacetime. It becomes discriminating only when competing explanations are quantitatively separated.
+
+### 78.7 Laboratory quantum probes — the gravitational-entanglement proposal
+
+The Bose–Marletto–Vedral (BMV) family of proposals considers two spatially separated quantum probes, often massive objects, each placed in a spatial superposition. Their weak gravitational interaction may generate entanglement between the probes.
+
+The central reasoning is conditional:
+
+- If the two probes become entangled solely through their mutual gravitational interaction;
+- and if the interaction is local in the relevant mediator description;
+- and if the mediator can transmit only classical information;
+- then local operations and classical communication cannot generate the observed entanglement;
+- therefore, the mediator must possess nonclassical information-carrying capacity under those assumptions.
+
+This is a proposed witness of nonclassical gravitational mediation. It is not a direct observation of a graviton, nor does it identify a complete theory of quantum gravity.
+
+**Critical 2025 qualification:** Aziz and Howl, in “Classical theories of gravity produce entanglement,” show that entanglement can also arise in certain models that retain a classical description of gravity but do not satisfy the restricted local-classical-mediator assumptions used in the original inference. This does not make the BMV program meaningless. It means the experiment's interpretation depends on the mediator assumptions, locality conditions, and what precisely is meant by a classical theory of gravity.
+
+Therefore, the result must not be advertised as the unconditional theorem: “Any observed entanglement proves gravity is quantum.” The appropriate claim is narrower: entanglement can rule out a specified class of local classical mediator models, subject to the experiment's assumptions and loophole controls.
+
+The 2025 review by Marletto and Vedral surveys the proposals and experimental challenges. As of this pass, the literature reviewed here does not establish an experimental detection of gravity-mediated entanglement between two separated massive quantum probes.
+
+### 78.8 A second laboratory distinction — quantum gravity versus quantum matter in classical gravity
+
+A quantum object moving in a classical gravitational field is not, by itself, evidence that gravity is quantum. Quantum mechanics already describes matter waves and quantum states in externally specified classical potentials.
+
+The stronger experimental target is whether the gravitational interaction itself can mediate a quantum correlation that cannot be explained by the admitted classical mediator models.
+
+Even then, the experiment must exclude:
+- electromagnetic and Casimir interactions;
+- magnetic and electric coupling;
+- residual gas and thermal effects;
+- mechanical vibrations and common environmental noise;
+- direct interactions between the probes;
+- non-gravitational entanglement channels;
+- imperfect state preparation and readout;
+- unintended communication or shared controls.
+
+The gravitational signal is extremely weak, so control of these backgrounds is central rather than peripheral.
+
+### 78.9 What each quantum-gravity program can presently offer observationally
+
+**String theory**
+- Candidate observables: additional light fields, cosmic strings or superstrings, modified early-universe spectra, deviations from GR from extra dimensions or scalar fields, and model-dependent particle-physics signatures.
+- Limitation: many possible compactifications and low-energy realizations; no unique generic prediction currently selects string theory.
+- Disposition: model-dependent constraints are possible; no distinctive confirmed string-theory signature.
+
+**Loop quantum gravity and spin foams**
+- Candidate observables: quantum-cosmology corrections, possible bounce scenarios, modified primordial spectra, black-hole corrections, and potential high-energy propagation effects in selected models.
+- Limitation: predictions depend on quantization choices, states, dynamics, and phenomenological assumptions; translating microscopic results into robust observables remains difficult.
+- Disposition: theoretical phenomenology and constraints are active; no distinctive confirmed LQG/spin-foam signature.
+
+**Causal-set theory**
+- Candidate observables: possible stochastic or nonlocal corrections to propagation, cosmological-constant-related fluctuations, and modified causal propagation in particular models.
+- Limitation: the mapping from fundamental causal-set dynamics to robust observational predictions is not yet sufficiently settled to identify a unique decisive test.
+- Disposition: candidate phenomenology, not confirmation.
+
+**Asymptotic safety**
+- Candidate observables: scale-dependent gravitational couplings, early-universe effects, black-hole solutions, and modifications arising from the effective action in particular truncations.
+- Limitation: predictions inherit uncertainties from truncation, RG trajectory, matter content, and the translation to Lorentzian observables.
+- Disposition: potentially testable model-dependent consequences; no unique confirmed signature.
+
+**Group field theory**
+- Candidate observables: quantum-cosmology corrections, bounce or condensate dynamics, and perturbation spectra in specified condensate models.
+- Limitation: many results arise in homogeneous or symmetry-reduced settings; realistic inhomogeneous perturbations and robust observational predictions remain under development.
+- Disposition: candidate cosmological tests, not confirmation.
+
+**Causal dynamical triangulations**
+- Candidate observables: consequences of its continuum phase and effective gravitational dynamics, if a controlled continuum theory yields distinctive deviations.
+- Limitation: the present semiclassical de Sitter-like result does not by itself generate a unique observable quantum-gravity signature.
+- Disposition: numerical evidence for a semiclassical phase, not empirical confirmation of CDT as the microscopic theory.
+
+**Gravitational effective field theory**
+- Candidate observables: low-energy quantum corrections to gravitational interactions and propagation.
+- Limitation: many effects are extraordinarily small; EFT is not itself a unique ultraviolet theory.
+- Disposition: controlled calculations and possible bounds on low-energy coefficients, not selection of a UV completion.
+
+### 78.10 Experimental discrimination matrix
+
+| Evidence channel | What it can constrain | What it cannot establish alone | Current evidential category |
+|---|---|---|---|
+| Binary-merger gravitational waves | Strong-field GR deviations, dispersion, extra modes, ringdown departures | A unique quantum-gravity ontology | Observed; constraints on selected models |
+| Black-hole shadows | Exterior metric and compact-object alternatives | Planck-scale structure or a unique quantum theory | Observed; model-dependent constraints |
+| Black-hole evaporation | Hawking spectrum, information flow, remnant scenarios | A theory before radiation or deviations are measured | Theoretical prediction; direct astrophysical detection absent |
+| CMB / primordial perturbations | Inflationary and early-universe model parameters; selected quantum-cosmology effects | Quantum gravity without model-specific discrimination | Observed cosmological data; interpretation model-dependent |
+| Primordial gravitational waves | Early-universe dynamics and selected high-energy scenarios | A unique quantum-gravity theory from a tensor signal alone | Search/constraint channel |
+| Gravity-mediated entanglement | Whether specified local classical-mediator models are excluded | Unconditional proof of a complete quantum theory of gravity | Proposed laboratory test; not established detection |
+| Analogue horizons | Robustness of selected horizon-kinematics effects | Astrophysical Hawking radiation or quantum spacetime | Laboratory analogue evidence |
+| Precision equivalence/Lorentz tests | Violations of specified symmetries or couplings | Confirmation of a theory merely because no violation is found | Observed constraints |
+
+### 78.11 Null results and falsifiability
+
+A null result is scientifically useful only relative to a stated prediction.
+
+A meaningful null-result statement must specify:
+- the model and version tested;
+- the observable and estimator;
+- the parameter range;
+- the confidence or credible interval;
+- systematic and astrophysical uncertainties;
+- assumptions about initial conditions and nuisance parameters;
+- whether the result excludes a parameter region, a model family, or only one benchmark point.
+
+For example, failure to detect echoes does not rule out all horizon alternatives. It constrains only echo models whose predicted amplitudes, delays, and frequencies fall within the search sensitivity.
+
+Likewise, a bound on a graviton-mass parameter does not prove the graviton is massless in every possible theory, nor does it select a particular quantum-gravity framework.
+
+### 78.12 The strongest current conclusion
+
+There is substantial empirical evidence for the classical gravitational phenomena that quantum-gravity theories must recover. Gravitational waves and black-hole observations have expanded tests of GR into the strong-field regime.
+
+There is not yet a distinctive experimental result that selects string theory, LQG, causal sets, asymptotic safety, spin foams, GFT, or CDT as the complete microscopic theory of spacetime.
+
+Laboratory gravitational-entanglement proposals are especially important because they target the quantum information-carrying character of gravity more directly than ordinary astrophysical tests. But the 2025 debate shows that the inference must be carefully stated: entanglement rules out a defined class of local classical mediator models, not every conceivable theory in which gravity is described classically.
+
+**The evidence currently constrains gravity and tests GR; it has not yet selected a complete quantum-gravity theory.**
+
+### 78.13 Triple Constraint examination — technical pass 13
+
+| Claim | Scientific assessment | Admissibility disposition |
+|---|---|---|
+| Gravitational waves provide strong-field tests of GR. | Supported by direct observations and waveform analyses. | Accept. |
+| A GR-consistent waveform confirms a unique quantum-gravity theory. | Does not follow; many candidates share the same low-energy limit. | Reject. |
+| Black-hole images constrain some deviations from classical GR. | Supported, but astrophysical and metric degeneracies remain. | Accept with scope. |
+| A black-hole shadow directly images quantum geometry. | Not established; angular resolution and observable scale do not resolve Planck structure. | Reject. |
+| BMV-style entanglement can test specified local classical-mediator models. | Supported as a conditional experimental logic. | Accept with explicit assumptions. |
+| Any entanglement between two masses unconditionally proves gravity is quantum. | Overstated in light of alternative classical-gravity models and assumptions about locality/mediation. | Reject the unconditional formulation. |
+| A laboratory observation of quantum matter in a classical gravitational potential proves quantum gravity. | Does not follow. | Reject. |
+| Cosmological anomalies uniquely identify quantum gravity. | Not established; conventional and astrophysical degeneracies must be addressed. | Reject. |
+| Null results can constrain model parameters. | Supported when prediction, sensitivity, and statistical procedure are specified. | Accept. |
+| No candidate in this pass has a distinctive confirmed signature selecting it as the complete theory. | Consistent with the evidence reviewed. | Accept as current bounded conclusion. |
+
+### 78.14 GUA-W registration
+
+1. Observations are witnesses to physical outcomes within the sensitivity, assumptions, and interpretation of the instruments and analyses.
+2. An instrument's measurement is not identical to the underlying physical reality; calibration, models, and inference connect data to claims.
+3. A scientific theory's ability to accommodate an observation is not equivalent to a distinctive prediction confirmed by that observation.
+4. A null result constrains only the predictions and parameter space actually tested.
+5. No quantum-gravity proposal is elevated to a GUA-W architectural component by analogy or by its mathematical elegance.
+6. No physical theory becomes the Author of the physical order it describes.
+7. No GUA-W component, definition, sequence, or governing source is changed.
+
+### 78.15 Unresolved questions and next technical pass
+
+1. What is the most precise, experimentally feasible BMV-style design, and which classical mediator models does its witness actually exclude?
+2. Can the assumptions of locality, no direct interaction, and no hidden communication be independently validated in a realistic apparatus?
+3. Can a gravity-mediated entanglement experiment distinguish a quantum mediator from broader classical-channel or hybrid models?
+4. Which black-hole observables are most robust against plasma, accretion, spin, inclination, and source-structure uncertainties?
+5. Which gravitational-wave deviations are generic predictions of a candidate quantum-gravity program rather than phenomenological parameters added for testing?
+6. Can ringdown observations measure multiple modes precisely enough to test the Kerr spectrum and constrain horizon alternatives?
+7. Which early-universe signatures survive changes in inflationary model, reheating, initial state, and foreground treatment?
+8. Can any candidate theory derive a quantitative, falsifiable observable without selecting a special parameter point after seeing the data?
+9. Which current constraints actually exclude a theory's central mechanism, rather than only one implementation?
+10. Can independent observational channels test the same parameter and break degeneracies?
+11. What would count as a genuinely distinctive confirmation of a quantum-gravity program?
+12. What is the minimal experimental result that would establish nonclassical gravitational mediation without overclaiming a complete theory?
+
+### 78.16 References — technical pass 13
+
+1. Chiara Marletto and Vlatko Vedral, “Quantum-information methods for quantum gravity laboratory-based tests,” *Reviews of Modern Physics* 97, 015006 (2025). https://doi.org/10.1103/RevModPhys.97.015006
+2. Joseph Aziz and Richard Howl, “Classical theories of gravity produce entanglement,” *Nature* 646, 813–817 (2025). https://doi.org/10.1038/s41586-025-09595-7
+3. Zachary Weller-Davies, “Is there a ‘smoking gun’ test for quantum gravity?” *Nature* (22 October 2025). https://doi.org/10.1038/d41586-025-03132-2
+4. Ruth Gregory and Samaya Nissanke, “Black Holes as Laboratories: Tests of General Relativity,” *General Relativity and Gravitation* 57, 100 (2025). https://doi.org/10.1007/s10714-025-03437-7
+5. Sunny Vagnozzi et al., “Horizon-scale tests of gravity theories and fundamental physics from the Event Horizon Telescope image of Sagittarius A*,” *Classical and Quantum Gravity* 40, 165007 (2023). https://doi.org/10.1088/1361-6382/acd97b
+6. LIGO Scientific Collaboration and Virgo Collaboration, “Tests of general relativity with binary black holes from the second LIGO-Virgo gravitational-wave transient catalog,” *Physical Review D* 103, 122002 (2021). https://doi.org/10.1103/PhysRevD.103.122002
+7. Reinhard Genzel, Frank Eisenhauer, and Stefan Gillessen, “Experimental studies of black holes: status and future prospects,” *The Astronomy and Astrophysics Review* 32, 3 (2024). https://doi.org/10.1007/s00159-024-00154-z
+8. P. George Christopher and S. Shankaranarayanan, “Beyond entanglement: Diagnosing quantum mediator dynamics in gravitationally mediated experiments,” *Physical Review D* 112, L081502 (2025). https://doi.org/10.1103/njws-rs11
+9. “Quantum entanglement in cosmology,” *Physics Reports* 1146 (2025), 1–47. https://doi.org/10.1016/j.physrep.2025.09.001
+
+### 78.17 Change record — technical pass 13
+
+- Added an evidence hierarchy distinguishing consistency, testability, feasibility, constraint, discrimination, confirmation, and theory selection.
+- Audited gravitational-wave tests, black-hole imaging, Hawking radiation, cosmological signatures, and laboratory quantum probes.
+- Distinguished tests of classical GR from direct tests of quantum gravitational mediation.
+- Added the BMV conditional inference and the 2025 Aziz–Howl qualification concerning classical gravity models that can produce entanglement.
+- Distinguished quantum matter in a classical gravitational potential from quantum behavior of the gravitational mediator.
+- Added program-by-program observational prospects and an experimental discrimination matrix.
+- Added null-result/falsifiability requirements, Triple Constraint dispositions, and unresolved questions.
+- No GUA-W architectural component, definition, sequence, or governing source was changed.
