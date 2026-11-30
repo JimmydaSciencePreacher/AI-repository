@@ -1022,12 +1022,318 @@ No conclusion about finite dimensionality should be accepted until each step is 
 - https://arxiv.org/html/2611.34924v1
 
 
-## 21. Change record
+
+
+---
+
+## 22. Technical pass 4 — the bounded-clock argument for finite-dimensional causal-diamond state space
+
+**Source passages examined:** §4.3, equations (4.20)–(4.27); §5.1, equations (5.1)–(5.20); §5.2, equations (5.21)–(5.41); Appendix C, especially (C.11)–(C.16); Appendix D.3, equations (D.37)–(D.52).
+
+### 22.1 First distinction: the clock is not merely a stopwatch
+
+The gravitational clock is the affine parameter along an incoming null generator, normalized by boundary data at the initial cap and evaluated where it reaches the corner. In four dimensions, the clock reading depends on the shear accumulated along the generator.
+
+For a generator labeled by \(y\), the classical relation is
+
+\[
+\Xi_y(v)=\frac18\int_\epsilon^v
+s(\partial_s\bar q)^{AB}\partial_s\bar q_{AB}\,\mathrm ds,
+\]
+
+\[
+u_*(y)=\varrho_S(y)\int_\epsilon^1e^{\Xi_y(v)}\,\mathrm dv.
+\]
+
+The integrand defining \(\Xi_y\) is nonnegative. Therefore \(\Xi_y(v)\geq0\), and shear increases the affine parameter required to reach the specified corner area element.
+
+The history matters: shear accumulated at an earlier value of \(v\) remains inside \(\Xi_y(v)\) at later cuts. The delay can continue after the shear itself has vanished. This is a geometrical integral effect in the null focusing construction, not a separate memory postulate.
+
+### 22.2 Why the quantum shear contribution is positive
+
+The authors do not simply assume that the classical inequality survives quantization. They choose canonical variables \(z^1,z^2\) for the conformal two-metric and order the shear expression as a sum of positive quadratic terms:
+
+\[
+\widehat\Xi_y(v)=\frac14\int_\epsilon^v s\left[
+(\partial_s\widehat z^1)^\dagger\partial_s\widehat z^1
++
+(\partial_s\widehat z^2)^\dagger
+e^{2\widehat z^1}
+\partial_s\widehat z^2
+\right]\mathrm ds.
+\]
+
+Because \(e^{2\widehat z^1}\) is positive, the displayed quadratic-form expression is nonnegative.
+
+This is a key construction choice. Positivity is obtained through the field parametrization and operator ordering, not by merely carrying over a classical inequality without checking the quantum operator.
+
+### 22.3 The clock operator and its domain
+
+The area density is normalized so that
+
+\[
+\int_S\widehat\varrho_S(y)^2\,\boldsymbol\epsilon_0
+=\widehat{\mathscr A}.
+\]
+
+The angularly averaged clock operator is
+
+\[
+\widehat{\bar u}_*
+=
+\widehat{\mathsf a}^{-1/2}
+\left[
+\int_S\boldsymbol\epsilon_0(y)
+\int_\epsilon^1\mathrm dv\,
+\widehat\varrho_S(y)e^{\widehat\Xi_y(v)}
+\widehat\varrho_S(y)
+\right]
+\widehat{\mathsf a}^{-1/2},
+\qquad
+\widehat{\mathsf a}=\int_S\widehat\varrho_S(y)\boldsymbol\epsilon_0.
+\]
+
+The ordering and inverse are important. The inverse acts on the positive spectral support of \(\widehat{\mathsf a}\). The authors define the clock through a closed positive quadratic form. Appendix C establishes the corresponding positive self-adjoint operator for a truncated focusing variable and then takes a monotone quadratic-form limit as the cutoff is removed.
+
+The paper argues that the full clock is finite on a dense set, as needed for the self-adjoint construction. This is a domain statement; it should not be paraphrased as saying every vector in the original unconstrained Fock representation has a finite clock expectation.
+
+### 22.4 The bounded-size projection
+
+For a causal diamond with maximum clock reading \(\ell(\mathscr D)\), the physical candidate subspace is selected by the spectral projection
+
+\[
+P_{\mathscr D}
+=
+\mathbf1_{[0,\ell(\mathscr D)]}
+(\widehat{\bar u}_*),
+\qquad
+\mathcal H_{\mathscr D}=P_{\mathscr D}\mathcal H_\omega.
+\]
+
+Since the clock commutes with the corner-area operator, this restriction can be combined with a chosen area sector.
+
+The authors first establish that the projection has nonzero overlap with suitable macroscopic preparations. This is not automatic: the Gaussian incoming state can have a divergent mean clock reading because rare, very long focusing delays are possible. Section 5.1 constructs nearby states with controlled clock expectation and estimates the norm difference. The conclusion is presented as strong evidence for nonzero probability at finite \(G_N\) and \(\hbar\), not as a trivial consequence of the classical spherical solution.
+
+### 22.5 The clock bound also bounds corner area
+
+At fixed corner area, shear only increases the clock. Positivity of \(\widehat\Xi\), together with Cauchy–Schwarz for the area density on the corner, gives
+
+\[
+\widehat{\bar u}_*
+\geq(1-\epsilon)\widehat{\mathscr A}
+\widehat{\mathsf a}^{-1},
+\]
+
+\[
+\widehat{\mathsf a}^{,2}
+\leq4\pi\widehat{\mathscr A}.
+\]
+
+Consequently, on the bounded-clock subspace,
+
+\[
+0\leq
+P_{\mathscr D}\widehat{\mathscr A}P_{\mathscr D}
+\leq
+\frac{4\pi\ell(\mathscr D)^2}{(1-\epsilon)^2}
+P_{\mathscr D}.
+\]
+
+This establishes an upper bound on the allowed corner area. It does **not**, by itself, prove that the Hilbert space has finite dimension. An infinite-dimensional space can have a bounded operator with continuous spectrum or infinitely many states in a bounded spectral interval.
+
+That is why the paper needs its separate gluing argument.
+
+### 22.6 The central finite-dimensionality proof is a gluing contradiction
+
+The paper uses the corner boost generator
+
+\[
+\widehat{\mathscr K}
+=
+\frac{\widehat{\mathscr A}}{8\pi G_N}
+\]
+
+and analytically continues the relative boost to an imaginary half-turn. After gluing a future half of the diamond to its time reflection, the cut preparation has the form
+
+\[
+C_{\mathscr D}
+=
+Ue^{-\widehat{\mathscr A}/(8G_N\hbar)}P_{\mathscr D},
+\]
+
+\[
+C_{\mathscr D}^{\dagger}C_{\mathscr D}
+=
+P_{\mathscr D}
+e^{-\widehat{\mathscr A}/(4G_N\hbar)}
+P_{\mathscr D}.
+\]
+
+The area bound makes the dimensionless area \(s=\mathscr A/(4G_N\hbar)\) range over a bounded interval on the selected subspace. The paper then chooses a preparation concentrated near a smooth spherical corner and inserts graviton observables on opposite sides of the corner.
+
+A relative boost changes the separation of the two insertions. The authors establish a nonzero change in the corresponding vacuum observable. They also bound the change in the prepared state when its area distribution is concentrated in a sufficiently narrow interval.
+
+Now suppose \(\mathcal H_{\mathscr D}\) were infinite-dimensional. The paper partitions the bounded area range into finitely many narrow intervals and constructs cycles of basis vectors, with at most one vector outside a chosen interval in each cycle. For sufficiently long cycles, the boost changes the cut expectation by no more than half the nonzero vacuum change.
+
+Subtracting half that vacuum change defines an observable \(X\) whose expectation has opposite signs in:
+- the uncut preparation, where gluing it to its time reflection gives a strictly positive amplitude;
+- every finite union of the constructed cycles on the cut, where the corresponding partial amplitude is nonpositive.
+
+But closing the cut must insert the identity. As all cycles are included, the partial sums must converge to the uncut amplitude. They cannot converge to a strictly positive number if every partial sum is nonpositive.
+
+The contradiction rejects the infinite-dimensional hypothesis. Thus, under the paper's stated construction and assumptions, \(\mathcal H_{\mathscr D}\) is finite-dimensional.
+
+This is the actual core argument. It is not simply “the clock has a maximum, therefore there are finitely many states.” It combines:
+1. a positive shear-dependent clock;
+2. a bounded clock projection and bounded area range;
+3. a nonzero boost response of graviton observables;
+4. a bound on that response for states concentrated in a narrow area interval;
+5. diffeomorphism invariance and the requirement that cutting and gluing reproduce the uncut amplitude.
+
+### 22.7 What the discrete area spectrum does and does not mean
+
+Once finite dimensionality is established, the area operator on \(\mathcal H_{\mathscr D}\) can have only finitely many distinct eigenvalues. The paper therefore obtains a discrete area spectrum **within the Hilbert space of the bounded causal diamond**.
+
+It does not establish from this argument that:
+- the area spectrum of every conceivable gravitational region is discrete;
+- the full, unrestricted Hilbert space of the universe is finite-dimensional;
+- every possible quantum-gravity representation has the same spectrum;
+- the numerical eigenvalues are universally equally spaced.
+
+The conclusion is tied to the bounded-diamond construction and its clock projection.
+
+### 22.8 Appendix D.3: independent one-loop focusing/counting check
+
+Appendix D.3 supplies a different, perturbative check around a spherical causal diamond.
+
+At fixed corner data, the second-order focusing contribution is
+
+\[
+Q[h]
+=
+\sum_I\int_\epsilon^1\mathrm dv
+\left(
+|\varpi_I|^2
++
+\frac{v^2}{8}|\partial_v h_I|^2
+\right).
+\]
+
+Both terms are nonnegative:
+- \(|\varpi_I|^2\) comes from transverse focusing;
+- the derivative term accounts for the change in affine slope along the original null boundary.
+
+The fixed corner and initial-cut data bound \(Q[h]\leq Q_*\). The symplectic pairing of perturbations is then bounded in terms of this focusing norm. Angular harmonics with large \(j\) and radial modes with large mode number have suppressed pairings on the complement of a finite-dimensional low-mode sector.
+
+Quantization requires a symplectic area of order \(\hbar\) per excitation. The authors use this to bound the number of modes with excitation cost below a given threshold and the occupation numbers satisfying
+
+\[
+\sum_i n_i\nu_i\leq Q_*.
+\]
+
+They obtain a bound of the form
+
+\[
+\log d(s)\lesssim_\epsilon 1+(sQ_*)^{3/4}.
+\]
+
+For the expanding null cone in flat spacetime, their estimate gives
+
+\[
+Q_*\lesssim_\epsilon
+1+
+\left[
+\frac{\ell(\mathscr D)}{\varrho_S}
+-(1-\epsilon)
+\right]^{1/3},
+\]
+
+so \(sQ_*\) remains bounded as \(\varrho_S\) tends to zero. Weak-curvature corrections are controlled by the cosmological-constant term in the stated regime.
+
+This is valuable corroboration, but its scope is narrower than the main argument: it is a one-loop calculation about a spherical background, with flat or weakly curved approximations. It is not a second nonperturbative proof for arbitrary nonlinear geometries.
+
+### 22.9 Spatial topology — what is and is not included
+
+The introduction and abstract state that the finite-dimensional conclusion includes states prepared on different spatial topologies. The paper's construction is based on the causal-diamond observable algebra and its gluing/representation framework, rather than restricting the argument to a single global Cauchy-slice topology.
+
+Section 5.4 further discusses representing a state prepared on a connected slice as an entangled superposition on disconnected spatial components. This is a distinct topological/gluing claim and deserves its own technical audit. The present pass records the paper's stated scope but does not independently reconstruct all details of §5.4.
+
+### 22.10 Assumptions and open audit points
+
+The finite-dimensionality claim is conditional on the mathematical construction working as stated. The following dependencies must remain visible:
+
+- vacuum four-dimensional general relativity in the paper's first-order formulation;
+- the specified null-boundary and corner data, including the affine normalization;
+- regularity/smoothness assumptions needed for the causal-diamond construction and the graviton insertions;
+- the positive operator ordering for \(\widehat\Xi\);
+- the self-adjoint clock defined through the closed quadratic-form construction;
+- the bounded clock projection and resulting area bound;
+- the source-deformed observable algebra and its boost response;
+- diffeomorphism invariance and cut-independence/gluing of amplitudes;
+- existence of the required nonzero macroscopic preparation.
+
+Independent scrutiny is still needed for the technical domains of the unbounded operators, the full rigor of the source/boost insertion estimates, and the generality of the topology claims. The one-loop appendix is a check in its perturbative regime, not a substitute for those audits.
+
+### 22.11 GUA-W comparison — bounded realization under constraints
+
+The paper's result gives a carefully delimited scientific example:
+
+- the admissible data are constrained by the gravitational field equations;
+- the clock registers the cumulative focusing along null generators;
+- the upper clock bound selects a restricted physical subspace;
+- the corner area becomes bounded on that subspace;
+- the gluing consistency argument excludes an infinite-dimensional state space within that bounded causal diamond.
+
+The useful comparison question for GUA-W is:
+
+**When a system's admissible configurations are restricted by a consistent set of constraints, what additional conditions are needed before its realized configuration space can be shown to be bounded or finite?**
+
+The paper itself demonstrates that a bounded observable is not enough. Its finite-dimensional conclusion requires the further boost-and-gluing contradiction.
+
+This is a research comparison only. It does not identify gravitational focusing with GUA-W Constraint, the affine clock with GUA-W Persistence, or the causal-diamond Hilbert space with GUA-W realized configuration. No GUA-W source or architecture is altered.
+
+### 22.12 Technical pass 4 disposition
+
+| Question | Finding | Status |
+|---|---|---|
+| Why is the quantum shear term nonnegative? | It is ordered as a sum of positive quadratic forms in two conformal-metric variables. | Supported by source |
+| Is the clock self-adjoint? | The authors define it through a closed positive quadratic form, first with a focusing cutoff and then by a monotone limit. | Supported by source; domain audit remains |
+| Does a clock bound limit area? | Yes; positivity and Cauchy–Schwarz yield an explicit upper bound on corner area. | Supported by source |
+| Does bounded area alone prove finite dimension? | No. A bounded operator may act on an infinite-dimensional space. | Mathematical distinction |
+| What proves finite dimension in §5.2? | A contradiction between the sign of cut partial amplitudes and the positive uncut amplitude, using boost response and gluing. | Paper's central argument reconstructed |
+| Why is area discrete in this sector? | A finite-dimensional Hilbert space supports only finitely many distinct eigenvalues of the area operator. | Follows within the construction |
+| Is Appendix D.3 a fully nonperturbative proof? | No. It is a one-loop focusing/counting check around a spherical background. | Scope limitation |
+| Are different spatial topologies included? | The paper states they are; §5.4 requires a separate detailed audit. | Partially audited |
+| Does this establish a universal finite universe Hilbert space? | No. The result is for the specified bounded causal-diamond construction. | Not established |
+
+### 22.13 Next technical pass
+
+Proceed to §5.3–5.4 and §6:
+1. Reconstruct the trace over the finite causal-diamond Hilbert space and the emergence of the Bekenstein–Hawking area term.
+2. Audit the logarithmic correction and the fixed-mass/angular-momentum ensemble distinction.
+3. Reconstruct the connected-to-disconnected spatial-slice representation and the role of entanglement/null states.
+4. Examine the semiclassical Einstein equation derivation and identify exactly which one-loop terms and state assumptions enter.
+5. Compare the entropy and semiclassical results with independent literature, keeping the new-preprint status visible.
+
+## 23. Additional source references for technical pass 4
+
+- Chandrasekaran, arXiv:2611.34924v1, §3.2, equations (3.26)–(3.27): classical shear accumulation and affine clock.
+- §4.3, equations (4.20)–(4.27): positive quantum shear operator, normalized area density, and clock operator.
+- §5.1, equations (5.1)–(5.20): clock projection and existence of admissible macroscopic preparations.
+- §5.2, equations (5.21)–(5.41): area bound, imaginary boost, gluing contradiction, finite-dimensionality, and discrete area spectrum.
+- §5.4: spatial topology and null states.
+- Appendix C, especially (C.11)–(C.16): positive self-adjoint clock construction and cutoff limit.
+- Appendix D.3, equations (D.37)–(D.52): one-loop focusing norm and radiative state-counting bounds.
+- https://arxiv.org/html/2611.34924v1
+
+
+## 24. Change record
 
 - 2026-11-30: Created the initial study of arXiv:2611.34924v1.
 - 2026-11-30: Added Technical Pass 1, reconstructing null initial data, the focusing constraint, the reduced phase space, and the boundary/gauge distinction.
 - 2026-11-30: Added Technical Pass 2, tracing the symplectic potential, radiative and corner variables, surface charges, reduced Hamiltonian, and gluing cancellations.
 - 2026-11-30: Added Technical Pass 3, reconstructing the observable algebra, Weyl relations, Gaussian Fock sectors, pure-state GNS representation, type-I result, and absolute convergence argument.
+- 2026-11-30: Added Technical Pass 4, auditing the positive shear operator, self-adjoint clock, bounded-area consequence, finite-dimensionality gluing contradiction, discrete area spectrum, and one-loop focusing/counting check.
 - Recorded source claims separately from interpretation and GUA-W comparison.
 - Preserved unresolved mathematical and empirical questions.
 - No GUA-W source or architectural definition was modified.
