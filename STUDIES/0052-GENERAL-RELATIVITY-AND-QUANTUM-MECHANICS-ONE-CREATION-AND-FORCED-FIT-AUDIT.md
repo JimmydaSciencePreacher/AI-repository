@@ -1669,3 +1669,218 @@ This is a substantive mathematical development and should be included in any cur
 **Updated status:** the continuum question remains active, but it is not accurate to say that no precise mathematical work on continuum limits exists. This 2026 paper gives a specific axiomatic proposal and a conditional construction. Its assumptions, relation to concrete spin-foam models, recovery of Einstein dynamics, and phenomenological consequences require further examination.
 
 Source: https://journals.aps.org/prd/abstract/10.1103/7493-9nb7
+
+
+---
+
+## 55. Technical pass 6 — the classical-limit test: can LQG recover observed spacetime?
+
+### 55.1 State the recovery problem precisely
+
+A candidate quantum theory of gravity must explain why the world, at scales where quantum-gravitational corrections are negligible, is accurately described by classical general relativity.
+
+For LQG this is not one calculation. It is a linked set of recovery requirements:
+
+1. Quantum states must be capable of representing geometries that are sharply peaked around suitable classical spatial and spacetime data.
+2. Their dynamics must reproduce the appropriate classical gravitational equations.
+3. Their correlation functions must reproduce the expected low-energy gravitational fluctuations.
+4. The discretized description must admit a controlled continuum or refinement limit.
+5. Coupled matter must recover the established low-energy physics in the relevant regime.
+
+The requirements are related, but they are not interchangeable. A result about a single vertex does not establish a continuum theory; a continuum construction does not automatically establish the correct matter sector; a semiclassical equation in a symmetry-reduced model does not establish generic four-dimensional dynamics.
+
+### 55.2 First bridge — large-spin asymptotics and Regge calculus
+
+The clearest established bridge in the spin-foam literature is between the large-spin asymptotics of certain EPRL/FK amplitudes and Regge's discrete formulation of classical gravity.
+
+The method uses coherent boundary states and stationary-phase analysis. In a suitable large-spin scaling, the dominant critical configurations associated with non-degenerate Regge-like boundary data produce phases involving the Regge action.
+
+In plain language:
+- A spin-foam amplitude is evaluated with boundary data representing a chosen discrete geometry.
+- The large-spin limit suppresses some non-geometric configurations and selects stationary configurations.
+- For suitable non-degenerate geometric data, the leading phase has the form expected from discrete classical gravity.
+
+This is a real correspondence result. It shows that, in the studied regime and on the chosen discretization, the spin-foam amplitudes contain the expected classical discrete-gravity behavior.
+
+But the qualification is essential: **large-spin asymptotics on a fixed triangulation is a semiclassical limit, not the continuum limit.** The triangulation remains in place. A discrete Regge geometry is not yet a proof that arbitrary smooth four-dimensional spacetime has been recovered.
+
+Alejandro Perez's review explicitly distinguishes these two limits and discusses the boundary-state and stationary-phase assumptions. See §§16.1–16.2:
+https://doi.org/10.12942/lrr-2013-3
+
+### 55.3 What the Regge correspondence does—and does not—establish
+
+Regge calculus is a discrete formulation of classical gravity in which curvature is represented through deficit angles associated with the hinges of a simplicial geometry.
+
+For a suitable four-simplex boundary geometry, the large-spin asymptotics of the Lorentzian EPRL vertex contains phases proportional to the corresponding Regge action. For larger complexes, related asymptotic analyses find Regge-like contributions under specified geometric and non-degeneracy conditions.
+
+The result supports this statement:
+
+**Certain spin-foam amplitudes recover the action of discrete classical gravity in an appropriate semiclassical regime.**
+
+It does not yet establish:
+- that every spin-foam configuration is geometric;
+- that all degenerate or non-Regge contributions are harmless;
+- that the sum over internal spins and all relevant complexes has the desired behavior;
+- that refinement removes discretization dependence;
+- that the complete continuum Einstein equations follow in every physical regime.
+
+The review also notes that the simplicity constraints that distinguish metric gravity from BF theory are implemented semiclassically in these models. At deep Planckian scales, the fluctuations need not be describable solely as metric fluctuations. This is a reason not to assume that the microscopic description is already ordinary classical geometry.
+
+### 55.4 Second bridge — graviton propagator and two-point functions
+
+A more demanding test asks whether quantum fluctuations around a classical background reproduce the expected gravitational correlation functions.
+
+The graviton propagator is a two-point function for linearized metric fluctuations. In a background-independent framework, one must define suitable boundary states and geometric observables, then calculate their correlations through the spin-foam transition amplitude.
+
+The LQG/spin-foam literature has produced calculations in which, for selected coherent boundary states and specified approximations, the leading two-point function agrees with the corresponding Regge-calculus or perturbative-gravity result.
+
+Perez's review records an EPRL two-point calculation and its agreement with Regge calculus in a specified limit. It also emphasizes that the early calculations involved a single four-simplex, and that the behavior of more complicated complexes required further investigation.
+
+This is important evidence, but its scope must be stated accurately:
+
+- It is a calculation of selected correlation functions.
+- It uses selected boundary data and approximations.
+- It tests the theory near a specified classical geometry.
+- It does not alone establish all graviton interactions, all higher-point functions, or a complete continuum quantum field theory of gravity.
+
+Reference: Perez (2013), §§16.3 and 16.4, https://doi.org/10.12942/lrr-2013-3
+
+Related primary study:
+E. Bianchi, E. Magliaro, and C. Perini, “LQG propagator from the new spin foams,” *Nuclear Physics B* 822 (2009), 245–269, https://arxiv.org/abs/0905.4082
+
+### 55.5 Third bridge — a proposed semiclassical continuum limit
+
+Muxin Han's 2017 paper, “Einstein equation from covariant loop quantum gravity in semiclassical continuum limit,” proposes a limit that couples the semiclassical and continuum limits of spin-foam amplitudes.
+
+The paper reports that, in its proposed construction, the continuum Einstein equation emerges and solutions can be approached by dominant configurations of the spin-foam amplitudes. It also discusses a running scale associated with refined triangulations and the role of regularization of the spin sum.
+
+This is directly relevant because it addresses more than a single fixed triangulation.
+
+However, the proper evidence label is **a published derivation within a specified proposal**, not “the full LQG continuum limit is settled.” The assumptions, regularization, relation to other spin-foam formulations, and generality of the construction must be evaluated before elevating it to a universal result for LQG.
+
+Source: Muxin Han, *Physical Review D* 96, 024047 (2017), https://doi.org/10.1103/PhysRevD.96.024047
+
+### 55.6 Fourth bridge — a reduced-phase-space continuum result
+
+Han and Liu (2020) studied a new path-integral formulation derived from reduced-phase-space LQG.
+
+Their paper reports:
+- dominant path-integral contributions satisfy semiclassical equations of motion;
+- these reduce to Hamilton equations for holonomies and fluxes on a cubic lattice;
+- in the continuum limit, the equations reproduce the classical reduced-phase-space equations for gravity coupled to dust fields, provided the initial and final states are semiclassical.
+
+This is a significant controlled result for that formulation and matter-clock setting.
+
+Its scope must remain explicit. It is not the same as proving that every canonical or covariant spin-foam formulation has a complete continuum limit, and it does not by itself establish recovery of the full Standard Model or generic matter dynamics.
+
+Source: Muxin Han and Hongguang Liu, *Physical Review D* 102, 024083 (2020), https://doi.org/10.1103/PhysRevD.102.024083
+
+### 55.7 Fifth bridge — the continuum problem is its own problem
+
+The continuum limit cannot be obtained merely by taking spins large.
+
+Two different operations are involved:
+
+- **Semiclassical limit:** states and amplitudes approach behavior associated with classical geometry, often while a chosen discretization remains fixed.
+- **Continuum/refinement limit:** the discretization is refined or removed in a controlled way, and the physical predictions must become independent of the regulator or triangulation in the appropriate sense.
+
+These limits may interact. Their order and joint scaling can matter. A derivation that takes one limit while holding the other structure fixed must not be described as having solved both.
+
+The 2026 paper by Bruno, Colafranceschi, Mele, and Rovelli gives a new axiomatic analysis of continuum limits for spin-foam amplitudes. It finds that sufficiently strong convergence assumptions lead to a topological theory, then studies a weaker distributional notion of convergence under which the cylinder amplitude defines a rigging map and a physical Hilbert-space construction within the proposed framework.
+
+This is an important mathematical clarification of what a continuum limit can mean. It is not an empirical confirmation of LQG, nor does it by itself establish that a concrete four-dimensional model recovers all Einstein dynamics and observed matter physics.
+
+Source: Matteo Bruno, Eugenia Colafranceschi, Fabio M. Mele, and Carlo Rovelli, “Structure of the continuum limit of spin foams,” *Physical Review D* 114, 066005 (2026), https://doi.org/10.1103/7493-9nb7
+
+### 55.8 Sixth bridge — recovery of ordinary matter and quantum field theory
+
+The recovery problem is not complete if the theory recovers only the gravitational sector.
+
+A candidate theory must also explain how matter fields propagate and interact in the low-energy regime, and how the established quantum field theories used in particle physics arise.
+
+Matter couplings have been explored in LQG and spin-foam approaches, including scalar fields, fermions, and gauge fields. But the existence of coupling constructions is not equivalent to deriving the full observed Standard Model with its measured parameters, particle spectrum, interactions, and controlled quantum corrections from a complete quantum-gravity theory.
+
+The 2013 spin-foam review describes matter coupling as a developing area and identifies substantial open questions. That review is not a current inventory of every subsequent result; it is cited here for the distinction between the existence of coupling proposals and a completed low-energy matter limit.
+
+This study therefore does not mark the matter-recovery requirement as passed.
+
+### 55.9 Recovery matrix — what has actually been demonstrated?
+
+| Recovery requirement | Evidence located | Claim ceiling | Status |
+|---|---|---|---|
+| Classical discrete geometry | Large-spin EPRL/FK asymptotics yield Regge-action behavior for suitable geometric data on fixed complexes. | A controlled semiclassical correspondence on specified discretizations. | Supported, restricted |
+| Gravitational two-point functions | Selected coherent-boundary-state calculations reproduce expected leading behavior in specified limits. | Selected correlation-function correspondence, not complete quantum gravity. | Supported, restricted |
+| Continuum Einstein equations | Han (2017) proposes a coupled semiclassical-continuum construction deriving the Einstein equation within its framework. | A specific published construction requiring independent scrutiny and broader validation. | Promising, not universal |
+| Continuum reduced dynamics | Han–Liu (2020) recover classical reduced-phase-space equations for gravity coupled to dust in a specific path-integral formulation. | A controlled result for the specified reduced system and semiclassical boundary states. | Supported, restricted |
+| General continuum spin-foam theory | Bruno et al. (2026) formulate a model-independent axiomatic continuum framework and a distributional construction. | A mathematical framework and conditional physical-Hilbert-space construction; not empirical confirmation or full model validation. | Active, unresolved |
+| Full low-energy matter physics | Matter-coupling proposals and partial calculations exist. | No complete derivation of all observed low-energy particle physics established by the sources in this pass. | Unresolved |
+| Empirical confirmation of full LQG | No direct detection or uniquely discriminating confirmation identified in this pass. | Do not claim experimental confirmation. | Unresolved |
+
+### 55.10 Triple Constraint disposition — classical recovery
+
+| Claim | Biblical compliance | Scientific coherence | GUA-W consistency | Disposition |
+|---|---|---|---|---|
+| LQG spin-foam amplitudes have a Regge-like semiclassical limit for suitable geometric data on fixed complexes. | No theological mechanism is asserted. | Supported by asymptotic analysis under stated conditions. | Registers a bounded scientific result without making it an architectural identity. | Accepted with scope |
+| Large-spin asymptotics on a fixed complex is the same as the continuum limit. | No Scriptural claim. | Incorrect; the two limits are distinguished in the literature. | Would collapse distinct operations and boundaries. | Rejected |
+| Selected LQG two-point functions reproduce expected leading gravitational correlations in specified limits. | No theological mechanism is asserted. | Supported within the studied approximations. | Records a correspondence without overstating completeness. | Accepted with scope |
+| Han (2017) derives continuum Einstein equations in a proposed semiclassical-continuum construction. | No Scriptural claim. | Accurate when explicitly attributed to the paper and its assumptions. | Keeps a proposal distinct from universal completion. | Accepted with qualification |
+| Han–Liu (2020) recover continuum reduced equations for gravity coupled to dust in their specified formulation. | No Scriptural claim. | Supported by the paper's reported result. | Preserves model and matter-clock boundaries. | Accepted with scope |
+| The 2026 axiomatic spin-foam continuum construction proves physical LQG is complete. | No Scriptural claim. | Does not follow from the paper's abstract or framework. | Would turn conditional mathematical progress into an unsupported final claim. | Rejected |
+| LQG has fully derived the Standard Model and all observed matter physics. | No Scriptural conclusion follows. | Not established by the evidence examined. | Would overstate the current scientific record. | Rejected |
+| LQG has no classical-recovery results at all. | No Scriptural claim. | False; multiple restricted results exist. | Would discard genuine witness evidence. | Rejected |
+
+### 55.11 Provisional finding — can LQG recover classical spacetime?
+
+The evidence supports a nuanced answer:
+
+**Yes, LQG has produced meaningful and technically specific classical-recovery results in restricted regimes.** Large-spin spin-foam asymptotics recover Regge-like discrete classical gravity for suitable geometric data. Selected two-point functions reproduce expected leading gravitational correlations. Published constructions have addressed continuum Einstein equations and reduced continuum dynamics in specified formulations.
+
+**No, these results do not yet establish that the complete theory has recovered generic four-dimensional classical spacetime, all its dynamics, and the full observed low-energy matter sector in one controlled and empirically confirmed framework.**
+
+The correct status is therefore neither “LQG has failed to recover GR” nor “LQG has fully recovered GR.” It has partial, important recovery results, while the general continuum and physical-completeness questions remain active.
+
+### 55.12 What this teaches the GR/QM unification investigation
+
+LQG is an example of a research program that tries to quantize gravitational geometry rather than merely quantizing matter fields on a fixed spacetime background.
+
+It shows that one possible route toward reconciling quantum theory and general relativity is to make geometry itself part of the quantum description.
+
+But it does not settle the original question. Even if LQG were fully successful, it would be one candidate account of quantum gravity, not proof that every formulation of quantum mechanics and general relativity has been derived from one unique underlying physical mechanism.
+
+The comparison with string theory must therefore remain independent. We must not combine their claims into a synthetic theory before either program has been assessed on its own terms.
+
+### 55.13 Next technical pass — compare the candidate programs without forced synthesis
+
+The next investigation should examine string theory's starting assumptions and recovery requirements, then compare the programs along common questions:
+
+1. What are the fundamental degrees of freedom?
+2. Is spacetime background-dependent, background-independent, or formulated differently in different versions?
+3. How is gravity represented?
+4. How does each program recover classical Einstein gravity?
+5. How does each recover established quantum field theory and matter?
+6. What is the status of its continuum or non-perturbative formulation?
+7. What empirical consequences distinguish it from alternatives?
+8. Which unresolved problems are shared, and which are specific to each program?
+
+The comparison must not assume that the two approaches are complementary pieces of a single theory. That would be another forced fit unless independently justified.
+
+## 56. Additional references — technical pass 6
+
+- Alejandro Perez, “The Spin-Foam Approach to Quantum Gravity,” *Living Reviews in Relativity* 16, 3 (2013). https://doi.org/10.12942/lrr-2013-3
+- E. Bianchi, E. Magliaro, and C. Perini, “LQG propagator from the new spin foams,” *Nuclear Physics B* 822 (2009), 245–269. https://arxiv.org/abs/0905.4082
+- Muxin Han, “Einstein equation from covariant loop quantum gravity in semiclassical continuum limit,” *Physical Review D* 96, 024047 (2017). https://doi.org/10.1103/PhysRevD.96.024047
+- Muxin Han and Hongguang Liu, “Semiclassical limit of new path integral formulation from reduced phase space loop quantum gravity,” *Physical Review D* 102, 024083 (2020). https://doi.org/10.1103/PhysRevD.102.024083
+- Matteo Bruno, Eugenia Colafranceschi, Fabio M. Mele, and Carlo Rovelli, “Structure of the continuum limit of spin foams,” *Physical Review D* 114, 066005 (2026). https://doi.org/10.1103/7493-9nb7
+
+## 57. Change record — continuation 2026-11-29
+
+- Added technical pass 6 on the classical-limit and continuum-recovery problem in LQG.
+- Distinguished large-spin semiclassical asymptotics from continuum/refinement limits.
+- Recorded the Regge-action correspondence for suitable geometric data on fixed complexes.
+- Examined selected graviton/two-point-function calculations and their restricted scope.
+- Added Han (2017) on a proposed semiclassical-continuum derivation of Einstein equations.
+- Added Han–Liu (2020) on continuum reduced-phase-space dynamics for gravity coupled to dust in a specified formulation.
+- Revisited the 2026 axiomatic spin-foam continuum paper and clarified its conditional mathematical contribution.
+- Kept full low-energy matter recovery and empirical confirmation of full LQG unresolved.
+- Added a recovery matrix, Triple Constraint disposition, provisional finding, and next comparative research questions.
+- No GUA-W architectural component, definition, or sequence was added or changed.
