@@ -2533,3 +2533,313 @@ Do not accept “emergence” as established until the derivation identifies its
 - Compared LQG and holographic results without claiming identical microstates or a universal common mechanism.
 - Added Triple Constraint dispositions and the next pass on spacetime emergence, tensor networks, entanglement wedges, ER=EPR, and entanglement-based derivations of gravitational dynamics.
 - No GUA-W architectural component, definition, or sequence was added or changed.
+
+
+---
+
+## 67. Technical pass 10 — does quantum information derive spacetime or encode assumed geometry?
+
+### 67.1 Question and audit standard
+
+This pass investigates whether quantum-information structures can derive spacetime geometry and gravitational dynamics, or whether they primarily encode, represent, or reconstruct a geometry supplied by the model.
+
+The distinction is essential:
+
+- **Derivation:** specified non-geometric or more primitive inputs, together with explicit assumptions and rules, yield geometric quantities and gravitational dynamics that were not already inserted as equivalent assumptions.
+- **Encoding:** a quantum state or information structure represents a geometry already present in the model or dual description.
+- **Reconstruction:** information available in one description permits recovery of bulk observables or regions in another description.
+- **Analogy:** a mathematical network resembles a geometric space, but the resemblance alone does not establish physical identity or causal origin.
+
+These categories can overlap. A framework may reconstruct geometry within a duality while still presupposing a geometric bulk in its gravitational description. The word *emergent* must therefore be tied to a precise statement about what is fundamental in the formulation and what is derived.
+
+### 67.2 Tensor networks: what is actually constructed?
+
+A tensor network is a structured contraction of tensors used to represent a quantum state or operator. Its graph has vertices and links; link dimensions and tensor data encode restrictions on correlations and entanglement. Different network families are suited to different classes of quantum states and physical problems.
+
+The multiscale entanglement renormalization ansatz (MERA) uses layers of disentangling and coarse-graining operations. The added scale direction in a MERA network can be interpreted geometrically. Brian Swingle proposed that entanglement renormalization could provide a discrete skeleton for a holographic space, especially in connection with AdS/CFT and large-N limits.
+
+This is a productive construction, but its evidentiary status must be stated carefully:
+
+1. The tensor network is first a representation of a quantum state or transformation.
+2. A graph-theoretic or metric-like geometry is assigned to its connectivity, scale, bond dimensions, or entanglement structure.
+3. A correspondence with features of a holographic bulk may then be investigated.
+4. A continuum geometric interpretation requires additional assumptions and a controlled limit.
+
+The network does not, merely by being drawn with a radial or layered structure, demonstrate that physical spacetime is literally made of tensors or network links. The geometric interpretation depends on the chosen network, state, coarse-graining prescription, and correspondence being studied.
+
+Swingle's review explicitly presents the continuum limit and the connection to AdS/CFT as important ingredients in the proposal. This is a research program, not an observation that our universe is a MERA network.
+
+**Finding:** tensor networks provide concrete mathematical models in which entanglement structure can be represented geometrically. They support the investigation of emergent geometric descriptions, but do not independently establish a universal microscopic ontology of spacetime.
+
+### 67.3 What the network geometry does and does not show
+
+A useful distinction is between a network's *internal geometry* and the geometry of physical spacetime.
+
+- Network distance can count graph steps or encode a chosen cost.
+- Bond dimension can constrain the amount of information carried across a link.
+- Minimal cuts can bound or calculate entanglement in particular tensor-network constructions.
+- A scale direction can be interpreted as a bulk radial direction in holographically motivated models.
+
+These are mathematically meaningful relationships. Their physical interpretation requires a dictionary connecting network quantities to observables or geometric quantities in a gravitational theory.
+
+A network can be designed to reproduce selected properties of a target geometry. That is valuable model-building, but it is not yet an independent derivation of that geometry. The audit must ask whether the geometry was selected through the network architecture, input state, boundary conditions, or target matching before the result was obtained.
+
+**Forced-fit control:** if a network is chosen because its connectivity already mirrors a desired spatial geometry, the resulting resemblance cannot then be counted as independent evidence that the geometry arises from entanglement. The mapping must be specified before the comparison, and its nontrivial predictions must be tested against results not used to construct it.
+
+### 67.4 Entanglement-wedge reconstruction
+
+In AdS/CFT, the entanglement wedge of a boundary region is a bulk region associated with the quantum information in that boundary region. In the applicable semiclassical holographic setting, bulk operators within the entanglement wedge can be represented by operators acting on the corresponding boundary subregion.
+
+Dong, Harlow, and Wall proved a reconstruction result using quantum-information methods: under the AdS/CFT assumptions, a bulk operator in a boundary region's entanglement wedge can be reconstructed as a CFT operator in that boundary subregion. This extends beyond the smaller causal wedge in the relevant setups.
+
+The result is substantial. It says that bulk locality and access to bulk observables are related to the encoding of quantum information in the boundary theory.
+
+But reconstruction is not identical to origin:
+
+- It shows how bulk information can be represented in boundary degrees of freedom.
+- It does not, by itself, prove that the boundary quantum state created the bulk spacetime in a physical temporal process.
+- It relies on a specified gauge/gravity duality and its code subspace and semiclassical assumptions.
+- A reconstruction map presupposes a well-defined relationship between the boundary theory and bulk description.
+
+The distinction resembles the difference between recovering a file from an encoded representation and proving that the encoding scheme caused the underlying subject matter to exist. The analogy is only methodological; the physics claim is the precise reconstruction theorem.
+
+**Finding:** entanglement-wedge reconstruction is strong evidence that quantum information constrains how bulk regions and observables are encoded in holographic theories. It is not, on its own, a universal derivation of spacetime from entanglement.
+
+### 67.5 Quantum error correction: what is the role of redundancy?
+
+Almheiri, Dong, and Harlow identified a connection between bulk locality in AdS/CFT and quantum error correction. In a quantum error-correcting code, logical information can be encoded in a larger physical system so that some information remains recoverable despite loss or inaccessibility of part of the physical system.
+
+In holographic applications:
+
+- bulk degrees of freedom play the role of logical information in a restricted code subspace;
+- boundary degrees of freedom provide the encoding;
+- a bulk operator may have more than one boundary representation;
+- which boundary regions can reconstruct a bulk operator is related to the entanglement-wedge structure.
+
+This is not ordinary duplication of an independent bulk object across the boundary. Quantum error correction is a mathematical framework for encoding and reconstruction, with complementary recovery and operator-algebra qualifications.
+
+A significant caution is that the exact relationship between entanglement-wedge reconstruction and a strong, region-independent quantum-error-correction interpretation is itself an active technical issue. A 2026 preprint by Seiji Terashima argues that the subregion reconstruction statement should be distinguished from the stronger claim that one common logical bulk operator has code-preserving representatives across multiple boundary regions. This is a recent argument, not a settled replacement for the established holographic results; it illustrates why the precise code-subspace and operator-algebra assumptions must be stated.
+
+**Finding:** quantum error correction supplies a powerful account of how bulk information can be redundantly encoded and reconstructed in holographic models. It explains an information-theoretic feature of the duality; it does not independently settle the ultimate ontology of spacetime.
+
+### 67.6 ER=EPR — conjecture and scope
+
+The ER=EPR proposal, introduced by Maldacena and Susskind, connects Einstein-Rosen bridges (ER) with quantum entanglement (EPR). Their paper considers two-sided black-hole geometries whose states can be described as maximally entangled pairs, and suggests that related bridges may occur for more general entangled states.
+
+The claim must not be enlarged beyond its technical setting.
+
+**What is supported within the proposal:**
+
+- Certain two-sided black-hole solutions have a non-traversable Einstein-Rosen bridge.
+- The thermofield-double state of two appropriately related quantum systems provides a description associated with such a two-sided geometry in AdS/CFT.
+- Entanglement and wormhole geometry are related in these specific constructions.
+- In certain modified setups, coupling the boundaries can make a wormhole traversable, while respecting the conditions and causal structure of the model.
+
+**What is not thereby established:**
+
+- Every entangled pair of particles is connected by a physically traversable wormhole.
+- Entanglement permits faster-than-light signaling.
+- An arbitrary quantum correlation has a known geometric bridge in our universe.
+- The conjecture has been experimentally confirmed as a description of ordinary spacetime.
+- The existence of a mathematical wormhole dual establishes that all spacetime is made of entanglement.
+
+The original proposal is a conjectural relationship motivated by particular black-hole and holographic constructions. Later teleportation-through-wormhole work makes clear that classical communication remains part of the protocol. The wormhole language does not permit superluminal communication.
+
+**Finding:** ER=EPR is a significant conjectural bridge between entanglement and geometry in specified gravitational settings. It is not a general theorem equating every instance of entanglement with a wormhole.
+
+### 67.7 Entanglement equilibrium and gravitational dynamics
+
+Ted Jacobson's 2016 paper, *Entanglement Equilibrium and the Einstein Equation*, derives a relationship between the semiclassical Einstein equation and a maximal-vacuum-entanglement hypothesis.
+
+The argument considers small geodesic balls in a locally maximally symmetric vacuum state. The hypothesis is that vacuum entanglement entropy is stationary (or maximal under the stated fixed-volume condition) for first-order variations. For conformal quantum fields, Jacobson shows that the entanglement-stationarity condition is equivalent to the semiclassical Einstein equation at first order. For nonconformal fields, the conclusion depends on an additional conjecture concerning the variation of entanglement entropy.
+
+The derivation is important, but it has inputs:
+
+1. A local spacetime geometry and small geodesic ball are part of the construction.
+2. The calculation is made in a semiclassical setting involving quantum fields on a classical spacetime.
+3. The entropy-area relation and a finite, universal vacuum entanglement entropy density are assumed.
+4. The result concerns first-order variations around the specified reference state.
+5. The nonconformal-field extension has an additional conjectural qualification.
+
+Therefore, the result does not begin with a completely geometry-free quantum state and derive all spacetime, its dimension, its causal structure, and its dynamics without prior geometric assumptions.
+
+It shows that, under the stated entanglement-equilibrium conditions, the Einstein equation follows from a relationship between geometry, entropy, and quantum-field state variations. This is a meaningful derivational result, but it is not a derivation from entanglement alone in an assumption-free sense.
+
+**Finding:** entanglement equilibrium provides a conditional derivation of semiclassical gravitational dynamics. It strengthens the evidence that gravitational field equations and quantum entanglement are deeply related. It does not eliminate the need to examine the geometric, semiclassical, and entropy assumptions entering the derivation.
+
+### 67.8 Do these results depend on AdS/CFT?
+
+The strongest and most mathematically controlled examples in this pass—tensor-network holographic models, entanglement-wedge reconstruction, and the canonical ER=EPR setting—are closely tied to AdS/CFT or to constructions motivated by it.
+
+AdS/CFT is a duality between a gravitational theory in an anti-de Sitter bulk and a conformal field theory on its boundary. Its precise mathematical structure provides unusually strong tools for relating boundary quantum information to bulk geometry.
+
+However, our observed universe is not known to be an asymptotically anti-de Sitter spacetime. Cosmological applications, especially those involving de Sitter-like expansion, raise additional questions. Proposed dS/CFT relationships and other cosmological holographic ideas are active research directions, but they do not inherit all AdS/CFT results automatically.
+
+A proposal that extends a holographic formula to a more general spacetime must state:
+- what replaces the AdS boundary theory;
+- what quantum system and Hilbert space are being used;
+- how time and causal structure are represented;
+- what entropy or extremal-surface prescription applies;
+- whether the dictionary is derived, conjectured, or assumed;
+- which consistency checks or independent observables support the extension.
+
+Bousso and Penington's 2023 work on holograms in our world is an example of an effort to formulate entanglement-wedge ideas for more general gravitating regions. It is a theoretical extension with its own definitions and assumptions, not proof that the original AdS/CFT dictionary applies unchanged to our cosmology.
+
+**Finding:** AdS/CFT supplies the most controlled setting for many of the relationships examined here. Extensions beyond AdS are important but must be evaluated on their own terms. No universal cosmological derivation has been established by simply transferring AdS results.
+
+### 67.9 Independent mathematical and observational tests
+
+A useful test of emergence must distinguish a model that derives geometry from one that reproduces a geometry inserted through its assumptions.
+
+Potential tests fall into several classes.
+
+**A. Mathematical derivation tests**
+
+1. Begin with explicitly stated non-geometric inputs, such as a quantum state, algebra of observables, and dynamics.
+2. Identify exactly where dimensionality, locality, causal order, metric distance, and curvature enter.
+3. Determine whether these quantities are derived or assumed in the initial factorization, graph, Hamiltonian, boundary conditions, or entropy functional.
+4. Derive gravitational dynamics, not merely a spatial visualization.
+5. Recover GR and quantum field theory in their tested domains.
+6. Show robustness: reasonable changes in microscopic representation should not destroy the claimed macroscopic geometry unless the model predicts that sensitivity.
+7. Produce predictions that distinguish the approach from competing models.
+
+A derivation is stronger when it yields more than the relations used to construct it and survives independent checks.
+
+**B. Laboratory tests of gravity's quantum character**
+
+The Bose-Marletto-Vedral (BMV) family of proposals seeks to test whether gravity can mediate entanglement between two masses placed in spatial superpositions. Under the assumptions of local interactions and a mediator that couples to both systems in the standard way, the generation of entanglement would imply that the mediator cannot be a purely classical channel.
+
+However, the interpretation is not assumption-free. Martín-Martínez and Perche (2023) analyze how locality assumptions affect the inference. A 2025 preprint by Vidal and colleagues further explores models in which entanglement can arise without observable spacetime superpositions or quantum spacetime degrees of freedom, using non-locally tomographic couplings.
+
+The experimental question is therefore important, but the inference must identify the mediator assumptions and the exact property being tested. Even a successful gravity-mediated entanglement experiment would test the quantum character of the gravitational interaction under its operational assumptions; it would not by itself establish that spacetime geometry emerges from entanglement.
+
+**C. Astrophysical and cosmological tests**
+
+Some candidate quantum-gravity frameworks predict departures from Lorentz invariance, modified dispersion relations, or other small changes in propagation. High-energy photons from gamma-ray bursts and other distant sources can constrain such effects.
+
+For example, LHAASO observations of GRB 221009A have placed stringent limits on certain energy-dependent photon propagation models. These are constraints on specified phenomenological departures, not evidence that spacetime is emergent. A null result can exclude or constrain a parameter range without selecting a unique theory.
+
+Other potential channels include:
+- primordial cosmological perturbations and possible nonclassical signatures;
+- gravitational-wave propagation and strong-field behavior;
+- black-hole observations;
+- precision tests of equivalence-principle and Lorentz-symmetry assumptions;
+- laboratory tests of gravitationally mediated quantum correlations.
+
+Each channel must be connected to a model-specific prediction. A generic anomaly or unexplained observation is not evidence for emergence until competing astrophysical, instrumental, and conventional physical explanations have been addressed.
+
+**Finding:** there are meaningful mathematical and experimental routes to test aspects of quantum gravity. No observation identified in this pass directly establishes that spacetime itself emerges from quantum information.
+
+### 67.10 The central audit — derive, encode, reconstruct, or assume?
+
+| Framework | What it genuinely establishes | What is supplied or assumed | What it does not establish |
+|---|---|---|---|
+| Tensor networks / MERA | Entanglement and coarse-graining can be represented by network structures with useful geometric interpretations. | A state, network architecture, tensors, coarse-graining, and chosen geometric dictionary. | That physical spacetime universally is a tensor network. |
+| Entanglement-wedge reconstruction | Bulk operators in the relevant wedge can be reconstructed from a boundary subregion in AdS/CFT. | A holographic duality, code subspace, and semiclassical bulk framework. | A universal origin story for spacetime. |
+| Holographic quantum error correction | Bulk information has a structured, often redundant boundary encoding in controlled models. | The holographic code and its operator-algebra assumptions. | That ordinary error correction is the physical mechanism that created spacetime. |
+| ER=EPR | Specific entangled black-hole states have a wormhole-geometric description; related conjectures can be explored. | Particular gravitational solutions, states, and holographic context. | That all entangled systems are traversable wormholes. |
+| Entanglement equilibrium | Under stated local and semiclassical assumptions, stationarity of vacuum entanglement yields the Einstein equation at first order. | A reference geometry, small geodesic ball, entropy-area input, and field-theory assumptions. | A geometry-free derivation of all spacetime from entanglement alone. |
+| BMV-type experiments | Could test whether gravity-mediated interactions generate entanglement under specified mediator and locality assumptions. | Experimental control, isolation of gravitational coupling, and the inference framework. | By themselves, emergence of spacetime or a complete quantum-gravity theory. |
+| Astrophysical constraints | Constrain model-specific deviations such as modified photon dispersion or Lorentz violation. | A phenomenological model and astrophysical source/systematics. | A unique theory or a direct observation of emergent spacetime. |
+
+### 67.11 Provisional finding
+
+The technical pass identifies several nontrivial relationships between quantum information and spacetime geometry:
+
+- Tensor networks can encode entanglement in structures with geometric interpretations.
+- Holographic quantum error correction explains how bulk information can be redundantly encoded in boundary degrees of freedom.
+- Entanglement-wedge reconstruction relates boundary subregions to reconstructable bulk regions.
+- ER=EPR proposes a relationship between entangled black-hole states and Einstein-Rosen bridges in specified settings.
+- Entanglement-equilibrium arguments derive semiclassical gravitational dynamics under explicit geometric, entropic, and field-theoretic assumptions.
+
+These results are not all the same kind of result. Some are representations, some are reconstruction theorems, some are conjectures, and some are conditional derivations.
+
+**The strongest conclusion justified by this pass is that quantum-information structure is deeply and mathematically related to geometry and gravitational dynamics in several controlled frameworks.** The results do not yet establish that all physical spacetime universally originates from entanglement, or that the geometry of our cosmological spacetime has been derived from a fully geometry-free quantum substrate.
+
+The central audit question remains open at the universal level. In individual frameworks, however, we can now identify which parts are derived and which are inputs.
+
+## 68. Triple Constraint examination — technical pass 10
+
+| Claim | Biblical compliance | Scientific coherence | GUA-W consistency | Disposition |
+|---|---|---|---|---|
+| Quantum-information structures can be related mathematically to geometric quantities in specified models. | No contradiction is introduced; this is a disciplinary physics finding, not a biblical deduction. | Supported in the stated frameworks. | Does not equate physical constructs with GUA-W terms. | Accepted with scope |
+| Tensor networks demonstrate that all physical spacetime is literally a quantum network. | Not a biblical claim. | Not established by the network models. | Would turn a model representation into universal ontology. | Rejected |
+| Entanglement-wedge reconstruction demonstrates bulk information can be reconstructed from boundary subregions in AdS/CFT. | No theological inference is required. | Supported within the stated duality and assumptions. | Preserves the distinction between encoding and originating cause. | Accepted with scope |
+| Holographic quantum error correction is a useful account of bulk/boundary encoding. | No conflict is asserted. | Supported in controlled holographic code settings, with operator-algebra qualifications. | Does not make the code an Author or ultimate cause. | Accepted with scope |
+| ER=EPR proves every entangled pair is joined by a traversable wormhole. | Not established by Scripture. | Exceeds the conjecture's scope and conflicts with its non-traversable examples and no-signaling constraints. | Forces identity from a limited relationship. | Rejected |
+| Entanglement equilibrium derives the semiclassical Einstein equation under stated assumptions. | No biblical conclusion follows from the derivation. | Supported for the stated first-order setting; qualifications remain. | A conditional physical derivation is not an ultimate-cause claim. | Accepted with scope |
+| AdS/CFT results apply unchanged to our cosmological spacetime. | Not a biblical claim. | Not established; cosmological extensions have distinct difficulties. | Would universalize a domain-specific result. | Rejected |
+| A BMV-type entanglement observation would automatically prove emergent spacetime. | Not a biblical claim. | The inference depends on locality and mediator assumptions; it tests quantum features of gravity, not emergence by itself. | Would exceed the result. | Rejected |
+| Current astrophysical constraints on modified dispersion establish a specific emergent-spacetime model. | Not a biblical claim. | Constraints do not uniquely select a model and do not directly test emergence. | Would turn exclusion bounds into confirmation. | Rejected |
+| These frameworks show that quantum information and gravitational geometry are related in important controlled settings. | No contradiction is introduced; the statement remains within its scientific domain. | Supported at the stated level. | Permits disciplined cross-disciplinary recognition without architectural identity. | Accepted |
+
+## 69. GUA-W registration — no architectural alteration
+
+The results are registered as disciplinary findings and bounded cross-disciplinary relationships.
+
+1. **Disciplinary finding:** quantum information, entanglement, and geometric reconstruction are mathematically connected in several holographic and semiclassical frameworks.
+2. **Supported inference:** information-theoretic structure may be important to how certain gravitational regions and their dynamics are represented or reconstructed.
+3. **Conditional derivation:** entanglement-equilibrium arguments derive semiclassical Einstein dynamics under stated assumptions; the derivation is not assumption-free or universally geometry-free.
+4. **Conjecture:** ER=EPR remains a conjectural extension beyond its best-controlled black-hole settings.
+5. **Unresolved:** whether a general theory derives the spacetime geometry and dynamics of our universe from quantum information without presupposing equivalent geometric structure.
+6. **GUA-W relationship:** the work can be examined as evidence that distinct scientific descriptions may disclose relationships within one physical Creation. No tensor, network, entanglement measure, code, wedge, wormhole, or metric is identified with a GUA-W architectural term.
+7. **Hierarchy preserved:** scientific theories and mathematical models remain derivative descriptions of the physical reality they investigate. They do not become the Author of that reality.
+
+The completed GUA-W architecture remains unchanged.
+
+## 70. Limitations and counter-evidence
+
+- Many of the most precise results rely on AdS/CFT, which is not a demonstrated description of our cosmological spacetime.
+- Tensor-network geometry depends on the chosen state, architecture, coarse-graining, and dictionary.
+- Reconstruction theorems establish recoverability in a specified duality; recoverability is not proof of physical creation.
+- The strongest quantum-error-correction interpretations have technical qualifications and remain an active subject of refinement.
+- ER=EPR is a conjecture; its broadest versions are not experimentally established.
+- Entanglement-equilibrium derivations begin with local geometric and semiclassical ingredients and depend on entropy assumptions.
+- Proposed gravity-mediated entanglement experiments test specific quantum-mediator assumptions; their interpretation is not automatic.
+- Astrophysical bounds constrain selected departures from standard propagation; they do not independently identify an emergent-spacetime mechanism.
+- No direct observation in this pass determines whether spacetime is fundamentally geometric, emergent, or described by a deeper framework.
+
+## 71. Unresolved questions and next investigations
+
+1. Can a model begin with a clearly specified quantum state and dynamics, without inserting spatial dimension, metric, or causal order in equivalent form, and derive all of them?
+2. Which tensor-network properties are invariant under changes of representation, and which depend on network choice?
+3. What conditions are necessary for a continuum limit to produce local Lorentzian spacetime rather than only a useful graph geometry?
+4. Can entanglement-wedge reconstruction be formulated and tested in a setting that is not dependent on an AdS boundary?
+5. Which aspects of holographic quantum error correction survive beyond the semiclassical code-subspace approximation?
+6. What exact statement of ER=EPR is mathematically supported beyond the thermofield-double and related black-hole constructions?
+7. Can entanglement-equilibrium derivations be extended without assuming the geometric entropy term whose origin they seek to explain?
+8. What experimental outcome would distinguish a quantum gravitational mediator from all viable classical or hybrid alternatives?
+9. What observation could distinguish an emergent-spacetime model from a fundamental-spacetime model while both reproduce GR in the tested regime?
+10. Do independent quantum-gravity programs converge on the same non-geometric inputs and the same emergent geometric observables, or do they merely share selected mathematical tools?
+
+## 72. References — technical pass 10
+
+1. Brian Swingle, “Constructing holographic spacetimes using entanglement renormalization,” arXiv:1209.3304 (2012). https://arxiv.org/abs/1209.3304
+2. Brian Swingle, “Spacetime from Entanglement,” *Annual Review of Condensed Matter Physics* 9, 345–358 (2018). https://doi.org/10.1146/annurev-conmatphys-033117-054219
+3. Román Orús, “Tensor networks for complex quantum systems,” *Nature Reviews Physics* 1, 538–550 (2019). https://doi.org/10.1038/s42254-019-0086-7
+4. Ahmed Almheiri, Xi Dong, and Daniel Harlow, “Bulk locality and quantum error correction in AdS/CFT,” *JHEP* 04 (2015) 163. https://doi.org/10.1007/JHEP04(2015)163
+5. Xi Dong, Daniel Harlow, and Aron C. Wall, “Reconstruction of Bulk Operators within the Entanglement Wedge in Gauge-Gravity Duality,” *Physical Review Letters* 117, 021601 (2016). https://doi.org/10.1103/PhysRevLett.117.021601
+6. Jordan Cotler et al., “Entanglement Wedge Reconstruction via Universal Recovery Channels,” *Physical Review X* 9, 031011 (2019). https://doi.org/10.1103/PhysRevX.9.031011
+7. Juan Maldacena and Leonard Susskind, “Cool horizons for entangled black holes,” *Fortschritte der Physik* 61, 781–811 (2013). https://arxiv.org/abs/1306.0533
+8. Leonard Susskind and Ying Zhao, “Teleportation through the wormhole,” *Physical Review D* 98, 046016 (2018). https://doi.org/10.1103/PhysRevD.98.046016
+9. Ted Jacobson, “Entanglement Equilibrium and the Einstein Equation,” *Physical Review Letters* 116, 201101 (2016). https://doi.org/10.1103/PhysRevLett.116.201101
+10. Raphael Bousso and Geoff Penington, “Holograms in our world,” *Physical Review D* 108, 046007 (2023). https://doi.org/10.1103/PhysRevD.108.046007
+11. Chiara Marletto and Vlatko Vedral, “Gravitationally Induced Entanglement between Two Massive Particles is Sufficient Evidence of Quantum Effects in Gravity,” *Physical Review Letters* 119, 240402 (2017). https://doi.org/10.1103/PhysRevLett.119.240402
+12. Eduardo Martín-Martínez and T. Rick Perche, “What gravity mediated entanglement can really tell us about quantum gravity,” *Physical Review D* 108, L101702 (2023). https://doi.org/10.1103/PhysRevD.108.L101702
+13. Nicetu Tibau Vidal, Chiara Marletto, Vlatko Vedral, and Giulio Chiribella, “Bose-Marletto-Vedral experiment without observable spacetime superpositions,” arXiv:2506.21122 (2025). https://arxiv.org/abs/2506.21122
+14. LHAASO Collaboration, “Stringent Tests of Lorentz Invariance Violation from LHAASO Observations of GRB 221009A,” *Physical Review Letters* 133, 071501 (2024). https://doi.org/10.1103/PhysRevLett.133.071501
+15. Seiji Terashima, “Entanglement Wedge Reconstruction without Holographic Quantum Error Correction,” arXiv:2607.08684 (2026 preprint). https://arxiv.org/abs/2607.08684
+16. Stanford Encyclopedia of Philosophy, “Quantum Gravity,” archived 2024 edition. https://plato.stanford.edu/archives/sum2024/entries/quantum-gravity/
+
+## 73. Change record — technical pass 10
+
+- Added the derivation-versus-encoding-versus-reconstruction distinction as the governing audit for spacetime emergence.
+- Examined tensor networks and MERA, including how network geometry is assigned and what assumptions enter the geometric interpretation.
+- Examined entanglement-wedge reconstruction and its AdS/CFT scope.
+- Examined holographic quantum error correction and distinguished the code interpretation from a claim about ultimate spacetime ontology.
+- Examined ER=EPR and preserved its conjectural status and limited scope.
+- Examined Jacobson's entanglement-equilibrium derivation, including its geometric, semiclassical, entropy, and first-order assumptions.
+- Compared AdS/CFT results with proposed extensions to more general and cosmological spacetimes.
+- Identified mathematical, laboratory, astrophysical, and cosmological routes for independent tests.
+- Added Triple Constraint dispositions, limitations, and unresolved questions.
+- No GUA-W architectural component, definition, sequence, or governing source was added or changed.
