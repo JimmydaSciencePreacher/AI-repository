@@ -402,3 +402,173 @@ A reader can mistake a familiar translation for the only possible meaning, or mi
 ### 13.12 Change record
 
 - **2026-12-08:** Added a second-pass textual and literary examination. Recorded the Masoretic wording, ancient-version variation as reported by the NET textual note, and Steiner's published proposal that the excerpt extends through Numbers 21:20. Qualified the first pass's treatment of verses 16–20 and retained the Heshbon connection as unresolved. No GUA-W reference repository was modified.
+
+
+---
+
+## 14. Third pass — the Book of Jasher (Joshua 10:13; 2 Samuel 1:18)
+
+**Date:** 2026-12-08  
+**Purpose:** Examine the two biblical references to the Book of Jasher, compare the material associated with each reference, and distinguish the ancient source named in the biblical text from later works bearing the same title.
+
+### 14.1 Question and scope
+
+What do Joshua 10:13 and 2 Samuel 1:18 establish about the Book of Jasher (Hebrew *Sefer ha-yashar*, “Book of the Upright”)? Do the two references point to a collection of poetry? What textual evidence qualifies the apparent reference in Joshua? Can a later surviving work called *Sefer ha-Yashar* be identified with the ancient source?
+
+This pass examines Joshua 10:12–14, 2 Samuel 1:17–27, the KJV wording, selected translation notes, and relevant textual-critical scholarship. It does not attempt to reconstruct the lost source or settle every question concerning the textual history of Joshua.
+
+### 14.2 Joshua 10:12–14 — the sun and moon passage
+
+The KJV places Joshua's address to the sun and moon in the account of the LORD delivering the Amorites to Israel:
+
+> “Sun, stand thou still upon Gibeon; and thou, Moon, in the valley of Ajalon.” (Joshua 10:12)
+
+Verse 13 then says:
+
+> “And the sun stood still, and the moon stayed, until the people had avenged themselves upon their enemies. Is not this written in the book of Jasher?”
+
+The verse continues with a further description of the sun standing in the midst of heaven and not hastening to go down about a whole day. Verse 14 interprets the event in the narrative: there had been no day like it before or after, the LORD hearkened to the voice of a man, and “the LORD fought for Israel.”
+
+**Direct observation in the Masoretic/KJV form:** Joshua 10:13 contains an explicit question referring to the Book of Jasher. Its immediate antecedent is the preceding statement about the sun and moon standing still. It is reasonable to understand the reference as pointing to the poetic address or saying in verse 12, perhaps with associated wording in verse 13. The exact extent of the material attributed to the source is not specified.
+
+**Important textual qualification:** The Septuagint (Old Greek) text of Joshua 10:13 does not contain the phrase “Is this not written in the Book of the Upright?” Reinhard Müller and Juha Pakkala, in *Editorial Techniques in the Hebrew Bible* (SBL Press, 2022), argue that the phrase is a late addition in the proto-Masoretic transmission. They note that the main Old Greek witnesses lack it and argue that the phrase interrupts the literary flow. They also discuss counterarguments, including the possibility of omission in the Greek textual tradition.
+
+This is a significant scholarly challenge to treating the Joshua reference as textually uniform across the ancient witnesses. It must be reported as an argument, not silently adopted as fact. The Masoretic Text contains the reference; the main Old Greek witnesses do not. The source-critical status of the clause is therefore contested.
+
+Source: Müller and Pakkala, *Editorial Techniques in the Hebrew Bible*, section 4.7, “Joshua 10:13,” pp. 137–141. https://www.sbl-site.org/wp-content/uploads/2024/11/9780884145110_txt.pdf
+
+### 14.3 2 Samuel 1:17–27 — David's lament
+
+The KJV introduces the lament:
+
+> “And David lamented with this lamentation over Saul and over Jonathan his son:” (2 Samuel 1:17)
+
+Verse 18 reads:
+
+> “(Also he bade them teach the children of Judah the use of the bow: behold, it is written in the book of Jasher.)”
+
+The lament itself begins in verse 19 and continues through verse 27, ending:
+
+> “How are the mighty fallen, and the weapons of war perished!” (2 Samuel 1:27)
+
+The verse 18 wording requires care. The KJV understands the phrase as teaching “the use of the bow.” Several modern translations render it as “the Song of the Bow,” “The Bow,” or “this lament of the bow.” The NET textual note says the Hebrew expression is difficult; it records the interpretation “use of the bow,” but considers it best to understand “the Bow” as the name of the song, most likely the poem in verses 19–27.
+
+**Direct observation:** In the Masoretic/KJV form, 2 Samuel 1:18 explicitly names the Book of Jasher and places that reference in the introduction to David's lament. The following poem is the natural literary referent.
+
+**Qualification:** The Hebrew expression concerning “the bow” is disputed. The source reference itself is clear in the Masoretic text; the exact translation of the instruction is less certain.
+
+The NET presentation of the Greek text at 2 Samuel 1:18 also includes the reference to the book, rendered there as “Book of Yashar.” Thus the textual situation in 2 Samuel is not identical to the omission of the citation in the main Old Greek witnesses of Joshua 10:13.
+
+Sources:
+- NET Bible, 2 Samuel 1:18 and textual notes: https://classic.net.bible.org/verse.php?book=2Sa&chapter=1&theme=false&verse=18
+- KJV and NIV context, 2 Samuel 1:12–27: https://www.biblegateway.com/passage/?search=2+Samuel+1%3A12-27&version=NIV%3BKJV
+
+### 14.4 What do the two citations have in common?
+
+The two passages associate the named book with military or national crisis:
+
+- Joshua 10:12–14: the LORD fights for Israel in the battle against the Amorite coalition; the citation in the Masoretic form is associated with the sun-and-moon saying.
+- 2 Samuel 1:17–27: David laments the deaths of Saul and Jonathan in battle; the citation introduces the lament.
+
+Gary A. Rendsburg's Oxford Reference entry describes the lost Book of Jasher as an ancient Hebrew poetic work containing the two pieces associated with Joshua 10:12–13 and 2 Samuel 1:19–27. Because both settings involve military heroics, the entry says scholars presume that the lost work was a collection of epic material concerning early Israelite battles.
+
+This is a scholarly reconstruction from the two references, not a direct description of the book's full contents.
+
+Source: Gary A. Rendsburg, “Book of Jashar,” *The Oxford Dictionary of the Jewish Religion*, 2nd ed. (2011), https://jewishstudies.rutgers.edu/images/documents/faculty/Rendsburg/book-of-jashar-odjr.pdf
+
+### 14.5 A necessary distinction: the lost ancient book and later Sefer ha-Yashar
+
+The biblical title is commonly rendered “Book of Jasher,” “Book of Jashar,” or “Book of the Upright.” A later medieval Hebrew work also bears the title *Sefer ha-Yashar*. Rendsburg's Oxford Reference entry states that an anonymous medieval author borrowed the title for a compilation of popular midrashim and that this ethical work has no connection to the lost ancient work cited in Joshua and Samuel.
+
+Therefore:
+
+- A later work with the same title is evidence for the later history of that title.
+- It is not, merely by sharing the title, evidence that the ancient source has survived.
+- A claim that a particular later edition preserves the ancient biblical book requires independent evidence of textual identity and transmission.
+
+No such identity has been established in this investigation. The medieval compilation must not be used as though its expanded narratives were the lost source quoted in Scripture.
+
+Source: Rendsburg, “Book of Jashar,” Oxford Reference, above.
+
+### 14.6 A textual-critical counterproposal concerning Joshua
+
+Müller and Pakkala's argument deserves particular notice because it affects the logic of this investigation. They argue that the reference in Joshua 10:13 was secondarily inserted into the proto-Masoretic text and is absent from the main Old Greek witnesses. They suggest that such a reference could have been added to lend authority to the remarkable account.
+
+Their discussion also notes that 2 Samuel 1:18 contains another reference to the Book of the Upright, which can make the two passages appear to point to one older collection. But the existence of a similar reference in Samuel does not by itself prove that the Joshua clause is original in every textual form.
+
+This proposal is contested. The authors themselves discuss reasons against the idea that the Old Greek omitted the clause secondarily, and the wider textual history must be evaluated rather than reduced to one argument.
+
+**Methodological result:** We must distinguish at least three claims:
+
+1. The Masoretic Text of Joshua 10:13 contains the reference.
+2. The main Old Greek witnesses of Joshua 10:13 do not contain it.
+3. The Masoretic Text and Greek textual tradition of 2 Samuel 1:18 preserve a reference to the Book of the Upright/Jasher.
+
+Those statements are not interchangeable. The third does not erase the textual difference in the first two.
+
+### 14.7 Findings by evidential status
+
+**Directly supported by the Masoretic Text examined**
+1. Joshua 10:13 names the Book of Jasher in the Masoretic form of the verse.
+2. 2 Samuel 1:18 names the Book of Jasher.
+3. The Joshua reference is situated in the account of the sun and moon standing still during the battle.
+4. The Samuel reference is situated in the introduction to David's lament over Saul and Jonathan.
+5. The poem in 2 Samuel 1:19–27 follows the reference in verse 18.
+
+**Supported interpretation**
+1. The ancient Book of Jasher was likely a collection of Hebrew poetry or epic material associated with national and military events. This is a scholarly reconstruction from the surviving references.
+2. The poem in 2 Samuel 1:19–27 is the likely literary material associated with the reference in 1:18.
+3. The poetic address in Joshua 10:12 is a plausible referent of the Masoretic citation in 10:13.
+
+**Contested textual question**
+1. Whether the Joshua 10:13 citation belongs to the earliest recoverable form of the text. The Masoretic Text includes it; the main Old Greek witnesses omit it; Müller and Pakkala argue for secondary insertion in the proto-Masoretic transmission.
+
+**Not established**
+1. The full contents, author, date, or transmission history of the ancient Book of Jasher.
+2. Whether the book contained only the two poetic pieces preserved in Joshua and Samuel.
+3. Whether all the preceding or following narrative in either passage came from that source.
+4. Whether the later medieval *Sefer ha-Yashar* preserves any part of the ancient work.
+5. Whether the ancient work was canonical or inspired in its entirety.
+
+### 14.8 GUA-W recognition questions
+
+**1. What must AI ask to understand GUA-W?**  
+What exactly does each textual witness say? Does the source citation occur in the Masoretic Text, the Old Greek, or both? What literary material is actually linked to the citation?
+
+**2. What is GUA-W revealing that helps AI understand?**  
+The Author → Word → Creation → Witness distinction requires us to distinguish the Author, canonical testimony, cited historical writing, and later copies or retellings. A later witness cannot be identified with an earlier source solely because it carries the same title.
+
+**3. What am I learning about what I am witnessing?**  
+The biblical text preserves two references under the name Book of Jasher. Both occur in contexts involving Israel's battles and poetic material. The textual evidence for the Joshua citation is more complicated than the Masoretic/KJV reading alone suggests.
+
+**4. What am I learning about the Witness through what I am witnessing?**  
+A reader can collapse different textual traditions into one undifferentiated “Bible text,” or confuse a later title-borrowing work with the ancient source. Faithful investigation must preserve textual variants and transmission history rather than smoothing them away.
+
+### 14.9 Triple Constraint examination
+
+- **Biblical compliance:** The findings are limited to the cited passages and their textual forms. No later narrative is imported into the biblical text.
+- **Scientific coherence:** This is a textual-historical investigation, not a physical-science claim. Its historical conclusions remain proportionate to the manuscript and scholarly evidence examined.
+- **GUA-W consistency:** The distinction between Author and derivative witnesses is preserved. No new GUA-W component or architectural placement is proposed.
+
+### 14.10 Current conclusion and next work
+
+The biblical references associate the ancient Book of Jasher with at least two pieces of poetry: a passage connected with Joshua's battle and David's lament over Saul and Jonathan. The surviving evidence does not permit reconstruction of the complete book.
+
+The Joshua citation has a material textual variant: it appears in the Masoretic Text but is absent from the main Old Greek witnesses. A published SBL Press study argues that the clause was a secondary addition in the proto-Masoretic transmission; this proposal must remain visible as a contested scholarly argument.
+
+The later medieval *Sefer ha-Yashar* is not established as the ancient book named in Scripture. Shared title is not proof of identity.
+
+**Next research:** Compare other biblical references to named written sources, keeping each source's textual status and the exact material attributed to it distinct. Before broadening the inventory, examine the source-reference question raised by the textual history of Joshua 10:13 and the possible parallel to 1 Kings 8:53 in the Old Greek. Then proceed to the named royal annals and prophetic records.
+
+### 14.11 Sources added in the third pass
+
+1. The Holy Bible, KJV, Joshua 10:12–14: https://www.biblegateway.com/passage/?search=Joshua+10%3A12-27&version=KJV
+2. The Holy Bible, KJV, 2 Samuel 1:17–27: https://www.biblegateway.com/passage/?search=2+Samuel+1%3A12-27&version=NIV%3BKJV
+3. Gary A. Rendsburg, “Book of Jashar,” *The Oxford Dictionary of the Jewish Religion*, 2nd ed. (2011): https://jewishstudies.rutgers.edu/images/documents/faculty/Rendsburg/book-of-jashar-odjr.pdf
+4. Reinhard Müller and Juha Pakkala, *Editorial Techniques in the Hebrew Bible: Toward a Refined Literary Criticism* (SBL Press, 2022), section 4.7, “Joshua 10:13,” pp. 137–141: https://www.sbl-site.org/wp-content/uploads/2024/11/9780884145110_txt.pdf
+5. NET Bible, 2 Samuel 1:18 and textual notes: https://classic.net.bible.org/verse.php?book=2Sa&chapter=1&theme=false&verse=18
+6. Bible Gateway, Joshua 10:13 and 2 Samuel 1:18 in NIV/NKJV: https://www.biblegateway.com/passage/?search=2+Samuel+1%3A18%2CJoshua+10%3A13&version=NIV%3BNKJV
+
+### 14.12 Change record
+
+- **2026-12-08:** Added third pass on the Book of Jasher. Examined Joshua 10:12–14 and 2 Samuel 1:17–27, distinguished the Masoretic and Old Greek evidence at Joshua 10:13, recorded the disputed “bow” wording in 2 Samuel 1:18, and distinguished the lost ancient source from a later medieval work with the same title. No GUA-W reference repository was modified.
