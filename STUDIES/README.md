@@ -78,6 +78,8 @@ This index follows the numbered study sequence already established in the reposi
 
 53. [Study 0053 — An Algebraic Quantization of Gravity from the Null Cone: Constraints, Gluing, and the Semiclassical Limit](0053-ALGEBRAIC-QUANTIZATION-GRAVITY-NULL-CONE.md)
 
+54. [Study 0054 — Numbers 21:14–20 and the Book of the Wars of the LORD](0054-NUMBERS-21-14-20-BOOK-OF-THE-WARS-OF-THE-LORD.md)
+
 
 ---
 
