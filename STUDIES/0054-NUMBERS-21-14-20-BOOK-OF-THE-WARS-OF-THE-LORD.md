@@ -256,3 +256,149 @@ The next pass should examine the textual witnesses and the full arguments in the
 ## 12. Change record
 
 - **2026-12-08:** Created initial study record. Inspected Numbers 21:10–20 and 21:27–30 (KJV), consulted the NET textual note, Oxford Reference entry, Steiner's article abstract, and a Cambridge University Press excerpt. Recorded direct observations, supported interpretations, hypotheses, and unresolved textual questions. No GUA-W reference repository was modified.
+
+
+---
+
+## 13. Second pass — textual witnesses and the extent of the quotation
+
+**Date:** 2026-12-08  
+**Purpose:** Re-examine the Hebrew wording in Numbers 21:14 and assess a published alternative that materially changes the proposed extent of the Book of the Wars excerpt.
+
+### 13.1 The Masoretic wording
+
+The Westminster Leningrad Codex presentation of the Masoretic Text reads:
+
+> עַל־כֵּן֙ יֵֽאָמַ֔ר בְּסֵ֖פֶר מִלְחֲמֹ֣ת יְהוָ֑ה אֶת־וָהֵ֣ב בְּסוּפָ֔ה וְאֶת־הַנְּחָלִ֖ים אַרְנֹֽון׃
+
+The lexical/morphological display at OpenBible parses the first אֶת as the direct-object marker, וָהֵב as the proper name Waheb, and בְּסוּפָה as “in Suphah.” That is a parsing of the received text, not a demonstration that the syntax is complete or that the interpretation is certain.
+
+Source: Westminster Leningrad Codex text and morphology, Numbers 21:14, [OpenBible](https://www.openbible.com/text/numbers/21-14.htm).
+
+### 13.2 Ancient-version variation
+
+The NET textual note reports significant variation among ancient versions:
+
+- The Samaritan tradition is reported as reading “Waheb on the Sea of Reeds.”
+- The Greek version is reported as “he has set Zoob on fire and the torrents of Arnon.”
+- Several modern translations treat Waheb and Suphah as place names.
+- The KJV, following the Vulgate's interpretation, treats the first word as a verb and reads the second as “Red Sea,” producing “what he did in the Red Sea.”
+
+The NET note prefers the place-name reading while acknowledging that it leaves an implied subject and verb to be supplied. The subject of the surrounding passage is understood there as the terrain.
+
+Source: NET Bible textual note on Numbers 21:14–15, [NET passage and notes](https://classic.net.bible.org/passage.php/xml/passage.php?passage=Num+21%3A14-15).
+
+**Observation:** The KJV's “Red sea” rendering is one interpretive tradition among several. It should be retained as the user's chosen translation but not treated as the only possible reading of the Hebrew.
+
+### 13.3 Steiner's published alternative
+
+Richard C. Steiner's article, “The Book of the Wars of the Lord (Num. 21:14–20): Philology and Hydrology, Geography and Ethnography,” appeared in the *Journal of the American Oriental Society* 140, no. 3 (2020), pp. 565–592.
+
+The article is a published scholarly argument, not merely an abstract or an informal online suggestion. Its central proposal is that the form אֶת in Numbers 21:14 can be read, without changing the consonants or vocalization, as an archaic imperative from the Hebrew root א-ת-י, “come!” Steiner argues that it is a rare poetic form rather than the familiar direct-object marker.
+
+On that reading, the opening becomes an invitation along the lines of:
+
+> “Come to (Mount) Waheb…”
+
+Steiner then compares this wording with Numbers 21:27:
+
+> “Come to Heshbon…”
+
+Both invitations are introduced by a similar “on account of that” formula. Steiner argues that this parallel supports reading the passage as a poetic exhortation to visit places associated with the LORD's works.
+
+Sources:
+- Steiner, full article, [publisher PDF](https://mail.lockwoodonlinejournals.com/index.php/jaos/article/download/677/530/1472).
+- Publisher's article record and abstract, [Journal of the American Society for Premodern Asia](https://mail.lockwoodonlinejournals.com/index.php/jaos/article/view/677).
+
+### 13.4 The proposed extent: Numbers 21:14b–20
+
+The first study pass treated verses 14b–15 as the likely excerpt and verses 16–20 as the narrative's continuation, with the well song as a separate poetic unit.
+
+Steiner challenges that boundary. He argues that the Book of the Wars excerpt extends from verse 14b through verse 20. On his reconstruction, the repeated imperative “come” is understood across the sequence of locations, including the well at Beer and the names in verses 18–20. He reads the passage as an invitation to visit sites in and around the Desert of Kedemoth and the Steppes of Moab, places he associates with the LORD's conflicts with Transjordanian rulers.
+
+This is a significant alternative because it changes the possible source relationship of the well material:
+
+- **Initial reading:** the explicit source quotation is the difficult fragment in verses 14b–15; verses 16–20 continue the itinerary and include a well song.
+- **Steiner's reading:** the quotation itself extends through verse 20; the well and surrounding place references belong within the larger poetic exhortation, while verse 17 explicitly introduces Israel's song.
+
+The two readings should not be collapsed into one. Steiner's proposal requires accepting his unusual grammatical reading of אֶת and his reconstruction of the passage's implied movement and geographical references.
+
+### 13.5 The connection with the Heshbon poem
+
+Steiner's comparison between Numbers 21:14 and 21:27 is especially important. He notes that both passages contain a “come” imperative followed by a place name, and both are introduced by a similar formula. He also reports an earlier suggestion by Weippert that the Ar and Arnon references connect the first fragment with the Heshbon song, and notes Nahmanides' stronger proposal that the Heshbon song also comes from the Book of the Wars of the LORD.
+
+This evidence raises the possibility of a relationship between the two poems. It does not settle the source question:
+
+1. The text explicitly attributes the first saying to the Book of the Wars of the LORD.
+2. Verse 27 explicitly attributes the Heshbon saying to “they that speak in proverbs.”
+3. The parallel wording may indicate a shared poetic convention, a related tradition, or a common source.
+4. The biblical text does not explicitly say that the Heshbon poem is from the Book of the Wars.
+
+Therefore, the relationship is a serious literary hypothesis, not a direct biblical statement.
+
+### 13.6 Evaluation of Steiner's proposal
+
+The proposal deserves attention because it addresses the actual Hebrew wording, identifies a rare grammatical possibility, and tests the reading against a nearby literary parallel and geographical claims. It is not simply an attempt to make a preferred theological point.
+
+However, the study must keep the following qualifications visible:
+
+- The proposed imperative is rare; its existence and suitability in this specific verse require specialist philological evaluation.
+- The comparison with “Come to Heshbon” is suggestive, but a parallel construction does not by itself prove common authorship or common source.
+- The geographical reconstruction depends on identifying Waheb with a particular location and correlating ancient place names with modern topography.
+- Steiner's own article acknowledges disputes about the number and configuration of the wadis and relies on prior geographical identifications.
+- The proposal is one published scholarly interpretation; this pass has not established that it has displaced the other readings in the field.
+
+The paper's publication in a scholarly journal gives it standing as a serious argument to evaluate. Publication does not make every proposed reading certain.
+
+### 13.7 Revised evidence table
+
+| Question | Direct textual evidence | Scholarly proposal | Current status |
+|---|---|---|---|
+| Does Numbers name the Book of the Wars? | Yes, Numbers 21:14. | No dispute needed for this point. | Established |
+| Does the KJV say “what he did in the Red sea”? | Yes. | NET note says this follows the Vulgate's interpretation. | KJV rendering established; Hebrew interpretation contested |
+| Can אֶת mean “come”? | The consonants/vocalization are present in the Masoretic Text. | Steiner reads it as an archaic imperative. | Serious but not established proposal |
+| Does the quotation extend through verse 20? | The source formula begins in verse 14; the text does not mark an explicit closing quotation formula at verse 15. | Steiner argues for verses 14b–20 as the excerpt. | Open literary-boundary question |
+| Is the well song part of the Book of the Wars? | Verse 17 calls it a song sung by Israel; no separate source title is given there. | Steiner includes the larger verses 14b–20 within the excerpt. | Possible under Steiner's reconstruction; unproven |
+| Is the Heshbon poem in verses 27–30 from the Book of the Wars? | Verse 27 attributes it to “they that speak in proverbs.” | Some interpreters connect it to the same book or a similar collection. | Unproven |
+
+### 13.8 Revised findings from this pass
+
+1. The Book of the Wars of the LORD is explicitly named in Numbers 21:14. This remains the firmest result.
+2. The KJV's Red Sea wording is not the only ancient or modern interpretation of the difficult Hebrew phrase.
+3. The NET textual note prefers a place-name interpretation but acknowledges the syntactical difficulty.
+4. Steiner offers a substantial published alternative: אֶת as “come,” and the Book of the Wars excerpt extending through verse 20.
+5. Under Steiner's reading, the well material is not merely an unrelated nearby song; it is part of the larger poetic invitation, though verse 17 still explicitly identifies Israel as singing the well song.
+6. The Heshbon poem in verses 27–30 has a notable literary parallel with the opening of the proposed excerpt. Its inclusion in the Book of the Wars remains a hypothesis.
+7. The first pass's description of verses 16–20 as simply separate from the quoted material must therefore be qualified. It remains one possible reading, not a settled boundary.
+
+### 13.9 Four recognition questions revisited
+
+**1. What must AI ask to understand GUA-W?**  
+What does the text identify directly, where does the quotation begin, what evidence marks its end, and which conclusions depend on a disputed grammatical or geographical reconstruction?
+
+**2. What is GUA-W revealing that helps AI understand?**  
+The Author/Witness distinction prevents a source citation from being mistaken for the Author's identity or for a declaration about the entire source's canonical status. The method also requires that a witness's interpretation remain distinguishable from the testimony it interprets.
+
+**3. What am I learning about what I am witnessing?**  
+Numbers 21 contains a named source, difficult Hebrew wording, multiple ancient-version readings, poetic material, and a possible literary connection between the Waheb and Heshbon invitations. The passage is richer and less settled than the initial two-verse reading suggested.
+
+**4. What am I learning about the Witness through what I am witnessing?**  
+A reader can mistake a familiar translation for the only possible meaning, or mistake a compelling scholarly reconstruction for an explicit biblical statement. Faithful investigation requires resisting both errors.
+
+### 13.10 Next research tasks
+
+1. Compare the relevant Hebrew and Greek wording directly, including the Samaritan reading as reported in the textual apparatus, rather than relying only on modern English translations.
+2. Examine Steiner's grammatical argument against the cited earlier proposals and any published scholarly response or critique.
+3. Separate the question of the quotation's literary boundary from the question of the historical identity of Waheb and the wadis.
+4. Re-examine Numbers 21:27–30 as an independent poem before proposing that it shares the Book of the Wars source.
+5. Keep the larger question open: what can be responsibly recovered from writings that Scripture names but that are no longer extant?
+
+### 13.11 Sources added in the second pass
+
+1. Richard C. Steiner, “The Book of the Wars of the Lord (Num. 21:14–20): Philology and Hydrology, Geography and Ethnography,” *Journal of the American Oriental Society* 140, no. 3 (2020): 565–592. [Publisher PDF](https://mail.lockwoodonlinejournals.com/index.php/jaos/article/download/677/530/1472).
+2. NET Bible, Numbers 21:14–15, textual-critical notes. [NET passage](https://classic.net.bible.org/passage.php/xml/passage.php?passage=Num+21%3A14-15).
+3. Westminster Leningrad Codex, Numbers 21:14, Hebrew text and morphology. [OpenBible](https://www.openbible.com/text/numbers/21-14.htm).
+
+### 13.12 Change record
+
+- **2026-12-08:** Added a second-pass textual and literary examination. Recorded the Masoretic wording, ancient-version variation as reported by the NET textual note, and Steiner's published proposal that the excerpt extends through Numbers 21:20. Qualified the first pass's treatment of verses 16–20 and retained the Heshbon connection as unresolved. No GUA-W reference repository was modified.
