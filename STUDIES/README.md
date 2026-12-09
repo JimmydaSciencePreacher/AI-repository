@@ -80,6 +80,7 @@ This index follows the numbered study sequence already established in the reposi
 
 54. [Study 0054 — Numbers 21:14–20 and the Book of the Wars of the LORD](0054-NUMBERS-21-14-20-BOOK-OF-THE-WARS-OF-THE-LORD.md)
 
+55. [Study 0055 — Pi, Symmetry, and the Mathematical Structure of Physical Law](0055-PI-SYMMETRY-AND-MATHEMATICAL-STRUCTURE-OF-PHYSICAL-LAW.md)
 
 ---
 
